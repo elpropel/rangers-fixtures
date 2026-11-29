@@ -1,8 +1,44 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "28 Nov 2026 07:50 GMT",
+ "fetched": "29 Nov 2026 07:50 GMT",
  "items": [
+  {
+   "title": "What SFA have said on Falkirk's penalty against Rangers as explanation given",
+   "link": "https://www.rangersreview.co.uk/news/26771770.sfa-said-penalty-rangers-explanation-given/",
+   "excerpt": "What SFA have said on Falkirk's penalty against Rangers as explanation given",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21776114/?type=app&htype=101",
+   "published": "Sat, 28 Nov 2026 16:39:47 +0000",
+   "published_uk": "Sat 28 Nov 2026, 16:39 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Rangers starting XI to face Falkirk revealed as Derek McInnes makes five changes",
+   "link": "https://www.rangersreview.co.uk/news/26771505.rangers-starting-xi-face-falkirk-mcinnes-makes-five-changes/",
+   "excerpt": "Rangers starting XI to face Falkirk revealed as Derek McInnes makes five changes",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21357405/?type=app&htype=99",
+   "published": "Sat, 28 Nov 2026 13:04:16 +0000",
+   "published_uk": "Sat 28 Nov 2026, 13:04 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Watch as ex-Rangers star scores stunning free-kick - but did he mean it?",
+   "link": "https://www.rangersreview.co.uk/news/26771475.watch-ex-rangers-star-score-stunning-free-kick-mean/",
+   "excerpt": "Watch as ex-Rangers star scores stunning free-kick - but did he mean it?",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21775704/?type=app&htype=6",
+   "published": "Sat, 28 Nov 2026 12:38:37 +0000",
+   "published_uk": "Sat 28 Nov 2026, 12:38 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Rangers 2-1 Falkirk LIVE: Naderi pen snatches win!",
+   "link": "https://www.rangersreview.co.uk/news/26771438.rangers-2-1-falkirk-live-naderi-pen-snatches-win/",
+   "excerpt": "Live updates and coverage from Ibrox as Rangers host Falkirk in the Scottish Premiership.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21775641/?type=app&htype=0",
+   "published": "Sat, 28 Nov 2026 12:30:00 +0000",
+   "published_uk": "Sat 28 Nov 2026, 12:30 GMT",
+   "author": "Blair Malloy"
+  },
   {
    "title": "Watch as Ibrox legend Mark Walters joins The Rangers Review for exclusive interview",
    "link": "https://www.rangersreview.co.uk/news/26770753.watch-ibrox-legend-mark-walters-rangers-review/",
@@ -146,42 +182,6 @@
    "published": "Wed, 25 Nov 2026 07:45:11 +0000",
    "published_uk": "Wed 25 Nov 2026, 07:45 GMT",
    "author": "Blair Meikle"
-  },
-  {
-   "title": "Kris Boyd on where Rangers can still improve despite 14-game unbeaten run",
-   "link": "https://www.rangersreview.co.uk/news/26760096.pundit-rangers-can-still-improve-despite-unbeaten-run/",
-   "excerpt": "Kris Boyd on where Rangers can still improve despite 14-game unbeaten run",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21760821/?type=app&htype=96",
-   "published": "Wed, 25 Nov 2026 07:19:00 +0000",
-   "published_uk": "Wed 25 Nov 2026, 07:19 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "FT Rangers 3-2 Aberdeen: Gers a point off the top with win",
-   "link": "https://www.rangersreview.co.uk/news/26756787.ft-rangers-3-2-aberdeen-gers-point-off-top-win/",
-   "excerpt": "Join the Rangers Review LIVE from Ibrox as Derek McInnes' side look to extend their unbeaten run against Aberdeen.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21756288/?type=app&htype=0",
-   "published": "Tue, 24 Nov 2026 18:00:00 +0000",
-   "published_uk": "Tue 24 Nov 2026, 18:00 GMT",
-   "author": "Christopher Jack"
-  },
-  {
-   "title": "Duncan Ferguson hit with seven-game ban as ex Rangers star admits ‘I went too far’",
-   "link": "https://www.rangersreview.co.uk/news/26757715.duncan-ferguson-hit-seven-game-ban-ex-rangers-star-apologises/",
-   "excerpt": "Former Rangers star Duncan Ferguson has been hit with a seven-match ban after a touchline flashpoint during Glentoran’s clash with Cliftonville.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21757560/?type=app&htype=0",
-   "published": "Tue, 24 Nov 2026 12:34:59 +0000",
-   "published_uk": "Tue 24 Nov 2026, 12:34 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Robbie Ure January exit 'considered' as Sevilla hatch loan plan for ex Rangers kid",
-   "link": "https://www.rangersreview.co.uk/news/26756798.robbie-ure-january-exit-considered-sevilla-hatch-loan-plan/",
-   "excerpt": "Sevilla are weighing up sending Scotland striker Robbie Ure on loan in January in a bid to aid his football development.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21304022/?type=app&htype=0",
-   "published": "Tue, 24 Nov 2026 10:23:26 +0000",
-   "published_uk": "Tue 24 Nov 2026, 10:23 GMT",
-   "author": "Stewart Wilson"
   }
  ]
 }
