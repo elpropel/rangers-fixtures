@@ -1,8 +1,8 @@
 {
  "league": "Scottish Premiership",
  "source_url": "https://www.bbc.co.uk/sport/football/scottish-premiership/table",
- "bbc_updated": "28th November 2026 at 17:00",
- "fetched": "28 Nov 2026 17:33 GMT",
+ "bbc_updated": "29th November 2026 at 03:06",
+ "fetched": "29 Nov 2026 07:50 GMT",
  "rows": [
   {
    "pos": 1,
@@ -166,26 +166,46 @@
   },
   {
    "pos": 9,
-   "team": "Hibernian",
-   "p": 14,
+   "team": "Motherwell",
+   "p": 15,
    "w": 4,
-   "d": 2,
-   "l": 8,
-   "gf": 17,
-   "ga": 22,
-   "gd": -5,
-   "pts": 14,
+   "d": 4,
+   "l": 7,
+   "gf": 19,
+   "ga": 23,
+   "gd": -4,
+   "pts": 16,
    "form": [
-    "L",
     "L",
     "D",
     "W",
+    "D",
     "L",
     "W"
    ]
   },
   {
    "pos": 10,
+   "team": "Hibernian",
+   "p": 15,
+   "w": 4,
+   "d": 2,
+   "l": 9,
+   "gf": 17,
+   "ga": 25,
+   "gd": -8,
+   "pts": 14,
+   "form": [
+    "L",
+    "D",
+    "W",
+    "L",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "pos": 11,
    "team": "St. Mirren",
    "p": 15,
    "w": 4,
@@ -201,26 +221,6 @@
     "L",
     "L",
     "L",
-    "L"
-   ]
-  },
-  {
-   "pos": 11,
-   "team": "Motherwell",
-   "p": 14,
-   "w": 3,
-   "d": 4,
-   "l": 7,
-   "gf": 16,
-   "ga": 23,
-   "gd": -7,
-   "pts": 13,
-   "form": [
-    "L",
-    "L",
-    "D",
-    "W",
-    "D",
     "L"
    ]
   },
