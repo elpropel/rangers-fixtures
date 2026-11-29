@@ -1,5 +1,5 @@
 {
- "fetched": "28 Nov 2026 07:50 GMT",
+ "fetched": "29 Nov 2026 07:50 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,61 @@
   }
  ],
  "episodes": [
+  {
+   "show": "This Is Ibrox",
+   "title": "Rangers vs Falkirk | Match Reaction | Scottish Premiership",
+   "published": "2026-11-28T20:40:00+00:00",
+   "published_uk": "Sat 28 Nov 2026, 20:40 GMT",
+   "duration": "25 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5742898184.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/fc75ff34-eb6b-11f1-a0f0-973c09d4354f/image/d5b398f0aaaffc89b0ff4d9ddf7eb372.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads Rangers Matchday - Pre-Match and Post-Match - Rangers 2 - Falkirk 1",
+   "published": "2026-11-28T18:23:00+00:00",
+   "published_uk": "Sat 28 Nov 2026, 18:23 GMT",
+   "duration": "15 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9847395736.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Rangers 2-1 Falkirk: Naderi seals DRAMATIC win to go top",
+   "published": "2026-11-28T18:03:00+00:00",
+   "published_uk": "Sat 28 Nov 2026, 18:03 GMT",
+   "duration": "41 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6345045348.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/001d5b52-eb56-11f1-be8c-0b1ac8d335ee/image/eb4f9e9b7a76a578ede8a9cb83df80bb.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Mark Walters INTERVIEW: Walter Smith, Graeme Souness and the current Rangers Squad.",
+   "published": "2026-11-28T10:26:00+00:00",
+   "published_uk": "Sat 28 Nov 2026, 10:26 GMT",
+   "duration": "33 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1441008567.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/509f50e4-0902-11f1-8ec4-7385d53bddcc/image/0ad3a1ad60a0330e84a21b42e16522da.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "This Is Ibrox",
+   "title": "Do Rangers Have the Bottle for Going Top?",
+   "published": "2026-11-28T09:46:00+00:00",
+   "published_uk": "Sat 28 Nov 2026, 09:46 GMT",
+   "duration": "33 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6425484146.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/a994168a-eb10-11f1-80c3-c726704b6279/image/e4f60b9b2f1f0449cd0fd82538d95b6e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Four Lads Had A Dream",
    "title": "4Lads Rangers Friday night podcast - Falkirk next for Dels Gers Machine",
@@ -256,61 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4004400011.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/ecd43a06-e601-11f1-9677-b7df21e317b8/image/c63b35300543fb0735f460f3a8ec7d24.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "This Is Ibrox",
-   "title": "Motherwell vs Rangers | Match Reaction | Scottish Premiership",
-   "published": "2026-11-21T22:55:00+00:00",
-   "published_uk": "Sat 21 Nov 2026, 22:55 GMT",
-   "duration": "29 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1871369004.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/acadb626-e5fe-11f1-b337-03d35e244fc6/image/d202981ac28d793efea1dc4554755eaf.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Club at 22",
-   "title": "MCINNES Q&A | AWAY TO WELL  | Club Live",
-   "published": "2026-11-20T21:07:00+00:00",
-   "published_uk": "Fri 20 Nov 2026, 21:07 GMT",
-   "duration": "58 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4070712579.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/56b8b848-e526-11f1-a7ec-6f88acf7bae7/image/424e1e118e5a32e9875a5a4d0ccd6a4f.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Rangers  Friday night LIVE - The real football is back, Motherwell away",
-   "published": "2026-11-20T20:24:00+00:00",
-   "published_uk": "Fri 20 Nov 2026, 20:24 GMT",
-   "duration": "1h 07m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5866248810.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Heart and Hand",
-   "title": "Heart and Hand Extra - Stay the Course",
-   "published": "2026-11-20T19:00:00+00:00",
-   "published_uk": "Fri 20 Nov 2026, 19:00 GMT",
-   "duration": "56 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2013571370.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/8d351006-e503-11f1-911b-7f4ca6d70795/image/8d5b467e89e5e08ab279603ba5fff930.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "“Rangers is in my DNA” - David Sneddon on Fame Academy, Songwriting for the Stars, and Ibrox Love",
-   "published": "2026-11-20T15:00:00+00:00",
-   "published_uk": "Fri 20 Nov 2026, 15:00 GMT",
-   "duration": "1h 16m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1423768712.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/d348e2e2-e419-11f1-99d8-1347f8e59215/image/4d80f8ee3a3f33fc05ff4287c500f2c8.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
