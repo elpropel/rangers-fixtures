@@ -1,8 +1,17 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "29 Nov 2026 07:50 GMT",
+ "fetched": "30 Nov 2026 07:41 GMT",
  "items": [
+  {
+   "title": "The staggering Abdallah Sima feat ex-Rangers star produced in Ligue 1",
+   "link": "https://www.rangersreview.co.uk/news/26772384.staggering-abdallah-sima-feat-ex-rangers-star-produced-ligue-1/",
+   "excerpt": "Former Rangers star Abdallah Sima stunned Ligue 1 with a 38-minute blitz for Lens against Angers on Saturday evening.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21777063/?type=app&htype=0",
+   "published": "Sun, 29 Nov 2026 12:05:42 +0000",
+   "published_uk": "Sun 29 Nov 2026, 12:05 GMT",
+   "author": "Stewart Wilson"
+  },
   {
    "title": "What SFA have said on Falkirk's penalty against Rangers as explanation given",
    "link": "https://www.rangersreview.co.uk/news/26771770.sfa-said-penalty-rangers-explanation-given/",
@@ -172,15 +181,6 @@
    "thumb": "https://www.rangersreview.co.uk/resources/images/21760944/?type=app&htype=150",
    "published": "Wed, 25 Nov 2026 08:35:25 +0000",
    "published_uk": "Wed 25 Nov 2026, 08:35 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Derek McInnes singles out 'brilliant' Rangers star for his part in Aberdeen win",
-   "link": "https://www.rangersreview.co.uk/news/26760127.mcinnes-singles-brilliant-rangers-star-aberdeen-win/",
-   "excerpt": "Derek McInnes singles out 'brilliant' Rangers star for his part in Aberdeen win",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21760835/?type=app&htype=68",
-   "published": "Wed, 25 Nov 2026 07:45:11 +0000",
-   "published_uk": "Wed 25 Nov 2026, 07:45 GMT",
    "author": "Blair Meikle"
   }
  ]
