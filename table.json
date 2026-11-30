@@ -1,8 +1,8 @@
 {
  "league": "Scottish Premiership",
  "source_url": "https://www.bbc.co.uk/sport/football/scottish-premiership/table",
- "bbc_updated": "29th November 2026 at 03:06",
- "fetched": "29 Nov 2026 07:50 GMT",
+ "bbc_updated": "30th November 2026 at 01:20",
+ "fetched": "30 Nov 2026 07:41 GMT",
  "rows": [
   {
    "pos": 1,
@@ -27,16 +27,36 @@
   {
    "pos": 2,
    "team": "Celtic",
-   "p": 14,
+   "p": 15,
    "w": 11,
    "d": 1,
-   "l": 2,
-   "gf": 32,
-   "ga": 11,
-   "gd": 21,
+   "l": 3,
+   "gf": 33,
+   "ga": 14,
+   "gd": 19,
    "pts": 34,
    "form": [
     "W",
+    "D",
+    "L",
+    "W",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "pos": 3,
+   "team": "Heart of Midlothian",
+   "p": 14,
+   "w": 8,
+   "d": 2,
+   "l": 4,
+   "gf": 37,
+   "ga": 23,
+   "gd": 14,
+   "pts": 26,
+   "form": [
+    "L",
     "W",
     "D",
     "L",
@@ -45,7 +65,7 @@
    ]
   },
   {
-   "pos": 3,
+   "pos": 4,
    "team": "Falkirk",
    "p": 15,
    "w": 7,
@@ -62,26 +82,6 @@
     "W",
     "W",
     "L"
-   ]
-  },
-  {
-   "pos": 4,
-   "team": "Heart of Midlothian",
-   "p": 13,
-   "w": 7,
-   "d": 2,
-   "l": 4,
-   "gf": 34,
-   "ga": 22,
-   "gd": 12,
-   "pts": 23,
-   "form": [
-    "W",
-    "L",
-    "W",
-    "D",
-    "L",
-    "W"
    ]
   },
   {
