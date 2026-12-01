@@ -1,8 +1,35 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "30 Nov 2026 07:41 GMT",
+ "fetched": "01 Dec 2026 07:50 GMT",
  "items": [
+  {
+   "title": "The 'significant' Rangers change that could prove crucial in Premiership title race",
+   "link": "https://www.rangersreview.co.uk/news/26773808.rangers-title-belief-grows-dramatic-falkirk-comeback/",
+   "excerpt": "Rangers' dramatic victory over Falkirk could prove a defining moment in the title race, according to the Rangers Review team.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21779038/?type=app&htype=0",
+   "published": "Mon, 30 Nov 2026 11:07:00 +0000",
+   "published_uk": "Mon 30 Nov 2026, 11:07 GMT",
+   "author": "The Rangers Review"
+  },
+  {
+   "title": "Rangers star suffers fresh blow as UEFA dishes out further disciplinary action",
+   "link": "https://www.rangersreview.co.uk/news/26773491.rangers-star-vanja-dragojevic-receives-suspension/",
+   "excerpt": "Rangers midfielder Dragojevic will miss the first leg of Serbia's Nations League play-off next year after being hit with a further one-match ban by UEFA.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21712435/?type=app&htype=149",
+   "published": "Mon, 30 Nov 2026 10:13:00 +0000",
+   "published_uk": "Mon 30 Nov 2026, 10:13 GMT",
+   "author": "Mark Walker"
+  },
+  {
+   "title": "Ex-Rangers youngster offered private jet to join former club's title celebrations",
+   "link": "https://www.rangersreview.co.uk/news/26773461.ex-rangers-kid-offered-private-jet-old-clubs-celebrations/",
+   "excerpt": "Ex-Rangers youngster told to jump on flight to join former club's title celebrations",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21778644/?type=app&htype=0",
+   "published": "Mon, 30 Nov 2026 10:02:04 +0000",
+   "published_uk": "Mon 30 Nov 2026, 10:02 GMT",
+   "author": "Mark Walker"
+  },
   {
    "title": "The staggering Abdallah Sima feat ex-Rangers star produced in Ligue 1",
    "link": "https://www.rangersreview.co.uk/news/26772384.staggering-abdallah-sima-feat-ex-rangers-star-produced-ligue-1/",
@@ -155,33 +182,6 @@
    "published": "Thu, 26 Nov 2026 09:17:50 +0000",
    "published_uk": "Thu 26 Nov 2026, 09:17 GMT",
    "author": "Mark Walker"
-  },
-  {
-   "title": "Alfredo Morelos sparks derby clash after celebrating goal in front of rival fans",
-   "link": "https://www.rangersreview.co.uk/news/26764061.morelos-sparks-derby-clash-celebrating-front-rival-fans/",
-   "excerpt": "Morelos sparks derby clash after celebrating goal in front of rival fans",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21765846/?type=app&htype=0",
-   "published": "Thu, 26 Nov 2026 08:47:26 +0000",
-   "published_uk": "Thu 26 Nov 2026, 08:47 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Rangers 'rocket' sparks Ibrox turnaround as McInnes message hits home",
-   "link": "https://www.rangersreview.co.uk/news/26761199.rangers-rocket-sparks-ibrox-turnaround-mcinnes-message-hits-home/",
-   "excerpt": "Rangers were given a blunt half-time message before producing the devastating burst that turned a potentially damaging night against Aberdeen into another crucial victory.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21762385/?type=app&htype=0",
-   "published": "Wed, 25 Nov 2026 11:15:02 +0000",
-   "published_uk": "Wed 25 Nov 2026, 11:15 GMT",
-   "author": "The Rangers Reviiew"
-  },
-  {
-   "title": "McInnes on how half-time changes helped Rangers turn Aberdeen game in their favour",
-   "link": "https://www.rangersreview.co.uk/news/26760238.mcinnes-rangers-half-time-changes-turned-aberdeen-game-round/",
-   "excerpt": "McInnes on how half-time changes helped Rangers turn Aberdeen game in their favour",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21760944/?type=app&htype=150",
-   "published": "Wed, 25 Nov 2026 08:35:25 +0000",
-   "published_uk": "Wed 25 Nov 2026, 08:35 GMT",
-   "author": "Blair Meikle"
   }
  ]
 }
