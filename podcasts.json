@@ -1,5 +1,5 @@
 {
- "fetched": "30 Nov 2026 07:41 GMT",
+ "fetched": "01 Dec 2026 07:50 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,50 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads Rangers Monday night LIVE - United next for table topping Gers!",
+   "published": "2026-11-30T23:03:00+00:00",
+   "published_uk": "Mon 30 Nov 2026, 23:03 GMT",
+   "duration": "1h 10m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7394716473.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Club at 22",
+   "title": "RANGERS TO THE TOP! | Club Deck Corner",
+   "published": "2026-11-30T21:03:00+00:00",
+   "published_uk": "Mon 30 Nov 2026, 21:03 GMT",
+   "duration": "59 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6272605966.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/93f816bc-ed01-11f1-909c-f3f82bf3705d/image/3a758e64f53fa82d645e11adcdf08fee.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Heart and Hand",
+   "title": "Heart and Hand Flagship - The Rangers Rollercoaster!",
+   "published": "2026-11-30T17:40:00+00:00",
+   "published_uk": "Mon 30 Nov 2026, 17:40 GMT",
+   "duration": "59 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9024667031.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/df2aa9bc-ece1-11f1-af85-c7036d39293b/image/00194eeacde7a5d9c41d23c3fd57d237.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Rangers hit the SUMMIT | The big Falkirk talking points",
+   "published": "2026-11-30T12:05:00+00:00",
+   "published_uk": "Mon 30 Nov 2026, 12:05 GMT",
+   "duration": "1h 02m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG8635506848.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/4f22974c-ecb6-11f1-a4de-177401cb85e5/image/ee31ce89dddfb6dbde943682f21c7c81.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "This Is Ibrox",
    "title": "Rangers Stay TOP!",
@@ -267,50 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6689737622.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/fb7192be-e7f2-11f1-b86e-a7029c8a9be6/image/591847654684fee3ea00488578ae3fd7.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Rangers Monday night LIVE - Well win, Dons next and McInnes",
-   "published": "2026-11-23T21:25:00+00:00",
-   "published_uk": "Mon 23 Nov 2026, 21:25 GMT",
-   "duration": "1h 03m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6871710242.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Club at 22",
-   "title": "Club Deck Corner (Solo show) | 13 Unbeaten, \"Zero Scots\" & Aberdeen Preview",
-   "published": "2026-11-23T20:42:00+00:00",
-   "published_uk": "Mon 23 Nov 2026, 20:42 GMT",
-   "duration": "23 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1266865649.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/682d4b8e-e77e-11f1-a4f4-1fb7542fc347/image/3a758e64f53fa82d645e11adcdf08fee.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Heart and Hand",
-   "title": "Heart and Hand Flagship - Motherwell Done",
-   "published": "2026-11-23T18:00:00+00:00",
-   "published_uk": "Mon 23 Nov 2026, 18:00 GMT",
-   "duration": "40 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG3022309463.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/32c187dc-e75e-11f1-a79c-03c8acf900b1/image/9d70b4cf8c44ec53e4b85e89f7ca9c60.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Title-Winning Form — But Are Rangers Wasting Too Many Chances? The Big Motherwell Talking Points",
-   "published": "2026-11-23T10:29:00+00:00",
-   "published_uk": "Mon 23 Nov 2026, 10:29 GMT",
-   "duration": "45 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1398156259.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b76fbff2-e728-11f1-97ae-5b3a9fa632e8/image/e66de2d35dfa3417c76ae55a44e69aa3.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
