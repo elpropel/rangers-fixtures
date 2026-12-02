@@ -1,8 +1,44 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "01 Dec 2026 07:50 GMT",
+ "fetched": "02 Dec 2026 07:50 GMT",
  "items": [
+  {
+   "title": "Rangers hero offering fans personalised Christmas messages for £20",
+   "link": "https://www.rangersreview.co.uk/news/26780404.rangers-hero-offering-fans-personalised-xmas-messages-20/",
+   "excerpt": "Rangers hero offering fans personalised Christmas messages for £20",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21788809/?type=app&htype=15",
+   "published": "Tue, 01 Dec 2026 19:46:30 +0000",
+   "published_uk": "Tue 01 Dec 2026, 19:46 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Rangers changes debated as star handed 'world-class' praise",
+   "link": "https://www.rangersreview.co.uk/news/26779371.rangers-changes-debated-star-handed-world-class-praise/",
+   "excerpt": "Rangers changes debated as star handed 'world-class' praise",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21787375/?type=app&htype=0",
+   "published": "Tue, 01 Dec 2026 15:43:02 +0000",
+   "published_uk": "Tue 01 Dec 2026, 15:43 GMT",
+   "author": "The Rangers Review"
+  },
+  {
+   "title": "Rangers loan star reveals why he left Ibrox as new boss hails transformation",
+   "link": "https://www.rangersreview.co.uk/news/26776981.rangers-loanee-thelo-aasgaard-explains-anderlecht-move/",
+   "excerpt": "Rangers loan outcast Aasgaard insists he's loving life at Anderlecht after manager Bruno praised his recent form.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21222113/?type=app&htype=0",
+   "published": "Tue, 01 Dec 2026 09:54:00 +0000",
+   "published_uk": "Tue 01 Dec 2026, 09:54 GMT",
+   "author": "Mark Walker"
+  },
+  {
+   "title": "Rangers learn Dundee United referee as SFA confirm full Ibrox officiating team",
+   "link": "https://www.rangersreview.co.uk/news/26776617.rangers-vs-dundee-united-referee-confirmed-ibrox-clash/",
+   "excerpt": "McLean has been appointed referee for Rangers' Premiership clash with Dundee United at Ibrox on Wednesday night.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/20728504/?type=app&htype=0",
+   "published": "Tue, 01 Dec 2026 08:35:00 +0000",
+   "published_uk": "Tue 01 Dec 2026, 08:35 GMT",
+   "author": "Stewart Wilson"
+  },
   {
    "title": "The 'significant' Rangers change that could prove crucial in Premiership title race",
    "link": "https://www.rangersreview.co.uk/news/26773808.rangers-title-belief-grows-dramatic-falkirk-comeback/",
@@ -146,42 +182,6 @@
    "published": "Fri, 27 Nov 2026 07:56:59 +0000",
    "published_uk": "Fri 27 Nov 2026, 07:56 GMT",
    "author": "Blair Meikle"
-  },
-  {
-   "title": "Ryan Naderi is no ordinary Rangers striker as he's compared to famous trio",
-   "link": "https://www.rangersreview.co.uk/news/26765655.naderi-no-ordinary-rangers-striker-compared-famous-trio/",
-   "excerpt": "Derek Clark was joined by Blair Malloy and Brodie Kerr on the latest Rangers Review Morning Briefing, with Ryan Naderi’s remarkable development and the ongoing Djeidi Gassama conundrum among the big talking points.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21767829/?type=app&htype=0",
-   "published": "Thu, 26 Nov 2026 13:12:56 +0000",
-   "published_uk": "Thu 26 Nov 2026, 13:12 GMT",
-   "author": "The Rangers Review"
-  },
-  {
-   "title": "Ex-Man Utd star backs former Rangers ace to be 'smart signing' for EPL giants",
-   "link": "https://www.rangersreview.co.uk/news/26765232.ex-rangers-ace-backed-smart-transfer-addition-man-utd/",
-   "excerpt": "Ex-Man Utd star backs former Rangers ace to be 'smart signing' for EPL giants",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21767253/?type=app&htype=129",
-   "published": "Thu, 26 Nov 2026 11:58:39 +0000",
-   "published_uk": "Thu 26 Nov 2026, 11:58 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Game involving ex-Rangers star flagged amid suspicious betting claims",
-   "link": "https://www.rangersreview.co.uk/news/26764809.game-involving-ex-rangers-star-flagged-amid-suspicious-betting/",
-   "excerpt": "Game involving ex-Rangers star flagged amid suspicious betting claims",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21766795/?type=app&htype=0",
-   "published": "Thu, 26 Nov 2026 10:57:37 +0000",
-   "published_uk": "Thu 26 Nov 2026, 10:57 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Cologne chief opens up on hopes of signing ex-Rangers loanee Mikey Moore permanently",
-   "link": "https://www.rangersreview.co.uk/news/26764180.cologne-chief-opens-hopes-signing-mikey-moore-permanently/",
-   "excerpt": "Cologne chief opens up on hopes of signing ex-Rangers loanee Mikey Moore permanently",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21280607/?type=app&htype=43",
-   "published": "Thu, 26 Nov 2026 09:17:50 +0000",
-   "published_uk": "Thu 26 Nov 2026, 09:17 GMT",
-   "author": "Mark Walker"
   }
  ]
 }
