@@ -1,5 +1,5 @@
 {
- "fetched": "01 Dec 2026 07:50 GMT",
+ "fetched": "02 Dec 2026 07:51 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,28 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads This Week in History - LIVE",
+   "published": "2026-12-01T20:51:00+00:00",
+   "published_uk": "Tue 01 Dec 2026, 20:51 GMT",
+   "duration": "1h 29m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG8172448219.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "McInnes Presser Headlines | Who Starts vs Dundee United?",
+   "published": "2026-12-01T10:29:00+00:00",
+   "published_uk": "Tue 01 Dec 2026, 10:29 GMT",
+   "duration": "43 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4769011196.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/10817d02-ed72-11f1-9be5-53fa972ab594/image/54304abd6a693e24de77aef9e0a21a9b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Four Lads Had A Dream",
    "title": "4Lads Rangers Monday night LIVE - United next for table topping Gers!",
@@ -289,28 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1916452525.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/28ee074c-e85a-11f1-a7de-2f8649cf4b10/image/292aa37f78bc9dcd167f1c5c51d72bba.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads This Week in History - LIVE",
-   "published": "2026-11-24T13:20:00+00:00",
-   "published_uk": "Tue 24 Nov 2026, 13:20 GMT",
-   "duration": "1h 36m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6312494257.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Who starts against Aberdeen? McInnes hints at changes",
-   "published": "2026-11-24T10:36:00+00:00",
-   "published_uk": "Tue 24 Nov 2026, 10:36 GMT",
-   "duration": "36 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6689737622.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/fb7192be-e7f2-11f1-b86e-a7029c8a9be6/image/591847654684fee3ea00488578ae3fd7.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
