@@ -1,4 +1,53 @@
 {
+ "bf03e0182bb9d6d3@rangers-fixtures": {
+  "date": "2026-12-02",
+  "competition": "Scottish Premiership - 1st Phase",
+  "friendly": false,
+  "home": {
+   "team": "Rangers",
+   "score": "3",
+   "ht": "1",
+   "goals": [
+    {
+     "player": "N. Raskin",
+     "minute": "41'",
+     "type": ""
+    },
+    {
+     "player": "B. Bouanani",
+     "minute": "61'",
+     "type": ""
+    },
+    {
+     "player": "Kim Min-Su",
+     "minute": "76'",
+     "type": ""
+    }
+   ],
+   "reds": [],
+   "et": null,
+   "pens": null,
+   "agg": null
+  },
+  "away": {
+   "team": "Dundee United",
+   "score": "0",
+   "ht": "0",
+   "goals": [],
+   "reds": [],
+   "et": null,
+   "pens": null,
+   "agg": null
+  },
+  "venue": "Ibrox Stadium",
+  "home_away": "Home",
+  "status": "FT",
+  "kickoff_uk": "19:45",
+  "summary": "Rangers 3 , Dundee United 0 at Full time",
+  "attendance": 50653,
+  "source_url": "https://www.bbc.co.uk/sport/football/live/cw7v215qdqp1t",
+  "fetched": "02 Dec 2026 21:52 GMT"
+ },
  "2fe1aba7073bd10c@rangers-fixtures": {
   "date": "2026-11-28",
   "competition": "Scottish Premiership - 1st Phase",
