@@ -1,5 +1,5 @@
 {
- "fetched": "04 Dec 2026 07:50 GMT",
+ "fetched": "05 Dec 2026 07:43 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,17 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Who starts against Hibs? | Do Rangers have big decisions to make on loanees?",
+   "published": "2026-12-04T10:58:00+00:00",
+   "published_uk": "Fri 04 Dec 2026, 10:58 GMT",
+   "duration": "1h 01m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1708958899.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b4993554-efd1-11f1-89a4-1fb641e9695f/image/c5b9042e2f7caa851ffa0ec8195dfcac.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Four Lads Had A Dream",
    "title": "4Lads Rangers Midweek Podcast LIVE - Del’s Relentless Gers continue the charge",
@@ -300,17 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6619041983.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/602773fc-e98a-11f1-8a6f-2f673ba71684/image/0d053ce8c74f6c887e8b3d9e099cfea9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "“This is a MOMENTOUS game!” - Is this the Rangers team to beat Falkirk?",
-   "published": "2026-11-27T11:06:00+00:00",
-   "published_uk": "Fri 27 Nov 2026, 11:06 GMT",
-   "duration": "56 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9842701890.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/a233ee6a-ea52-11f1-acd0-17b55ffb6159/image/58e47bf677b094a230715f5f8b58804c.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
