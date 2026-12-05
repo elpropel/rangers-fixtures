@@ -1,8 +1,35 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "04 Dec 2026 07:50 GMT",
+ "fetched": "05 Dec 2026 07:43 GMT",
  "items": [
+  {
+   "title": "The new Rangers 'pattern' that renews belief in their quest for title glory",
+   "link": "https://www.rangersreview.co.uk/news/26788870.rangers-pattern-renews-belief-title-bid/",
+   "excerpt": "Rangers have been tipped to \"motor\" towards the Premiership title this season as McInnes continues his impressive turnaround at Ibrox.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21800570/?type=app&htype=0",
+   "published": "Fri, 04 Dec 2026 11:15:00 +0000",
+   "published_uk": "Fri 04 Dec 2026, 11:15 GMT",
+   "author": "The Rangers Review"
+  },
+  {
+   "title": "Rangers hero Kenny Miller offered bumper deal as James Tavernier reunion pays off",
+   "link": "https://www.rangersreview.co.uk/news/26788530.miller-offered-bumper-deal-rangers-reunion-tavernier-soars/",
+   "excerpt": "Kenny Miller as been offered a bumper new contract after guiding Maccabi Tel Aviv to the top of the Israeli league with an unbeaten record.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21644650/?type=app&htype=122",
+   "published": "Fri, 04 Dec 2026 10:04:24 +0000",
+   "published_uk": "Fri 04 Dec 2026, 10:04 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Rangers learn referee vs Hibs as SFA confirm officials for Easter Road showdown",
+   "link": "https://www.rangersreview.co.uk/news/26788136.rangers-vs-hibs-referee-var-officials-confirmed/",
+   "excerpt": "MacDermid has been appointed referee for Rangers' Scottish Premiership clash with Hibernian on Monday night.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/20667637/?type=app&htype=0",
+   "published": "Fri, 04 Dec 2026 08:12:00 +0000",
+   "published_uk": "Fri 04 Dec 2026, 08:12 GMT",
+   "author": "Stewart Wilson"
+  },
   {
    "title": "Rangers loanee suffers relegation blow as disaster raises transfer questions",
    "link": "https://www.rangersreview.co.uk/news/26787976.rangers-loanee-suffers-relegation-transfer-questions-raised/",
@@ -155,33 +182,6 @@
    "published": "Tue, 01 Dec 2026 15:43:02 +0000",
    "published_uk": "Tue 01 Dec 2026, 15:43 GMT",
    "author": "The Rangers Review"
-  },
-  {
-   "title": "Rangers loan star reveals why he left Ibrox as new boss hails transformation",
-   "link": "https://www.rangersreview.co.uk/news/26776981.rangers-loanee-thelo-aasgaard-explains-anderlecht-move/",
-   "excerpt": "Rangers loan outcast Aasgaard insists he's loving life at Anderlecht after manager Bruno praised his recent form.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21222113/?type=app&htype=0",
-   "published": "Tue, 01 Dec 2026 09:54:00 +0000",
-   "published_uk": "Tue 01 Dec 2026, 09:54 GMT",
-   "author": "Mark Walker"
-  },
-  {
-   "title": "Rangers learn Dundee United referee as SFA confirm full Ibrox officiating team",
-   "link": "https://www.rangersreview.co.uk/news/26776617.rangers-vs-dundee-united-referee-confirmed-ibrox-clash/",
-   "excerpt": "McLean has been appointed referee for Rangers' Premiership clash with Dundee United at Ibrox on Wednesday night.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/20728504/?type=app&htype=0",
-   "published": "Tue, 01 Dec 2026 08:35:00 +0000",
-   "published_uk": "Tue 01 Dec 2026, 08:35 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers title winner 'serious contender' for return to management in higher division",
-   "link": "https://www.rangersreview.co.uk/news/26773909.ex-rangers-star-serious-contender-league-two-job/",
-   "excerpt": "Rangers title winner 'serious contender' for return to management in higher division",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21779188/?type=app&htype=0",
-   "published": "Mon, 30 Nov 2026 11:17:58 +0000",
-   "published_uk": "Mon 30 Nov 2026, 11:17 GMT",
-   "author": "Stewart Wilson"
   }
  ]
 }
