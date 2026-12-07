@@ -1,5 +1,5 @@
 {
- "fetched": "06 Dec 2026 07:44 GMT",
+ "fetched": "07 Dec 2026 07:42 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,28 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "The 4Lads Sunday Show LIVE",
+   "published": "2026-12-07T06:34:00+00:00",
+   "published_uk": "Mon 07 Dec 2026, 06:34 GMT",
+   "duration": "1h 11m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4123042012.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "This Is Ibrox",
+   "title": "RANGERS GET READY TO FACE HIBS BACK TO BACK",
+   "published": "2026-12-06T20:38:00+00:00",
+   "published_uk": "Sun 06 Dec 2026, 20:38 GMT",
+   "duration": "50 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9700639615.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/6427a834-ca4c-11ed-ad5b-dff52ac938bb/image/PP.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Rangers Review Podcast",
    "title": "Who starts against Hibs? | Do Rangers have big decisions to make on loanees?",
@@ -289,28 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG3343854400.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Club at 22",
-   "title": "Keep the Momentum Rolling! | Club Live",
-   "published": "2026-11-27T21:03:00+00:00",
-   "published_uk": "Fri 27 Nov 2026, 21:03 GMT",
-   "duration": "1h 00m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6168770776.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/0c1236ea-eaa6-11f1-bb0b-3b60fea9a0e6/image/77c6466fbd5e4dfce81c44af21505c82.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Penrice on Minsu importance | Who impressed in Rangers Euro youth clash?",
-   "published": "2026-11-27T11:07:00+00:00",
-   "published_uk": "Fri 27 Nov 2026, 11:07 GMT",
-   "duration": "54 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6619041983.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/602773fc-e98a-11f1-8a6f-2f673ba71684/image/0d053ce8c74f6c887e8b3d9e099cfea9.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
