@@ -1,8 +1,26 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "06 Dec 2026 07:44 GMT",
+ "fetched": "07 Dec 2026 07:42 GMT",
  "items": [
+  {
+   "title": "Rangers urged to lay down marker vs Hibs for Premier Sports Cup Final",
+   "link": "https://www.rangersreview.co.uk/news/26792748.rangers-urged-lay-marker-vs-hibs-premier-sports-cup-final/",
+   "excerpt": "Ryan Jack urges Rangers to beat Hibs in Scottish Premiership clash at Easter Road, laying down a marker before the Premier Sports Cup Final on December 13.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21806379/?type=app&htype=0",
+   "published": "Sun, 06 Dec 2026 12:08:01 +0000",
+   "published_uk": "Sun 06 Dec 2026, 12:08 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "‘The window’s opened early’: McInnes on Rangers’ Lawrence Shankland boost",
+   "link": "https://www.rangersreview.co.uk/news/26787630.mcinnes-believes-returning-shankland-like-new-rangers-recruit/",
+   "excerpt": "Derek McInnes reckons the return of captain Lawrence Shankland could be like a new signing as Rangers gear up for their Hibernian double-header.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21404136/?type=app&htype=0",
+   "published": "Sun, 06 Dec 2026 12:00:00 +0000",
+   "published_uk": "Sun 06 Dec 2026, 12:00 GMT",
+   "author": "Christopher Jack"
+  },
   {
    "title": "The new Rangers 'pattern' that renews belief in their quest for title glory",
    "link": "https://www.rangersreview.co.uk/news/26788870.rangers-pattern-renews-belief-title-bid/",
@@ -164,24 +182,6 @@
    "published": "Wed, 02 Dec 2026 08:43:00 +0000",
    "published_uk": "Wed 02 Dec 2026, 08:43 GMT",
    "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers hero offering fans personalised Christmas messages for £20",
-   "link": "https://www.rangersreview.co.uk/news/26780404.rangers-hero-offering-fans-personalised-xmas-messages-20/",
-   "excerpt": "Rangers hero offering fans personalised Christmas messages for £20",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21788809/?type=app&htype=15",
-   "published": "Tue, 01 Dec 2026 19:46:30 +0000",
-   "published_uk": "Tue 01 Dec 2026, 19:46 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Rangers changes debated as star handed 'world-class' praise",
-   "link": "https://www.rangersreview.co.uk/news/26779371.rangers-changes-debated-star-handed-world-class-praise/",
-   "excerpt": "Rangers changes debated as star handed 'world-class' praise",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21787375/?type=app&htype=0",
-   "published": "Tue, 01 Dec 2026 15:43:02 +0000",
-   "published_uk": "Tue 01 Dec 2026, 15:43 GMT",
-   "author": "The Rangers Review"
   }
  ]
 }
