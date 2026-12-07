@@ -466,8 +466,75 @@
  },
  "552339344fa6ead7@rangers-fixtures": {
   "fixture": "Mon 07 Dec 2026 20:00 Rangers @ Hibernian",
-  "status": "pending",
+  "status": "confirmed",
+  "formation": "4-2-3-1",
+  "absences": [],
+  "source_name": "BBC Sport",
   "source_url": "https://www.bbc.co.uk/sport/football/live/cw0k6d6y0615t",
-  "updated": "07 Dec 2026 18:47 GMT"
+  "updated": "07 Dec 2026 19:09 GMT",
+  "starting_xi": [
+   {
+    "name": "Pandur"
+   },
+   {
+    "name": "Penrice"
+   },
+   {
+    "name": "Fernandez"
+   },
+   {
+    "name": "Makhanya"
+   },
+   {
+    "name": "Rommens"
+   },
+   {
+    "name": "Raskin"
+   },
+   {
+    "name": "Neil"
+   },
+   {
+    "name": "Bouanani"
+   },
+   {
+    "name": "Kim Min-Su"
+   },
+   {
+    "name": "Gassama"
+   },
+   {
+    "name": "Naderi"
+   }
+  ],
+  "subs": [
+   {
+    "name": "T. Chukwuani"
+   },
+   {
+    "name": "F. Curtis"
+   },
+   {
+    "name": "V. Dragojević"
+   },
+   {
+    "name": "B. Godfrey"
+   },
+   {
+    "name": "L. Kelly"
+   },
+   {
+    "name": "K. Kelsy"
+   },
+   {
+    "name": "R. McCrorie"
+   },
+   {
+    "name": "B. Miovski"
+   },
+   {
+    "name": "K. Nedeljković"
+   }
+  ]
  }
 }
