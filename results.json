@@ -1,4 +1,54 @@
 {
+ "552339344fa6ead7@rangers-fixtures": {
+  "date": "2026-12-07",
+  "competition": "Scottish Premiership - 1st Phase",
+  "friendly": false,
+  "home": {
+   "team": "Hibernian",
+   "score": "1",
+   "ht": "0",
+   "goals": [
+    {
+     "player": "O. Elding",
+     "minute": "90'+6",
+     "type": ""
+    }
+   ],
+   "reds": [],
+   "et": null,
+   "pens": null,
+   "agg": null
+  },
+  "away": {
+   "team": "Rangers",
+   "score": "2",
+   "ht": "1",
+   "goals": [
+    {
+     "player": "R. Naderi",
+     "minute": "35'",
+     "type": "pen"
+    },
+    {
+     "player": "R. Naderi",
+     "minute": "66'",
+     "type": "pen"
+    }
+   ],
+   "reds": [],
+   "et": null,
+   "pens": null,
+   "agg": null
+  },
+  "venue": "Easter Road Stadium",
+  "home_away": "Away",
+  "status": "FT",
+  "kickoff_uk": "20:00",
+  "summary": "Hibernian 1 , Rangers 2 at Full time",
+  "attendance": null,
+  "source_url": "https://www.bbc.co.uk/sport/football/live/cw0k6d6y0615t",
+  "fetched": "07 Dec 2026 22:04 GMT"
+ },
  "bf03e0182bb9d6d3@rangers-fixtures": {
   "date": "2026-12-02",
   "competition": "Scottish Premiership - 1st Phase",
