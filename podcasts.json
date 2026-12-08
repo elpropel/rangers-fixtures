@@ -1,5 +1,5 @@
 {
- "fetched": "07 Dec 2026 07:42 GMT",
+ "fetched": "08 Dec 2026 07:45 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,50 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads Rangers Post match show - Sunshine on Leith",
+   "published": "2026-12-07T23:28:00+00:00",
+   "published_uk": "Mon 07 Dec 2026, 23:28 GMT",
+   "duration": "44 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4923027692.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Two Penalties, a Red Card & VAR Madness - Ten-man Rangers put Hibs to the Sword",
+   "published": "2026-12-07T22:52:00+00:00",
+   "published_uk": "Mon 07 Dec 2026, 22:52 GMT",
+   "duration": "34 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9058459793.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/edca7952-f290-11f1-8614-8370dc1107a7/image/0d0cd4bb31b8c0367748f6bec9e7968b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "This Is Ibrox",
+   "title": "Hibs vs Rangers | Match Reaction | Scottish Premiership",
+   "published": "2026-12-07T22:43:00+00:00",
+   "published_uk": "Mon 07 Dec 2026, 22:43 GMT",
+   "duration": "35 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9341790692.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b0d168f4-f28f-11f1-a402-cb0f7dad9f45/image/5881205f4a150914d9a213f91db79c68.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Does Bouanani start? A Shankland return? - The Rangers XI debate ahead of Hibs test",
+   "published": "2026-12-07T10:23:00+00:00",
+   "published_uk": "Mon 07 Dec 2026, 10:23 GMT",
+   "duration": "41 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG3506498070.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/458c8644-f228-11f1-b922-ff2080c64518/image/0bb25b1fc50fdc4b1a9348478349e856.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Four Lads Had A Dream",
    "title": "The 4Lads Sunday Show LIVE",
@@ -265,50 +309,6 @@
    "published_uk": "Sat 28 Nov 2026, 18:23 GMT",
    "duration": "15 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9847395736.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Rangers 2-1 Falkirk: Naderi seals DRAMATIC win to go top",
-   "published": "2026-11-28T18:03:00+00:00",
-   "published_uk": "Sat 28 Nov 2026, 18:03 GMT",
-   "duration": "41 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6345045348.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/001d5b52-eb56-11f1-be8c-0b1ac8d335ee/image/eb4f9e9b7a76a578ede8a9cb83df80bb.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Mark Walters INTERVIEW: Walter Smith, Graeme Souness and the current Rangers Squad.",
-   "published": "2026-11-28T10:26:00+00:00",
-   "published_uk": "Sat 28 Nov 2026, 10:26 GMT",
-   "duration": "33 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1441008567.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/509f50e4-0902-11f1-8ec4-7385d53bddcc/image/0ad3a1ad60a0330e84a21b42e16522da.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "This Is Ibrox",
-   "title": "Do Rangers Have the Bottle for Going Top?",
-   "published": "2026-11-28T09:46:00+00:00",
-   "published_uk": "Sat 28 Nov 2026, 09:46 GMT",
-   "duration": "33 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6425484146.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/a994168a-eb10-11f1-80c3-c726704b6279/image/e4f60b9b2f1f0449cd0fd82538d95b6e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Rangers Friday night podcast - Falkirk next for Dels Gers Machine",
-   "published": "2026-11-27T21:48:00+00:00",
-   "published_uk": "Fri 27 Nov 2026, 21:48 GMT",
-   "duration": "57 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG3343854400.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
