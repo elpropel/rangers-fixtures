@@ -1,8 +1,80 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "07 Dec 2026 07:42 GMT",
+ "fetched": "08 Dec 2026 07:45 GMT",
  "items": [
+  {
+   "title": "Hibs 1-2 Rangers FT: Naderi double wins it as Penrice sees red",
+   "link": "https://www.rangersreview.co.uk/news/26793249.hibs-1-2-rangers-ft-naderi-double-wins-penrice-sees-red/",
+   "excerpt": "Join the Rangers Review LIVE from Easter Road as Rangers face Hibernian in the Premiership.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21807204/?type=app&htype=0",
+   "published": "Mon, 07 Dec 2026 18:00:00 +0000",
+   "published_uk": "Mon 07 Dec 2026, 18:00 GMT",
+   "author": "Christopher Jack"
+  },
+  {
+   "title": "Todd Cantwell sends touching Philippe Clement message after recent announcement",
+   "link": "https://www.rangersreview.co.uk/news/26796343.todd-cantwell-sends-philippe-clement-message-update/",
+   "excerpt": "Former Rangers midfielder Cantwell has put his differences with Clement aside to send a message of support following the Belgian's medical leave announcement.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21812126/?type=app&htype=0",
+   "published": "Mon, 07 Dec 2026 16:37:00 +0000",
+   "published_uk": "Mon 07 Dec 2026, 16:37 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Derek McInnes names Rangers starting XI vs Hibernian",
+   "link": "https://www.rangersreview.co.uk/news/26796328.derek-mcinnes-names-rangers-starting-xi-vs-hibernian/",
+   "excerpt": "Derek McInnes has made XX changes to his Rangers XI to face Hibernian this evening.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21812070/?type=app&htype=0",
+   "published": "Mon, 07 Dec 2026 16:26:56 +0000",
+   "published_uk": "Mon 07 Dec 2026, 16:26 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Rangers stars see values soar by €11.5m as squad tops Premiership rankings",
+   "link": "https://www.rangersreview.co.uk/news/26795616.rangers-squad-value-hits-eur157m-ryan-naderi-rises-eur7-5m/",
+   "excerpt": "Rangers remain the most valuable squad in the Premiership following Transfermarkt's latest market value update, with several Ibrox stars receiving increases.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21655551/?type=app&htype=1",
+   "published": "Mon, 07 Dec 2026 14:58:00 +0000",
+   "published_uk": "Mon 07 Dec 2026, 14:58 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Derek McInnes recalls Rangers 'sucker punch' as Hibs revenge chance arrives",
+   "link": "https://www.rangersreview.co.uk/news/26794578.derek-mcinnes-sends-rangers-warning-ahead-hibs-matches/",
+   "excerpt": "McInnes insists Rangers cannot afford to take their eye off the ball against Hibernian tonight despite a Premier Sports Cup final against the same opposition",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21809393/?type=app&htype=0",
+   "published": "Mon, 07 Dec 2026 12:04:00 +0000",
+   "published_uk": "Mon 07 Dec 2026, 12:04 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Rangers team selection debate as Badredine Bouanani tipped for Hibs start",
+   "link": "https://www.rangersreview.co.uk/news/26794048.rangers-team-selection-debate-bouanani-tipped-hibs-start/",
+   "excerpt": "Rangers are finally back in action tonight after a long weekend without football as Derek McInnes takes his side to Easter Road to face Hibs.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21808733/?type=app&htype=0",
+   "published": "Mon, 07 Dec 2026 10:41:56 +0000",
+   "published_uk": "Mon 07 Dec 2026, 10:41 GMT",
+   "author": "The Rangers Review"
+  },
+  {
+   "title": "Ex-Rangers boss Philippe Clement on 'medical leave' as Norwich issue update",
+   "link": "https://www.rangersreview.co.uk/news/26793590.philippe-clement-medical-leave-ex-rangers-boss-steps-away/",
+   "excerpt": "Former Rangers manager Clement has taken a period of \"medical leave\" from his role as Norwich City head coach after undergoing a series of tests, according to the club.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/20409656/?type=app&htype=0",
+   "published": "Mon, 07 Dec 2026 09:33:00 +0000",
+   "published_uk": "Mon 07 Dec 2026, 09:33 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Hibernian vs Rangers: TV channel, live stream & kick-off time",
+   "link": "https://www.rangersreview.co.uk/news/26793537.hibs-vs-rangers-tv-channel-live-stream-kick-off-time/",
+   "excerpt": "Hibernian and Rangers meet in the Premiership on Monday night as both sides look to secure three important points at Easter Road.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/20867269/?type=app&htype=0",
+   "published": "Mon, 07 Dec 2026 09:17:00 +0000",
+   "published_uk": "Mon 07 Dec 2026, 09:17 GMT",
+   "author": "Stewart Wilson"
+  },
   {
    "title": "Rangers urged to lay down marker vs Hibs for Premier Sports Cup Final",
    "link": "https://www.rangersreview.co.uk/news/26792748.rangers-urged-lay-marker-vs-hibs-premier-sports-cup-final/",
@@ -110,78 +182,6 @@
    "published": "Thu, 03 Dec 2026 10:54:00 +0000",
    "published_uk": "Thu 03 Dec 2026, 10:54 GMT",
    "author": "The Rangers Review"
-  },
-  {
-   "title": "Derek McInnes reveals Minsu Kim Rangers emotion after 'unbelievable' Ibrox moment",
-   "link": "https://www.rangersreview.co.uk/news/26784310.mcinnes-minsu-rangers-emotion-unbelievable-ibrox-moment/",
-   "excerpt": "Derek McInnes reveals Minsu Kim Rangers emotion after 'unbelievable' Ibrox moment",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21794309/?type=app&htype=0",
-   "published": "Wed, 02 Dec 2026 22:30:55 +0000",
-   "published_uk": "Wed 02 Dec 2026, 22:30 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "McInnes explains Rangers changes as he turns to Celtic blueprint for Dundee Utd",
-   "link": "https://www.rangersreview.co.uk/news/26784181.mcinnes-explains-rangers-changes-turns-celtic-blueprint/",
-   "excerpt": "McInnes explains Rangers changes as he turns to Celtic blueprint for Dundee Utd",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21794117/?type=app&htype=7",
-   "published": "Wed, 02 Dec 2026 18:53:17 +0000",
-   "published_uk": "Wed 02 Dec 2026, 18:53 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Derek McInnes names Rangers line-up vs Dundee United, makes three changes",
-   "link": "https://www.rangersreview.co.uk/news/26781114.rangers-starting-line-up-vs-dundee-united-x-changes/",
-   "excerpt": "McInnes has named his Rangers starting line-up for tonight's Scottish Premiership clash against Dundee United at Ibrox.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21294160/?type=app&htype=0",
-   "published": "Wed, 02 Dec 2026 18:35:00 +0000",
-   "published_uk": "Wed 02 Dec 2026, 18:35 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers 3-0 Dundee Utd LIVE: Minsu Kim adds a third!",
-   "link": "https://www.rangersreview.co.uk/news/26781585.rangers-3-0-dundee-utd-live-minsu-kim-adds-third/",
-   "excerpt": "Join the Rangers Review LIVE from Ibrox as Derek McInnes' side look to maintain top spot in the Premiership with victory over Dundee United.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21790307/?type=app&htype=0",
-   "published": "Wed, 02 Dec 2026 18:00:00 +0000",
-   "published_uk": "Wed 02 Dec 2026, 18:00 GMT",
-   "author": "Blair Malloy"
-  },
-  {
-   "title": "Oscar Cortes opens up on Rangers struggles as winger reveals future ambition",
-   "link": "https://www.rangersreview.co.uk/news/26783944.rangers-outcast-opens-struggles-future-ambition/",
-   "excerpt": "Oscar Cortes opens up on Rangers struggles as winger reveals future ambition",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21793755/?type=app&htype=0",
-   "published": "Wed, 02 Dec 2026 17:09:04 +0000",
-   "published_uk": "Wed 02 Dec 2026, 17:09 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Rangers tipped to dish out a 'doing' as Premiership rivals sent ominous warning",
-   "link": "https://www.rangersreview.co.uk/news/26781879.rangers-tipped-give-premiership-rivals-doing/",
-   "excerpt": "Rangers have been tipped to dish out a heavy defeat to a Premiership rival as McInnes' side look to strengthen their grip on top spot.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21790749/?type=app&htype=0",
-   "published": "Wed, 02 Dec 2026 11:43:00 +0000",
-   "published_uk": "Wed 02 Dec 2026, 11:43 GMT",
-   "author": "The Rangers Review"
-  },
-  {
-   "title": "Derek McInnes joins Rangers supporters for special Football Memories session",
-   "link": "https://www.rangersreview.co.uk/news/26781782.derek-mcinnes-makes-special-rangers-football-memories-visit/",
-   "excerpt": "Derek McInnes brought smiles and stories to Ibrox as the Rangers boss paid a special visit to the club’s Football Memories group.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21790671/?type=app&htype=0",
-   "published": "Wed, 02 Dec 2026 11:24:07 +0000",
-   "published_uk": "Wed 02 Dec 2026, 11:24 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers v Dundee United: TV channel, live stream and kick-off time",
-   "link": "https://www.rangersreview.co.uk/news/26780772.rangers-v-dundee-utd-tv-channel-live-stream-kick-off/",
-   "excerpt": "Rangers will be looking to strengthen their grip on top spot in the Scottish Premiership when they welcome Dundee United to Ibrox on Wednesday.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/20455371/?type=app&htype=153",
-   "published": "Wed, 02 Dec 2026 08:43:00 +0000",
-   "published_uk": "Wed 02 Dec 2026, 08:43 GMT",
-   "author": "Stewart Wilson"
   }
  ]
 }
