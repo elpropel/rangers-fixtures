@@ -1,5 +1,5 @@
 {
- "fetched": "08 Dec 2026 07:45 GMT",
+ "fetched": "09 Dec 2026 07:44 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,39 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads Rangers FC History Show - Live",
+   "published": "2026-12-08T22:06:00+00:00",
+   "published_uk": "Tue 08 Dec 2026, 22:06 GMT",
+   "duration": "1h 21m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2673398167.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Heart and Hand",
+   "title": "Heart and Hand - Two Times, Two Times",
+   "published": "2026-12-08T18:20:00+00:00",
+   "published_uk": "Tue 08 Dec 2026, 18:20 GMT",
+   "duration": "49 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5237791147.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/0a1c955e-f331-11f1-9e42-332616e1abed/image/42f02929f30766d937db10b53d5d6de0.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Rangers’ Win at Hibs Was Deserved — But It Should Have Been Easier",
+   "published": "2026-12-08T10:15:00+00:00",
+   "published_uk": "Tue 08 Dec 2026, 10:15 GMT",
+   "duration": "33 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2604825512.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/3f783b4a-f2f0-11f1-a409-7331ad5d91c7/image/1819d27a7c35c2ce046e16eda7ca1d6b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Four Lads Had A Dream",
    "title": "4Lads Rangers Post match show - Sunshine on Leith",
@@ -276,39 +309,6 @@
    "published_uk": "Sun 29 Nov 2026, 22:30 GMT",
    "duration": "1h 10m",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6017601748.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Rangers Matchday, A view from the gantry - Rangers 2 - Falkirk 1",
-   "published": "2026-11-29T12:00:00+00:00",
-   "published_uk": "Sun 29 Nov 2026, 12:00 GMT",
-   "duration": "24 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4562669922.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "This Is Ibrox",
-   "title": "Rangers vs Falkirk | Match Reaction | Scottish Premiership",
-   "published": "2026-11-28T20:40:00+00:00",
-   "published_uk": "Sat 28 Nov 2026, 20:40 GMT",
-   "duration": "25 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5742898184.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/fc75ff34-eb6b-11f1-a0f0-973c09d4354f/image/d5b398f0aaaffc89b0ff4d9ddf7eb372.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Rangers Matchday - Pre-Match and Post-Match - Rangers 2 - Falkirk 1",
-   "published": "2026-11-28T18:23:00+00:00",
-   "published_uk": "Sat 28 Nov 2026, 18:23 GMT",
-   "duration": "15 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9847395736.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
