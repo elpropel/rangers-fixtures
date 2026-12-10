@@ -1,5 +1,5 @@
 {
- "fetched": "09 Dec 2026 07:44 GMT",
+ "fetched": "10 Dec 2026 07:49 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -13,21 +13,21 @@
    "feed": "https://feeds.megaphone.fm/COMG2031496775",
    "apple": "https://podcasts.apple.com/gb/podcast/rangers-review-podcast/id1576102198",
    "publisher": "The Rangers Review",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/509f50e4-0902-11f1-8ec4-7385d53bddcc/image/0ad3a1ad60a0330e84a21b42e16522da.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/509f50e4-0902-11f1-8ec4-7385d53bddcc/image/0ad3a1ad60a0330e84a21b42e16522da.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "name": "Four Lads Had A Dream",
    "feed": "https://feeds.megaphone.fm/COMG2286814492",
    "apple": "https://podcasts.apple.com/gb/podcast/four-lads-had-a-dream-rangers-podcast/id1709994185",
    "publisher": "Fourladshadadream",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "name": "This Is Ibrox",
    "feed": "https://feeds.megaphone.fm/COMG2126639377",
    "apple": "https://podcasts.apple.com/gb/podcast/this-is-ibrox-your-rangers-podcast/id1635653126",
    "publisher": "This Is Ibrox",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/6427a834-ca4c-11ed-ad5b-dff52ac938bb/image/PP.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/6427a834-ca4c-11ed-ad5b-dff52ac938bb/image/PP.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "name": "Club at 22",
@@ -40,13 +40,46 @@
  "episodes": [
   {
    "show": "Four Lads Had A Dream",
+   "title": "4Lads Rangers Midweek Podcast LIVE - Gers top, Minsu assault, refs and cup final!",
+   "published": "2026-12-09T19:56:00+00:00",
+   "published_uk": "Wed 09 Dec 2026, 19:56 GMT",
+   "duration": "49 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5017910806.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "This Is Ibrox",
+   "title": "SCOTTISH FOOTBALL IN MELTDOWN! Rangers Back On Top After Hibs Win",
+   "published": "2026-12-09T17:46:00+00:00",
+   "published_uk": "Wed 09 Dec 2026, 17:46 GMT",
+   "duration": "40 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4302202329.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/81219ab0-f3f8-11f1-9b53-9f8126d25fe2/image/efc597b9dcf66365eee3f533a68a615a.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "What was behind Neil's best showing since Old Firm? | Build-up begins",
+   "published": "2026-12-09T10:42:00+00:00",
+   "published_uk": "Wed 09 Dec 2026, 10:42 GMT",
+   "duration": "38 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG3571791396.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/2ecc570e-f3bd-11f1-b19b-a7bb71a2648b/image/653b397b9a97e1a7aa7e13f750cbd4e5.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Four Lads Had A Dream",
    "title": "4Lads Rangers FC History Show - Live",
    "published": "2026-12-08T22:06:00+00:00",
    "published_uk": "Tue 08 Dec 2026, 22:06 GMT",
    "duration": "1h 21m",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2673398167.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -68,7 +101,7 @@
    "duration": "33 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2604825512.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/3f783b4a-f2f0-11f1-a409-7331ad5d91c7/image/1819d27a7c35c2ce046e16eda7ca1d6b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/3f783b4a-f2f0-11f1-a409-7331ad5d91c7/image/1819d27a7c35c2ce046e16eda7ca1d6b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -79,7 +112,7 @@
    "duration": "44 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4923027692.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -90,7 +123,7 @@
    "duration": "34 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9058459793.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/edca7952-f290-11f1-8614-8370dc1107a7/image/0d0cd4bb31b8c0367748f6bec9e7968b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/edca7952-f290-11f1-8614-8370dc1107a7/image/0d0cd4bb31b8c0367748f6bec9e7968b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -101,7 +134,7 @@
    "duration": "35 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9341790692.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b0d168f4-f28f-11f1-a402-cb0f7dad9f45/image/5881205f4a150914d9a213f91db79c68.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b0d168f4-f28f-11f1-a402-cb0f7dad9f45/image/5881205f4a150914d9a213f91db79c68.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -112,7 +145,7 @@
    "duration": "41 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG3506498070.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/458c8644-f228-11f1-b922-ff2080c64518/image/0bb25b1fc50fdc4b1a9348478349e856.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/458c8644-f228-11f1-b922-ff2080c64518/image/0bb25b1fc50fdc4b1a9348478349e856.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -123,7 +156,7 @@
    "duration": "1h 11m",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4123042012.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -134,7 +167,7 @@
    "duration": "50 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9700639615.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/6427a834-ca4c-11ed-ad5b-dff52ac938bb/image/PP.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/6427a834-ca4c-11ed-ad5b-dff52ac938bb/image/PP.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -145,7 +178,7 @@
    "duration": "1h 01m",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1708958899.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b4993554-efd1-11f1-89a4-1fb641e9695f/image/c5b9042e2f7caa851ffa0ec8195dfcac.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b4993554-efd1-11f1-89a4-1fb641e9695f/image/c5b9042e2f7caa851ffa0ec8195dfcac.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -156,7 +189,7 @@
    "duration": "35 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG8273340717.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -178,7 +211,7 @@
    "duration": "40 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4257468742.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1ef948e0-ef04-11f1-bf2f-5fe37463d029/image/b0931e2035d9bff9dd19b595dbc159f8.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1ef948e0-ef04-11f1-bf2f-5fe37463d029/image/b0931e2035d9bff9dd19b595dbc159f8.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -189,7 +222,7 @@
    "duration": "25 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4122227775.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/6427a834-ca4c-11ed-ad5b-dff52ac938bb/image/PP.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/6427a834-ca4c-11ed-ad5b-dff52ac938bb/image/PP.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -200,7 +233,7 @@
    "duration": "35 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5549944646.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/fe4632a6-eea0-11f1-a5c5-838cc1631dcd/image/dbb0b285da6613cd0fba118d6bbd681e.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/fe4632a6-eea0-11f1-a5c5-838cc1631dcd/image/dbb0b285da6613cd0fba118d6bbd681e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -211,7 +244,7 @@
    "duration": "16 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9656827591.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -222,7 +255,7 @@
    "duration": "48 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6357614583.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/4d46c540-ee43-11f1-a1e4-ab7d0feb06c9/image/e67bd5ff7d139114c2577cad45f26b3b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/4d46c540-ee43-11f1-a1e4-ab7d0feb06c9/image/e67bd5ff7d139114c2577cad45f26b3b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -233,7 +266,7 @@
    "duration": "1h 29m",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG8172448219.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -244,7 +277,7 @@
    "duration": "43 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4769011196.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/10817d02-ed72-11f1-9be5-53fa972ab594/image/54304abd6a693e24de77aef9e0a21a9b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/10817d02-ed72-11f1-9be5-53fa972ab594/image/54304abd6a693e24de77aef9e0a21a9b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -255,7 +288,7 @@
    "duration": "1h 10m",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7394716473.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -278,39 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9024667031.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/df2aa9bc-ece1-11f1-af85-c7036d39293b/image/00194eeacde7a5d9c41d23c3fd57d237.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Rangers hit the SUMMIT | The big Falkirk talking points",
-   "published": "2026-11-30T12:05:00+00:00",
-   "published_uk": "Mon 30 Nov 2026, 12:05 GMT",
-   "duration": "1h 02m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG8635506848.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/4f22974c-ecb6-11f1-a4de-177401cb85e5/image/ee31ce89dddfb6dbde943682f21c7c81.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "This Is Ibrox",
-   "title": "Rangers Stay TOP!",
-   "published": "2026-11-30T07:00:00+00:00",
-   "published_uk": "Mon 30 Nov 2026, 07:00 GMT",
-   "duration": "1h 01m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7022395901.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/15845bd0-ec37-11f1-a411-8b9fda885b77/image/55d495687a3c25d8a1e048aba6bd6499.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Rangers Sunday show - Gers TOP after Falkirk Late Late show!",
-   "published": "2026-11-29T22:30:00+00:00",
-   "published_uk": "Sun 29 Nov 2026, 22:30 GMT",
-   "duration": "1h 10m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6017601748.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
