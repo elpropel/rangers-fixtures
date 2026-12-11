@@ -1,8 +1,89 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "10 Dec 2026 07:49 GMT",
+ "fetched": "11 Dec 2026 07:50 GMT",
  "items": [
+  {
+   "title": "Jim Gillespie delivers Rangers transfer update, reveals January plans",
+   "link": "https://www.rangersreview.co.uk/news/26808392.jim-gillespie-gives-rangers-january-transfer-window-update/",
+   "excerpt": "Rangers are expecting a \"relatively quiet\" January transfer window as the club continues to build towards its long-term ambitions.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/20471890/?type=app&htype=0",
+   "published": "Thu, 10 Dec 2026 17:14:00 +0000",
+   "published_uk": "Thu 10 Dec 2026, 17:14 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Rangers 'exploring' alcohol sales trial in major Ibrox move",
+   "link": "https://www.rangersreview.co.uk/news/26808309.rangers-exploring-alcohol-sales-trial-ibrox-matches/",
+   "excerpt": "Rangers are \"exploring\" the possibility of introducing alcohol sales at matches as part of a potential trial at Ibrox.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/20578034/?type=app&htype=122",
+   "published": "Thu, 10 Dec 2026 17:01:00 +0000",
+   "published_uk": "Thu 10 Dec 2026, 17:01 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Ian Durrant compares Rangers star to Paul Gascoigne and Brian Laudrup",
+   "link": "https://www.rangersreview.co.uk/news/26807372.rangers-star-compared-legendary-pair-sparkling-form/",
+   "excerpt": "Ian Durrant compares Rangers star to Paul Gascoigne and Brian Laudrup",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21827129/?type=app&htype=122",
+   "published": "Thu, 10 Dec 2026 14:55:58 +0000",
+   "published_uk": "Thu 10 Dec 2026, 14:55 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Ex-Rangers boss Steven Gerrard named among frontrunners for EFL Championship job",
+   "link": "https://www.rangersreview.co.uk/news/26806406.steven-gerrard-named-among-frontrunners-efl-job/",
+   "excerpt": "Ex-Rangers boss Steven Gerrard named among frontrunners for EFL Championship job",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21825719/?type=app&htype=16",
+   "published": "Thu, 10 Dec 2026 12:10:58 +0000",
+   "published_uk": "Thu 10 Dec 2026, 12:10 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Ryan Naderi hype explodes as another Rangers star faces transfer decision",
+   "link": "https://www.rangersreview.co.uk/news/26806004.naderi-hype-explodes-another-rangers-star-faces-transfer-decision/",
+   "excerpt": "Derek Clark is joined by Jonny McFarlane and Euan Robertson for Thursday's Rangers Review Morning Briefing, which opens with the deeply upsetting news that former Ibrox boss Philippe Clement has been diagnosed with…",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21825230/?type=app&htype=0",
+   "published": "Thu, 10 Dec 2026 11:17:45 +0000",
+   "published_uk": "Thu 10 Dec 2026, 11:17 GMT",
+   "author": "The Rangers Review"
+  },
+  {
+   "title": "Rangers announce first-ever Fan Festival as Ibrox legends launch July event",
+   "link": "https://www.rangersreview.co.uk/news/26804602.rangers-fan-festival-2027-glasgow-dates-tickets-event-details/",
+   "excerpt": "Rangers have announced that their first Fan Festival will be held in Glasgow next summer.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/20716808/?type=app&htype=0",
+   "published": "Thu, 10 Dec 2026 11:00:00 +0000",
+   "published_uk": "Thu 10 Dec 2026, 11:00 GMT",
+   "author": "Christopher Jack"
+  },
+  {
+   "title": "Barry Ferguson hails Rangers star's transformation but insists there's more to come",
+   "link": "https://www.rangersreview.co.uk/news/26805062.rangers-hero-hails-stars-transformation-theres-come/",
+   "excerpt": "Barry Ferguson hails Rangers star's transformation but insists there's more to come",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21357260/?type=app&htype=287",
+   "published": "Thu, 10 Dec 2026 08:45:15 +0000",
+   "published_uk": "Thu 10 Dec 2026, 08:45 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Rangers advisor Gretar Steinsson completes 49ers exit in move to MLS side",
+   "link": "https://www.rangersreview.co.uk/news/26804995.rangers-advisor-completes-49ers-exit-move-mls-side/",
+   "excerpt": "Rangers advisor Gretar Steinsson completes 49ers exit in move to MLS side",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21824046/?type=app&htype=156",
+   "published": "Thu, 10 Dec 2026 08:19:11 +0000",
+   "published_uk": "Thu 10 Dec 2026, 08:19 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Why Rangers have best title chance for years as 49ers sent transfer message",
+   "link": "https://www.rangersreview.co.uk/news/26804913.rangers-best-chance-years-49ers-get-transfer-message/",
+   "excerpt": "Why Rangers have best title chance for years as 49ers sent transfer message",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21823947/?type=app&htype=0",
+   "published": "Thu, 10 Dec 2026 07:22:54 +0000",
+   "published_uk": "Thu 10 Dec 2026, 07:22 GMT",
+   "author": "Blair Meikle"
+  },
   {
    "title": "Rangers coaching target reveals 'data' blueprint for set-piece success",
    "link": "https://www.rangersreview.co.uk/news/26804825.rangers-set-piece-coach-target-dave-hibbert-reveals-methods/",
@@ -100,87 +181,6 @@
    "thumb": "https://www.rangersreview.co.uk/resources/images/20351654/?type=app&htype=0",
    "published": "Tue, 08 Dec 2026 21:45:00 +0000",
    "published_uk": "Tue 08 Dec 2026, 21:45 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers penalty conspiracy debunked as earlier frame revealed",
-   "link": "https://www.rangersreview.co.uk/news/26800810.rangers-penalty-conspiracy-debunked-hibs-image-emerges/",
-   "excerpt": "Fresh evidence has emerged in the controversy surrounding Rangers' retaken penalty during Monday night's 2-1 victory over Hibernian",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21818559/?type=app&htype=0",
-   "published": "Tue, 08 Dec 2026 21:04:00 +0000",
-   "published_uk": "Tue 08 Dec 2026, 21:04 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "This one area that needs work for Rangers but why it is not overly concerning",
-   "link": "https://www.rangersreview.co.uk/news/26799443.one-area-needs-work-rangers-isnt-concerning/",
-   "excerpt": "This one area that needs work for Rangers but why it is not overly concerning",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21816645/?type=app&htype=0",
-   "published": "Tue, 08 Dec 2026 14:47:00 +0000",
-   "published_uk": "Tue 08 Dec 2026, 14:47 GMT",
-   "author": "The Rangers Review"
-  },
-  {
-   "title": "Andy Halliday names two Premiership stars he'd take at Rangers 'in a minute'",
-   "link": "https://www.rangersreview.co.uk/news/26798213.ex-rangers-star-names-two-spfl-players-take-in-minute/",
-   "excerpt": "Andy Halliday names two Premiership stars he'd take at Rangers 'in a minute'",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21814802/?type=app&htype=53",
-   "published": "Tue, 08 Dec 2026 11:25:30 +0000",
-   "published_uk": "Tue 08 Dec 2026, 11:25 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Rangers fans group blasts Hibs cup final ticket allocation after Easter Road turnout",
-   "link": "https://www.rangersreview.co.uk/news/26797067.rangers-fan-group-blasts-hibs-final-allocation-home-turnout/",
-   "excerpt": "Rangers fans group blasts Hibs cup final ticket allocation after Easter Road turnout",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21813239/?type=app&htype=134",
-   "published": "Tue, 08 Dec 2026 07:07:53 +0000",
-   "published_uk": "Tue 08 Dec 2026, 07:07 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Hibs 1-2 Rangers FT: Naderi double wins it as Penrice sees red",
-   "link": "https://www.rangersreview.co.uk/news/26793249.hibs-1-2-rangers-ft-naderi-double-wins-penrice-sees-red/",
-   "excerpt": "Join the Rangers Review LIVE from Easter Road as Rangers face Hibernian in the Premiership.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21807204/?type=app&htype=0",
-   "published": "Mon, 07 Dec 2026 18:00:00 +0000",
-   "published_uk": "Mon 07 Dec 2026, 18:00 GMT",
-   "author": "Christopher Jack"
-  },
-  {
-   "title": "Todd Cantwell sends touching Philippe Clement message after recent announcement",
-   "link": "https://www.rangersreview.co.uk/news/26796343.todd-cantwell-sends-philippe-clement-message-update/",
-   "excerpt": "Former Rangers midfielder Cantwell has put his differences with Clement aside to send a message of support following the Belgian's medical leave announcement.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21812126/?type=app&htype=0",
-   "published": "Mon, 07 Dec 2026 16:37:00 +0000",
-   "published_uk": "Mon 07 Dec 2026, 16:37 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Derek McInnes names Rangers starting XI vs Hibernian",
-   "link": "https://www.rangersreview.co.uk/news/26796328.derek-mcinnes-names-rangers-starting-xi-vs-hibernian/",
-   "excerpt": "Derek McInnes has made XX changes to his Rangers XI to face Hibernian this evening.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21812070/?type=app&htype=0",
-   "published": "Mon, 07 Dec 2026 16:26:56 +0000",
-   "published_uk": "Mon 07 Dec 2026, 16:26 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers stars see values soar by €11.5m as squad tops Premiership rankings",
-   "link": "https://www.rangersreview.co.uk/news/26795616.rangers-squad-value-hits-eur157m-ryan-naderi-rises-eur7-5m/",
-   "excerpt": "Rangers remain the most valuable squad in the Premiership following Transfermarkt's latest market value update, with several Ibrox stars receiving increases.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21655551/?type=app&htype=1",
-   "published": "Mon, 07 Dec 2026 14:58:00 +0000",
-   "published_uk": "Mon 07 Dec 2026, 14:58 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Derek McInnes recalls Rangers 'sucker punch' as Hibs revenge chance arrives",
-   "link": "https://www.rangersreview.co.uk/news/26794578.derek-mcinnes-sends-rangers-warning-ahead-hibs-matches/",
-   "excerpt": "McInnes insists Rangers cannot afford to take their eye off the ball against Hibernian tonight despite a Premier Sports Cup final against the same opposition",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21809393/?type=app&htype=0",
-   "published": "Mon, 07 Dec 2026 12:04:00 +0000",
-   "published_uk": "Mon 07 Dec 2026, 12:04 GMT",
    "author": "Stewart Wilson"
   }
  ]
