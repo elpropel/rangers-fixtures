@@ -1,12 +1,12 @@
 {
- "fetched": "10 Dec 2026 07:49 GMT",
+ "fetched": "11 Dec 2026 07:50 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
    "feed": "https://feeds.megaphone.fm/COMG9286359584",
    "apple": "https://podcasts.apple.com/gb/podcast/heart-and-hand-the-rangers-podcast/id385998721",
    "publisher": "Heart and Hand",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/0eea3758-1c7b-11ed-975b-db8af4cb427e/image/H_H-Badge.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/0eea3758-1c7b-11ed-975b-db8af4cb427e/image/H_H-Badge.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
   },
   {
    "name": "Rangers Review Podcast",
@@ -38,6 +38,39 @@
   }
  ],
  "episodes": [
+  {
+   "show": "This Is Ibrox",
+   "title": "BRING IT HOME RANGERS! Cup Final Preview!",
+   "published": "2026-12-10T20:24:00+00:00",
+   "published_uk": "Thu 10 Dec 2026, 20:24 GMT",
+   "duration": "37 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7094386872.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b581cfca-f4d7-11f1-9856-ab302340ef47/image/62d5c7f4f7e75e286e8d07221a176b8b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Heart and Hand",
+   "title": "Heart and Hand Extra - The Next Step",
+   "published": "2026-12-10T19:00:00+00:00",
+   "published_uk": "Thu 10 Dec 2026, 19:00 GMT",
+   "duration": "1h 17m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG8556699493.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/951f83cc-f4b8-11f1-992a-533979fac0a6/image/d2d4bf4b137b729622362f9f5eaee663.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "McInnes hits out at VAR reaction | Rangers eye set-piece coach | Steinsson departs",
+   "published": "2026-12-10T11:26:00+00:00",
+   "published_uk": "Thu 10 Dec 2026, 11:26 GMT",
+   "duration": "1h 09m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7313467648.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/917d94ba-f48c-11f1-9603-77c809735054/image/8ec9d147afffe638e1557ddbcac93cf3.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Four Lads Had A Dream",
    "title": "4Lads Rangers Midweek Podcast LIVE - Gers top, Minsu assault, refs and cup final!",
@@ -90,7 +123,7 @@
    "duration": "49 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5237791147.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/0a1c955e-f331-11f1-9e42-332616e1abed/image/42f02929f30766d937db10b53d5d6de0.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/0a1c955e-f331-11f1-9e42-332616e1abed/image/42f02929f30766d937db10b53d5d6de0.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -200,7 +233,7 @@
    "duration": "58 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG8244404668.mp3",
    "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/10a16496-ef39-11f1-b023-4f3ade291d00/image/47d5032e51224494b51fa1add42468fa.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/10a16496-ef39-11f1-b023-4f3ade291d00/image/47d5032e51224494b51fa1add42468fa.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   },
   {
@@ -278,39 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4769011196.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/10817d02-ed72-11f1-9be5-53fa972ab594/image/54304abd6a693e24de77aef9e0a21a9b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Rangers Monday night LIVE - United next for table topping Gers!",
-   "published": "2026-11-30T23:03:00+00:00",
-   "published_uk": "Mon 30 Nov 2026, 23:03 GMT",
-   "duration": "1h 10m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7394716473.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Club at 22",
-   "title": "RANGERS TO THE TOP! | Club Deck Corner",
-   "published": "2026-11-30T21:03:00+00:00",
-   "published_uk": "Mon 30 Nov 2026, 21:03 GMT",
-   "duration": "59 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6272605966.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/93f816bc-ed01-11f1-909c-f3f82bf3705d/image/3a758e64f53fa82d645e11adcdf08fee.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Heart and Hand",
-   "title": "Heart and Hand Flagship - The Rangers Rollercoaster!",
-   "published": "2026-11-30T17:40:00+00:00",
-   "published_uk": "Mon 30 Nov 2026, 17:40 GMT",
-   "duration": "59 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9024667031.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/df2aa9bc-ece1-11f1-af85-c7036d39293b/image/00194eeacde7a5d9c41d23c3fd57d237.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
