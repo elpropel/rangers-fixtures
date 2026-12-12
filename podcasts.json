@@ -1,5 +1,5 @@
 {
- "fetched": "11 Dec 2026 07:50 GMT",
+ "fetched": "12 Dec 2026 07:47 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,28 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads Rangers Friday Podcast LIVE - Time for silverware!",
+   "published": "2026-12-11T23:21:00+00:00",
+   "published_uk": "Fri 11 Dec 2026, 23:21 GMT",
+   "duration": "46 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5673159519.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Rangers' January transfer plans revealed | Minsu Kim likened to Ibrox greats",
+   "published": "2026-12-11T10:32:00+00:00",
+   "published_uk": "Fri 11 Dec 2026, 10:32 GMT",
+   "duration": "40 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7674336290.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/370c2984-f54e-11f1-8a7d-63fc200d913a/image/f1a66da62a86208f1dc5da63cb9fb9f4.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "This Is Ibrox",
    "title": "BRING IT HOME RANGERS! Cup Final Preview!",
@@ -289,28 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6357614583.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/4d46c540-ee43-11f1-a1e4-ab7d0feb06c9/image/e67bd5ff7d139114c2577cad45f26b3b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads This Week in History - LIVE",
-   "published": "2026-12-01T20:51:00+00:00",
-   "published_uk": "Tue 01 Dec 2026, 20:51 GMT",
-   "duration": "1h 29m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG8172448219.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "McInnes Presser Headlines | Who Starts vs Dundee United?",
-   "published": "2026-12-01T10:29:00+00:00",
-   "published_uk": "Tue 01 Dec 2026, 10:29 GMT",
-   "duration": "43 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4769011196.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/10817d02-ed72-11f1-9be5-53fa972ab594/image/54304abd6a693e24de77aef9e0a21a9b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
