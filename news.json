@@ -1,8 +1,98 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "11 Dec 2026 07:50 GMT",
+ "fetched": "12 Dec 2026 07:47 GMT",
  "items": [
+  {
+   "title": "Hibs vs Rangers: TV channel, live stream & kick-off time",
+   "link": "https://www.rangersreview.co.uk/news/26812410.rangers-vs-hibs-tv-channel-live-stream-kick-off-time/",
+   "excerpt": "Rangers and Hibernian meet at Hampden on Sunday afternoon as both clubs look to lift the first major domestic trophy of the season.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/20313463/?type=app&htype=0",
+   "published": "Fri, 11 Dec 2026 22:58:00 +0000",
+   "published_uk": "Fri 11 Dec 2026, 22:58 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "The Rangers 'embarrassment' that will help shape Derek McInnes' team selection",
+   "link": "https://www.rangersreview.co.uk/news/26812271.rangers-derek-mcinnes-recalls-painful-final-omission/",
+   "excerpt": "McInnes has revealed how the heartbreak of being dropped for a Rangers cup final has shaped his approach to team selection",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21834803/?type=app&htype=0",
+   "published": "Fri, 11 Dec 2026 20:12:00 +0000",
+   "published_uk": "Fri 11 Dec 2026, 20:12 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Derek McInnes makes 'successful' Rangers vow as he opens up on lifelong dream",
+   "link": "https://www.rangersreview.co.uk/news/26812240.derek-mcinnes-makes-rangers-success-vow-ahead-cup-final/",
+   "excerpt": "McInnes has admitted he always dreamed of managing Rangers but insists his ambition is to become a successful manager rather than fulfil a lifelong ambition.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21834724/?type=app&htype=0",
+   "published": "Fri, 11 Dec 2026 19:19:00 +0000",
+   "published_uk": "Fri 11 Dec 2026, 19:19 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Rangers outline potential celebration plans if they win Premier Sports Cup",
+   "link": "https://www.rangersreview.co.uk/news/26811956.rangers-celebration-plans-win-premier-sports-cup/",
+   "excerpt": "Rangers have confirmed plans to welcome the team back to Ibrox should they defeat Hibernian in Sunday's Premier Sports Cup final.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21834156/?type=app&htype=0",
+   "published": "Fri, 11 Dec 2026 17:05:00 +0000",
+   "published_uk": "Fri 11 Dec 2026, 17:05 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Rangers face SPFL disciplinary action over pyrotechnics display",
+   "link": "https://www.rangersreview.co.uk/news/26811469.rangers-face-spfl-disciplinary-proceedings-pyro-display/",
+   "excerpt": "Rangers are facing disciplinary proceedings from the SPFL following an organised pyrotechnics display during their Premiership match vs Motherwell last month.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21833388/?type=app&htype=0",
+   "published": "Fri, 11 Dec 2026 15:42:00 +0000",
+   "published_uk": "Fri 11 Dec 2026, 15:42 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Dan Neil makes Lawrence Shankland Rangers Premier Sports Cup final promise",
+   "link": "https://www.rangersreview.co.uk/news/26810487.dan-neil-makes-lawrence-shankland-rangers-cup-final-promise/",
+   "excerpt": "Dan Neil makes Lawrence Shankland Rangers Premier Sports Cup final promise",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21477717/?type=app&htype=0",
+   "published": "Fri, 11 Dec 2026 12:56:00 +0000",
+   "published_uk": "Fri 11 Dec 2026, 12:56 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Rangers U19s learn draw for last 32 of UEFA Youth League after AZ Alkmaar win",
+   "link": "https://www.rangersreview.co.uk/news/26809951.rangers-u19s-learn-draw-last-32-uefa-youth-league/",
+   "excerpt": "Rangers U19s learn draw for last 32 of UEFA Youth League after AZ Alkmaar win",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21831213/?type=app&htype=59",
+   "published": "Fri, 11 Dec 2026 11:36:34 +0000",
+   "published_uk": "Fri 11 Dec 2026, 11:36 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Rangers star told his place should be under threat amid Lawrence Shankland debate",
+   "link": "https://www.rangersreview.co.uk/news/26809820.rangers-star-told-place-threat-amid-shankland-debate/",
+   "excerpt": "Rangers star told his place should be under threat amid Lawrence Shankland debate",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21831010/?type=app&htype=122",
+   "published": "Fri, 11 Dec 2026 11:14:19 +0000",
+   "published_uk": "Fri 11 Dec 2026, 11:14 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Thelo Aasgaard makes Rangers transfer admission as he opens up on Anderlecht loan",
+   "link": "https://www.rangersreview.co.uk/news/26809229.rangers-loanee-makes-transfer-admission-opens-future/",
+   "excerpt": "Thelo Aasgaard makes Rangers transfer admission as he opens up on Anderlecht loan",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21830117/?type=app&htype=42",
+   "published": "Fri, 11 Dec 2026 09:36:42 +0000",
+   "published_uk": "Fri 11 Dec 2026, 09:36 GMT",
+   "author": "Mark Walker"
+  },
+  {
+   "title": "Tearful ex-Rangers coach 'completely shattered' by devastating Philippe Clement news",
+   "link": "https://www.rangersreview.co.uk/news/26808898.tearful-ex-rangers-coach-opens-devastating-clement-news/",
+   "excerpt": "Tearful ex-Rangers coach 'completely shattered' by devastating Philippe Clement news",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21829784/?type=app&htype=270",
+   "published": "Fri, 11 Dec 2026 07:43:45 +0000",
+   "published_uk": "Fri 11 Dec 2026, 07:43 GMT",
+   "author": "Blair Meikle"
+  },
   {
    "title": "Jim Gillespie delivers Rangers transfer update, reveals January plans",
    "link": "https://www.rangersreview.co.uk/news/26808392.jim-gillespie-gives-rangers-january-transfer-window-update/",
@@ -91,96 +181,6 @@
    "thumb": "https://www.rangersreview.co.uk/resources/images/21823784/?type=app&htype=0",
    "published": "Wed, 09 Dec 2026 22:48:00 +0000",
    "published_uk": "Wed 09 Dec 2026, 22:48 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Philippe Clement reveals cancer diagnosis as ex-Rangers boss pens emotional message",
-   "link": "https://www.rangersreview.co.uk/news/26804517.ex-rangers-boss-philippe-clement-reveals-cancer-diagnosis/",
-   "excerpt": "Former Rangers manager Clement has revealed he has been diagnosed with pancreatic cancer and will undergo chemotherapy before surgery in the coming months.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21026781/?type=app&htype=117",
-   "published": "Wed, 09 Dec 2026 17:30:00 +0000",
-   "published_uk": "Wed 09 Dec 2026, 17:30 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers coaching staff latest as club draw up six-man shortlist for set-piece role",
-   "link": "https://www.rangersreview.co.uk/news/26804354.rangers-work-six-man-shortlist-add-derek-mcinnes-staff/",
-   "excerpt": "The Rangers Review understands Wycombe Wanderers coach Dave Hibbert is one of a handful of candidates under consideration for the position.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/20353090/?type=app&htype=0",
-   "published": "Wed, 09 Dec 2026 16:51:34 +0000",
-   "published_uk": "Wed 09 Dec 2026, 16:51 GMT",
-   "author": "Christopher Jack"
-  },
-  {
-   "title": "Derek McInnes reveals Rangers cup final dilemma as returning duo push for places",
-   "link": "https://www.rangersreview.co.uk/news/26804086.rangers-derek-mcinnes-delivers-cup-final-duo-fitness-news/",
-   "excerpt": "McInnes insists Shankland and Devlin are desperate to play their part in Rangers' Premier Sports Cup final against Hibernian.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21096476/?type=app&htype=0",
-   "published": "Wed, 09 Dec 2026 16:18:00 +0000",
-   "published_uk": "Wed 09 Dec 2026, 16:18 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers discover Hibs cup final referee as Hampden appointment confirmed",
-   "link": "https://www.rangersreview.co.uk/news/26803788.nick-walsh-named-referee-rangers-v-hibs-cup-final/",
-   "excerpt": "Walsh has been appointed referee for Rangers' Premier Sports Cup final against Hibernian at Hampden on Sunday.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/20295208/?type=app&htype=0",
-   "published": "Wed, 09 Dec 2026 15:32:00 +0000",
-   "published_uk": "Wed 09 Dec 2026, 15:32 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Why McInnes was baffled by Rangers penalty backlash as he points to hypocrisy",
-   "link": "https://www.rangersreview.co.uk/news/26803340.mcinnes-baffled-rangers-var-backlash-amid-hypocrisy/",
-   "excerpt": "Why McInnes was baffled by Rangers penalty backlash as he points to hypocrisy",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21821593/?type=app&htype=23",
-   "published": "Wed, 09 Dec 2026 14:13:57 +0000",
-   "published_uk": "Wed 09 Dec 2026, 14:13 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Bologna's Lewis Ferguson makes decision on future amid Rangers transfer speculation",
-   "link": "https://www.rangersreview.co.uk/news/26801529.lewis-ferguson-makes-decision-future-amid-rangers-transfer-talk/",
-   "excerpt": "Lewis Ferguson makes decision on future amid Rangers transfer speculation",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21819466/?type=app&htype=0",
-   "published": "Wed, 09 Dec 2026 10:05:46 +0000",
-   "published_uk": "Wed 09 Dec 2026, 10:05 GMT",
-   "author": "Mark Walker"
-  },
-  {
-   "title": "Rangers star could be worth £20m as Kevin Thomson makes bold prediction",
-   "link": "https://www.rangersreview.co.uk/news/26801122.rangers-star-worth-20m-ibrox-hero-makes-big-claim/",
-   "excerpt": "Rangers star could be worth £20m as Kevin Thomson makes bold prediction",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21818983/?type=app&htype=0",
-   "published": "Wed, 09 Dec 2026 08:46:47 +0000",
-   "published_uk": "Wed 09 Dec 2026, 08:46 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Dundee United boss Jim Goodwin details talks with Rangers on Lyall Cameron's future",
-   "link": "https://www.rangersreview.co.uk/news/26801022.dundee-united-boss-details-rangers-talks-camerons-future/",
-   "excerpt": "Dundee United boss Jim Goodwin details talks with Rangers on Lyall Cameron's future",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21818852/?type=app&htype=85",
-   "published": "Wed, 09 Dec 2026 07:48:31 +0000",
-   "published_uk": "Wed 09 Dec 2026, 07:48 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "After being part of Rangers' unbeaten title triumph, here is why I still felt down",
-   "link": "https://www.rangersreview.co.uk/news/26801000.felt-despite-part-rangers-unbaten-title-win/",
-   "excerpt": "After being part of Rangers' unbeaten title triumph, here is why I still felt down",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21818833/?type=app&htype=174",
-   "published": "Wed, 09 Dec 2026 07:31:45 +0000",
-   "published_uk": "Wed 09 Dec 2026, 07:31 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Ten-man Rangers stun AZ Alkmaar with dramatic UEFA Youth League penalty triumph",
-   "link": "https://www.rangersreview.co.uk/news/26800828.rangers-beat-az-alkmaar-penalties-uefa-youth-league/",
-   "excerpt": "Rangers Under-19s produced a remarkable comeback to defeat AZ Alkmaar on penalties and book their place in the knockout stages of the Youth League.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/20351654/?type=app&htype=0",
-   "published": "Tue, 08 Dec 2026 21:45:00 +0000",
-   "published_uk": "Tue 08 Dec 2026, 21:45 GMT",
    "author": "Stewart Wilson"
   }
  ]
