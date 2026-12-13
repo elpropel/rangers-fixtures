@@ -1,8 +1,17 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "12 Dec 2026 07:47 GMT",
+ "fetched": "13 Dec 2026 07:48 GMT",
  "items": [
+  {
+   "title": "Ex Rangers boss Gio van Bronckhorst gets board backing amid 10-game winless crisis",
+   "link": "https://www.rangersreview.co.uk/news/26812817.ex-rangers-boss-gio-van-bronckhorst-backed-amid-10-game-winless-crisis/",
+   "excerpt": "Giovanni van Bronckhorst says he has Feyenoord board backing despite a club-record 10-game winless run, as pressure builds before Groningen clash today.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21049047/?type=app&htype=44",
+   "published": "Sat, 12 Dec 2026 11:18:32 +0000",
+   "published_uk": "Sat 12 Dec 2026, 11:18 GMT",
+   "author": "Stewart Wilson"
+  },
   {
    "title": "Hibs vs Rangers: TV channel, live stream & kick-off time",
    "link": "https://www.rangersreview.co.uk/news/26812410.rangers-vs-hibs-tv-channel-live-stream-kick-off-time/",
@@ -173,15 +182,6 @@
    "published": "Thu, 10 Dec 2026 07:22:54 +0000",
    "published_uk": "Thu 10 Dec 2026, 07:22 GMT",
    "author": "Blair Meikle"
-  },
-  {
-   "title": "Rangers coaching target reveals 'data' blueprint for set-piece success",
-   "link": "https://www.rangersreview.co.uk/news/26804825.rangers-set-piece-coach-target-dave-hibbert-reveals-methods/",
-   "excerpt": "Rangers coaching candidate Hibbert has revealed the data-driven approach behind his set-piece philosophy as McInnes looks to strengthen his Ibrox backroom team.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21823784/?type=app&htype=0",
-   "published": "Wed, 09 Dec 2026 22:48:00 +0000",
-   "published_uk": "Wed 09 Dec 2026, 22:48 GMT",
-   "author": "Stewart Wilson"
   }
  ]
 }
