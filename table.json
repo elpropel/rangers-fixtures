@@ -1,8 +1,8 @@
 {
  "league": "Scottish Premiership",
  "source_url": "https://www.bbc.co.uk/sport/football/scottish-premiership/table",
- "bbc_updated": "8th December 2026 at 10:40",
- "fetched": "12 Dec 2026 07:47 GMT",
+ "bbc_updated": "13th December 2026 at 01:23",
+ "fetched": "13 Dec 2026 07:49 GMT",
  "rows": [
   {
    "pos": 1,
@@ -67,41 +67,41 @@
   {
    "pos": 4,
    "team": "Falkirk",
-   "p": 17,
+   "p": 18,
    "w": 7,
-   "d": 4,
+   "d": 5,
    "l": 6,
    "gf": 24,
    "ga": 19,
    "gd": 5,
-   "pts": 25,
+   "pts": 26,
    "form": [
-    "W",
     "W",
     "W",
     "L",
     "D",
-    "L"
+    "L",
+    "D"
    ]
   },
   {
    "pos": 5,
    "team": "Dundee United",
-   "p": 16,
+   "p": 17,
    "w": 6,
    "d": 5,
-   "l": 5,
+   "l": 6,
    "gf": 25,
-   "ga": 28,
-   "gd": -3,
+   "ga": 30,
+   "gd": -5,
    "pts": 23,
    "form": [
-    "D",
     "D",
     "W",
     "L",
     "L",
-    "W"
+    "W",
+    "L"
    ]
   },
   {
@@ -127,25 +127,85 @@
   {
    "pos": 7,
    "team": "Dundee",
-   "p": 17,
+   "p": 18,
    "w": 6,
    "d": 2,
-   "l": 9,
-   "gf": 21,
-   "ga": 30,
-   "gd": -9,
+   "l": 10,
+   "gf": 22,
+   "ga": 33,
+   "gd": -11,
    "pts": 20,
    "form": [
     "L",
     "L",
     "L",
     "L",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "pos": 8,
+   "team": "St. Mirren",
+   "p": 18,
+   "w": 6,
+   "d": 2,
+   "l": 10,
+   "gf": 20,
+   "ga": 36,
+   "gd": -16,
+   "pts": 20,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "W",
     "L",
     "W"
    ]
   },
   {
-   "pos": 8,
+   "pos": 9,
+   "team": "Aberdeen",
+   "p": 18,
+   "w": 5,
+   "d": 3,
+   "l": 10,
+   "gf": 22,
+   "ga": 29,
+   "gd": -7,
+   "pts": 18,
+   "form": [
+    "W",
+    "L",
+    "W",
+    "L",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "pos": 10,
+   "team": "Kilmarnock",
+   "p": 18,
+   "w": 5,
+   "d": 3,
+   "l": 10,
+   "gf": 24,
+   "ga": 37,
+   "gd": -13,
+   "pts": 18,
+   "form": [
+    "L",
+    "L",
+    "W",
+    "L",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "pos": 11,
    "team": "Motherwell",
    "p": 17,
    "w": 4,
@@ -165,27 +225,7 @@
    ]
   },
   {
-   "pos": 9,
-   "team": "Aberdeen",
-   "p": 17,
-   "w": 5,
-   "d": 2,
-   "l": 10,
-   "gf": 22,
-   "ga": 29,
-   "gd": -7,
-   "pts": 17,
-   "form": [
-    "L",
-    "W",
-    "L",
-    "W",
-    "L",
-    "L"
-   ]
-  },
-  {
-   "pos": 10,
+   "pos": 12,
    "team": "Hibernian",
    "p": 17,
    "w": 5,
@@ -202,46 +242,6 @@
     "L",
     "W",
     "L"
-   ]
-  },
-  {
-   "pos": 11,
-   "team": "St. Mirren",
-   "p": 17,
-   "w": 5,
-   "d": 2,
-   "l": 10,
-   "gf": 18,
-   "ga": 36,
-   "gd": -18,
-   "pts": 17,
-   "form": [
-    "L",
-    "L",
-    "L",
-    "L",
-    "W",
-    "L"
-   ]
-  },
-  {
-   "pos": 12,
-   "team": "Kilmarnock",
-   "p": 17,
-   "w": 4,
-   "d": 3,
-   "l": 10,
-   "gf": 21,
-   "ga": 36,
-   "gd": -15,
-   "pts": 15,
-   "form": [
-    "D",
-    "L",
-    "L",
-    "W",
-    "L",
-    "W"
    ]
   }
  ]
