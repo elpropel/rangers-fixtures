@@ -1,8 +1,8 @@
 {
  "league": "Scottish Premiership",
  "source_url": "https://www.bbc.co.uk/sport/football/scottish-premiership/table",
- "bbc_updated": "13th December 2026 at 01:23",
- "fetched": "13 Dec 2026 07:49 GMT",
+ "bbc_updated": "13th December 2026 at 16:50",
+ "fetched": "13 Dec 2026 17:05 GMT",
  "rows": [
   {
    "pos": 1,
@@ -47,17 +47,17 @@
   {
    "pos": 3,
    "team": "Heart of Midlothian",
-   "p": 16,
-   "w": 10,
+   "p": 17,
+   "w": 11,
    "d": 2,
    "l": 4,
-   "gf": 46,
+   "gf": 49,
    "ga": 24,
-   "gd": 22,
-   "pts": 32,
+   "gd": 25,
+   "pts": 35,
    "form": [
-    "D",
     "L",
+    "W",
     "W",
     "W",
     "W",
@@ -207,20 +207,20 @@
   {
    "pos": 11,
    "team": "Motherwell",
-   "p": 17,
+   "p": 18,
    "w": 4,
    "d": 5,
-   "l": 8,
+   "l": 9,
    "gf": 20,
-   "ga": 25,
-   "gd": -5,
+   "ga": 28,
+   "gd": -8,
    "pts": 17,
    "form": [
-    "W",
     "D",
     "L",
     "W",
     "D",
+    "L",
     "L"
    ]
   },
