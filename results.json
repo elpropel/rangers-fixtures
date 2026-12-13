@@ -1,4 +1,59 @@
 {
+ "c5cc15b37b3604a9@rangers-fixtures": {
+  "date": "2026-12-13",
+  "competition": "League Cup - Final",
+  "friendly": false,
+  "home": {
+   "team": "Hibernian",
+   "score": "1",
+   "ht": "1",
+   "goals": [
+    {
+     "player": "C. Wright",
+     "minute": "31'",
+     "type": ""
+    }
+   ],
+   "reds": [],
+   "et": null,
+   "pens": null,
+   "agg": null
+  },
+  "away": {
+   "team": "Rangers",
+   "score": "3",
+   "ht": "1",
+   "goals": [
+    {
+     "player": "D. Gassama",
+     "minute": "9'",
+     "type": ""
+    },
+    {
+     "player": "Kim Min-Su",
+     "minute": "72'",
+     "type": ""
+    },
+    {
+     "player": "R. Naderi",
+     "minute": "86'",
+     "type": ""
+    }
+   ],
+   "reds": [],
+   "et": null,
+   "pens": null,
+   "agg": null
+  },
+  "venue": "Barclays Hampden",
+  "home_away": "Away",
+  "status": "FT",
+  "kickoff_uk": "15:00",
+  "summary": "Hibernian 1 , Rangers 3 at Full time",
+  "attendance": null,
+  "source_url": "https://www.bbc.co.uk/sport/football/live/cv2d92n5j2z7t",
+  "fetched": "13 Dec 2026 17:05 GMT"
+ },
  "552339344fa6ead7@rangers-fixtures": {
   "date": "2026-12-07",
   "competition": "Scottish Premiership - 1st Phase",
