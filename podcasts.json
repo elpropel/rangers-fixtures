@@ -1,5 +1,5 @@
 {
- "fetched": "13 Dec 2026 07:49 GMT",
+ "fetched": "14 Dec 2026 07:46 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,28 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads Sunday Podcast LIVE - Rangers are League Cup Winners!",
+   "published": "2026-12-13T22:13:00+00:00",
+   "published_uk": "Sun 13 Dec 2026, 22:13 GMT",
+   "duration": "57 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2497122678.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Rangers WIN the Premier Sports Cup! LIVE Reaction from Hampden",
+   "published": "2026-12-13T21:32:00+00:00",
+   "published_uk": "Sun 13 Dec 2026, 21:32 GMT",
+   "duration": "40 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG8522840443.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/509f50e4-0902-11f1-8ec4-7385d53bddcc/image/0ad3a1ad60a0330e84a21b42e16522da.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Four Lads Had A Dream",
    "title": "4Lads Rangers Friday Podcast LIVE - Time for silverware!",
@@ -289,28 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5549944646.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/fe4632a6-eea0-11f1-a5c5-838cc1631dcd/image/dbb0b285da6613cd0fba118d6bbd681e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads instant match reaction - Rangers 3 - Dundee Utd 0",
-   "published": "2026-12-02T22:08:00+00:00",
-   "published_uk": "Wed 02 Dec 2026, 22:08 GMT",
-   "duration": "16 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9656827591.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Have Rangers Finally Built the Spine to Win the League?",
-   "published": "2026-12-02T11:27:00+00:00",
-   "published_uk": "Wed 02 Dec 2026, 11:27 GMT",
-   "duration": "48 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6357614583.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/4d46c540-ee43-11f1-a1e4-ab7d0feb06c9/image/e67bd5ff7d139114c2577cad45f26b3b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
