@@ -1,8 +1,89 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "14 Dec 2026 07:46 GMT",
+ "fetched": "15 Dec 2026 07:46 GMT",
  "items": [
+  {
+   "title": "Watch: Allan McGregor turns back Rangers clock with Premier Sports Cup celebrations",
+   "link": "https://www.rangersreview.co.uk/news/26817783.allan-mcgregor-turns-back-rangers-clock-premier-sports-cup-party/",
+   "excerpt": "Allan McGregor may have called time on his career back in 2023 but he celebrated another cup win with Rangers on Sunday.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21496507/?type=app&htype=0",
+   "published": "Mon, 14 Dec 2026 18:39:55 +0000",
+   "published_uk": "Mon 14 Dec 2026, 18:39 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "It's like losing a brother: Barcelona Bear pays emotional tribute to Willie Johnston",
+   "link": "https://www.rangersreview.co.uk/news/26817681.barcelona-bear-peter-mccloy-pays-emotional-tribute-willie-johnston/",
+   "excerpt": "Peter McCloy has compared the passing of Rangers great Willie Johnston to “losing a brother” for the members of the close-knit Barcelona Bears side.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21844820/?type=app&htype=0",
+   "published": "Mon, 14 Dec 2026 18:01:00 +0000",
+   "published_uk": "Mon 14 Dec 2026, 18:01 GMT",
+   "author": "Matthew Lindsay"
+  },
+  {
+   "title": "Minsu Kim and the unique Rangers goal angle from Premier Sports Cup Final heroics",
+   "link": "https://www.rangersreview.co.uk/news/26817037.minsu-kims-unique-rangers-goal-angle-premier-sports-cup-final/",
+   "excerpt": "Minsu Kim has become a hero at Rangers and Sunday's Premier Sports Cup Final cemented that reputation.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21843599/?type=app&htype=0",
+   "published": "Mon, 14 Dec 2026 15:41:51 +0000",
+   "published_uk": "Mon 14 Dec 2026, 15:41 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Rangers ticket reduction triggered by Hampden pyro as SPFL take action",
+   "link": "https://www.rangersreview.co.uk/news/26816323.spfl-take-ticket-reduction-action-rangers-hampden-pyro/",
+   "excerpt": "Rangers will be served an 800-ticket reduction for their next Premier Sports Cup match at Hampden after triggering a suspended sanction.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21842512/?type=app&htype=0",
+   "published": "Mon, 14 Dec 2026 13:35:52 +0000",
+   "published_uk": "Mon 14 Dec 2026, 13:35 GMT",
+   "author": "David Irvine"
+  },
+  {
+   "title": "Rangers reveal £45m transfer spend as £14.7m loss posted",
+   "link": "https://www.rangersreview.co.uk/news/26815888.rangers-reveal-45m-transfer-spend-ibrox-club-post-14-7m-loss/",
+   "excerpt": "Rangers have released their annual report and statements for the last financial year and outlined the investment in the first team squad.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21834156/?type=app&htype=0",
+   "published": "Mon, 14 Dec 2026 12:12:29 +0000",
+   "published_uk": "Mon 14 Dec 2026, 12:12 GMT",
+   "author": "Christopher Jack"
+  },
+  {
+   "title": "Barcelona Bears legend Willie Johnston dies aged 79 as Rangers lead tributes",
+   "link": "https://www.rangersreview.co.uk/news/26815486.rangers-legend-willie-johnston-dies-aged-79-tributes-paid/",
+   "excerpt": "The five-time Ibrox trophy winner, who would have been 80 on Saturday, passed away on Monday. Johnston, who played more than 200 times for Rangers, was a member of the iconic Barcelona Bears, scoring twice in the…",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21841637/?type=app&htype=0",
+   "published": "Mon, 14 Dec 2026 11:13:10 +0000",
+   "published_uk": "Mon 14 Dec 2026, 11:13 GMT",
+   "author": "David Irvine"
+  },
+  {
+   "title": "Minsu Kim explosion as world media salute Rangers star's 'one-man show'",
+   "link": "https://www.rangersreview.co.uk/news/26815335.minsu-kim-explosion-world-media-salute-gers-stars-one-man-show/",
+   "excerpt": "Minsu Kim mania has exploded in South Korea as the Rangers sensation's Hampden heroics sparked a wave of glowing headlines across his homeland.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21840855/?type=app&htype=0",
+   "published": "Mon, 14 Dec 2026 10:44:44 +0000",
+   "published_uk": "Mon 14 Dec 2026, 10:44 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Derek McInnes shows Rangers touch of class in unseen trophy lift moment",
+   "link": "https://www.rangersreview.co.uk/news/26814773.derek-mcinnes-shows-rangers-touch-class-unseen-moment/",
+   "excerpt": "Derek McInnes shows Rangers touch of class in unseen trophy lift moment",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21840001/?type=app&htype=0",
+   "published": "Mon, 14 Dec 2026 08:33:39 +0000",
+   "published_uk": "Mon 14 Dec 2026, 08:33 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Bizarre moment ex-Rangers star forced to rubbish £7m lottery win rumour",
+   "link": "https://www.rangersreview.co.uk/news/26814721.moment-ex-rangers-star-forced-rubbish-7m-lottery-win/",
+   "excerpt": "Bizarre moment ex-Rangers star forced to rubbish £7m lottery win rumour",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21839923/?type=app&htype=0",
+   "published": "Mon, 14 Dec 2026 07:58:57 +0000",
+   "published_uk": "Mon 14 Dec 2026, 07:58 GMT",
+   "author": "Stewart Wilson"
+  },
   {
    "title": "'This is the beginning' - Andrew Cavenagh delivers emphatic Rangers trophy vow",
    "link": "https://www.rangersreview.co.uk/news/26814596.this-beginning---cavenagh-delivers-rangers-trophy-vow/",
@@ -101,87 +182,6 @@
    "published": "Sat, 12 Dec 2026 11:18:32 +0000",
    "published_uk": "Sat 12 Dec 2026, 11:18 GMT",
    "author": "Stewart Wilson"
-  },
-  {
-   "title": "Hibs vs Rangers: TV channel, live stream & kick-off time",
-   "link": "https://www.rangersreview.co.uk/news/26812410.rangers-vs-hibs-tv-channel-live-stream-kick-off-time/",
-   "excerpt": "Rangers and Hibernian meet at Hampden on Sunday afternoon as both clubs look to lift the first major domestic trophy of the season.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/20313463/?type=app&htype=0",
-   "published": "Fri, 11 Dec 2026 22:58:00 +0000",
-   "published_uk": "Fri 11 Dec 2026, 22:58 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "The Rangers 'embarrassment' that will help shape Derek McInnes' team selection",
-   "link": "https://www.rangersreview.co.uk/news/26812271.rangers-derek-mcinnes-recalls-painful-final-omission/",
-   "excerpt": "McInnes has revealed how the heartbreak of being dropped for a Rangers cup final has shaped his approach to team selection",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21834803/?type=app&htype=0",
-   "published": "Fri, 11 Dec 2026 20:12:00 +0000",
-   "published_uk": "Fri 11 Dec 2026, 20:12 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Derek McInnes makes 'successful' Rangers vow as he opens up on lifelong dream",
-   "link": "https://www.rangersreview.co.uk/news/26812240.derek-mcinnes-makes-rangers-success-vow-ahead-cup-final/",
-   "excerpt": "McInnes has admitted he always dreamed of managing Rangers but insists his ambition is to become a successful manager rather than fulfil a lifelong ambition.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21834724/?type=app&htype=0",
-   "published": "Fri, 11 Dec 2026 19:19:00 +0000",
-   "published_uk": "Fri 11 Dec 2026, 19:19 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers outline potential celebration plans if they win Premier Sports Cup",
-   "link": "https://www.rangersreview.co.uk/news/26811956.rangers-celebration-plans-win-premier-sports-cup/",
-   "excerpt": "Rangers have confirmed plans to welcome the team back to Ibrox should they defeat Hibernian in Sunday's Premier Sports Cup final.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21834156/?type=app&htype=0",
-   "published": "Fri, 11 Dec 2026 17:05:00 +0000",
-   "published_uk": "Fri 11 Dec 2026, 17:05 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers face SPFL disciplinary action over pyrotechnics display",
-   "link": "https://www.rangersreview.co.uk/news/26811469.rangers-face-spfl-disciplinary-proceedings-pyro-display/",
-   "excerpt": "Rangers are facing disciplinary proceedings from the SPFL following an organised pyrotechnics display during their Premiership match vs Motherwell last month.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21833388/?type=app&htype=0",
-   "published": "Fri, 11 Dec 2026 15:42:00 +0000",
-   "published_uk": "Fri 11 Dec 2026, 15:42 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Dan Neil makes Lawrence Shankland Rangers Premier Sports Cup final promise",
-   "link": "https://www.rangersreview.co.uk/news/26810487.dan-neil-makes-lawrence-shankland-rangers-cup-final-promise/",
-   "excerpt": "Dan Neil makes Lawrence Shankland Rangers Premier Sports Cup final promise",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21477717/?type=app&htype=0",
-   "published": "Fri, 11 Dec 2026 12:56:00 +0000",
-   "published_uk": "Fri 11 Dec 2026, 12:56 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Rangers U19s learn draw for last 32 of UEFA Youth League after AZ Alkmaar win",
-   "link": "https://www.rangersreview.co.uk/news/26809951.rangers-u19s-learn-draw-last-32-uefa-youth-league/",
-   "excerpt": "Rangers U19s learn draw for last 32 of UEFA Youth League after AZ Alkmaar win",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21831213/?type=app&htype=59",
-   "published": "Fri, 11 Dec 2026 11:36:34 +0000",
-   "published_uk": "Fri 11 Dec 2026, 11:36 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Rangers star told his place should be under threat amid Lawrence Shankland debate",
-   "link": "https://www.rangersreview.co.uk/news/26809820.rangers-star-told-place-threat-amid-shankland-debate/",
-   "excerpt": "Rangers star told his place should be under threat amid Lawrence Shankland debate",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21831010/?type=app&htype=122",
-   "published": "Fri, 11 Dec 2026 11:14:19 +0000",
-   "published_uk": "Fri 11 Dec 2026, 11:14 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Thelo Aasgaard makes Rangers transfer admission as he opens up on Anderlecht loan",
-   "link": "https://www.rangersreview.co.uk/news/26809229.rangers-loanee-makes-transfer-admission-opens-future/",
-   "excerpt": "Thelo Aasgaard makes Rangers transfer admission as he opens up on Anderlecht loan",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21830117/?type=app&htype=42",
-   "published": "Fri, 11 Dec 2026 09:36:42 +0000",
-   "published_uk": "Fri 11 Dec 2026, 09:36 GMT",
-   "author": "Mark Walker"
   }
  ]
 }
