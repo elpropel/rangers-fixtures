@@ -1,5 +1,5 @@
 {
- "fetched": "15 Dec 2026 07:46 GMT",
+ "fetched": "16 Dec 2026 07:48 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,28 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads This Week in History - LIVE",
+   "published": "2026-12-15T12:54:00+00:00",
+   "published_uk": "Tue 15 Dec 2026, 12:54 GMT",
+   "duration": "1h 26m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5302176486.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Tributes pour in for Rangers legend Willie Johnston | Who Replaces Neil Against Hearts?",
+   "published": "2026-12-15T10:39:00+00:00",
+   "published_uk": "Tue 15 Dec 2026, 10:39 GMT",
+   "duration": "42 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG3771307604.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/cc45bf6a-f873-11f1-9496-dfa4260d7fc8/image/17c84e9bc1519ff5fe570d4caa307e5a.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "This Is Ibrox",
    "title": "Rangers Win First Trophy Of The Season!",
@@ -289,28 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4123042012.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "This Is Ibrox",
-   "title": "RANGERS GET READY TO FACE HIBS BACK TO BACK",
-   "published": "2026-12-06T20:38:00+00:00",
-   "published_uk": "Sun 06 Dec 2026, 20:38 GMT",
-   "duration": "50 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9700639615.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/6427a834-ca4c-11ed-ad5b-dff52ac938bb/image/PP.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Who starts against Hibs? | Do Rangers have big decisions to make on loanees?",
-   "published": "2026-12-04T10:58:00+00:00",
-   "published_uk": "Fri 04 Dec 2026, 10:58 GMT",
-   "duration": "1h 01m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1708958899.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b4993554-efd1-11f1-89a4-1fb641e9695f/image/c5b9042e2f7caa851ffa0ec8195dfcac.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
