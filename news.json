@@ -1,8 +1,35 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "16 Dec 2026 07:48 GMT",
+ "fetched": "17 Dec 2026 07:45 GMT",
  "items": [
+  {
+   "title": "Rangers loan star suffers cruel injury blow as he travels to London to see specialist",
+   "link": "https://www.rangersreview.co.uk/news/26825525.rangers-loan-star-sent-scan-hamstring-injury/",
+   "excerpt": "Rangers loanee Lyall Cameron has been sent for a scan on a hamstring injury.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21856554/?type=app&htype=0",
+   "published": "Thu, 17 Dec 2026 07:24:53 +0000",
+   "published_uk": "Thu 17 Dec 2026, 07:24 GMT",
+   "author": "Author Unknown"
+  },
+  {
+   "title": "Rangers midfield dilemma as Dan Neil injury sparks big selection debate",
+   "link": "https://www.rangersreview.co.uk/news/26825229.rangers-midfield-dilemma-neil-injury-sparks-big-selection-debate/",
+   "excerpt": "Rangers face a major midfield dilemma ahead of Sunday's Premiership showdown with Hearts after Dan Neil was ruled out for around two months with a broken collarbone.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21855713/?type=app&htype=0",
+   "published": "Wed, 16 Dec 2026 17:41:33 +0000",
+   "published_uk": "Wed 16 Dec 2026, 17:41 GMT",
+   "author": "Rangers Review"
+  },
+  {
+   "title": "Ally McCoist hails 'mindset' shift as Derek McInnes sparks Rangers revival",
+   "link": "https://www.rangersreview.co.uk/news/26821980.ally-mccoist-hails-derek-mcinnes-rangers-mentality-shift/",
+   "excerpt": "McCoist believes McInnes has transformed the mentality at Rangers after guiding the club to their first trophy in three years.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/20348182/?type=app&htype=0",
+   "published": "Wed, 16 Dec 2026 08:24:00 +0000",
+   "published_uk": "Wed 16 Dec 2026, 08:24 GMT",
+   "author": "Stewart Wilson"
+  },
   {
    "title": "Rangers dealt major Dan Neil injury blow as midfielder faces lengthy layoff",
    "link": "https://www.rangersreview.co.uk/news/26821747.dan-neil-faces-two-months-rangers-cup-final-injury/",
@@ -154,33 +181,6 @@
    "thumb": "https://www.rangersreview.co.uk/resources/images/21839734/?type=app&htype=0",
    "published": "Sun, 13 Dec 2026 21:07:26 +0000",
    "published_uk": "Sun 13 Dec 2026, 21:07 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Watch incredible moment Rangers supporters welcome cup heroes back to Ibrox",
-   "link": "https://www.rangersreview.co.uk/news/26814541.watch-incredible-moment-rangers-return-ibrox-cup/",
-   "excerpt": "Watch incredible moment Rangers return to Ibrox for Premier Sports Cup celebration",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21839641/?type=app&htype=0",
-   "published": "Sun, 13 Dec 2026 19:31:09 +0000",
-   "published_uk": "Sun 13 Dec 2026, 19:31 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Simply the Best celebration photos as Rangers lift Premier Sports Cup",
-   "link": "https://www.rangersreview.co.uk/news/26814526.simply-best-celebration-photos-rangers-win-premier-sports-cup/",
-   "excerpt": "Simply the Best celebration photos as Rangers lift Premier Sports Cup",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21839585/?type=app&htype=0",
-   "published": "Sun, 13 Dec 2026 19:05:28 +0000",
-   "published_uk": "Sun 13 Dec 2026, 19:05 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers fans mock Hibs with their take on Sunshine on Leith anthem after Cup win",
-   "link": "https://www.rangersreview.co.uk/news/26814439.rangers-fans-mock-hibs-take-club-anthem-cup-win/",
-   "excerpt": "Rangers fans mocked Hibs with a ‘Sunshine on Leith’ banner after a 3-1 Premier Sports Cup final win at Hampden on December 13, 2026.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21839154/?type=app&htype=0",
-   "published": "Sun, 13 Dec 2026 17:51:58 +0000",
-   "published_uk": "Sun 13 Dec 2026, 17:51 GMT",
    "author": "Stewart Wilson"
   }
  ]
