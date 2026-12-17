@@ -1,5 +1,5 @@
 {
- "fetched": "16 Dec 2026 07:48 GMT",
+ "fetched": "17 Dec 2026 07:45 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,28 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads Rangers midweek podcast - Neil, Penrice and SPFL complaints",
+   "published": "2026-12-16T20:36:00+00:00",
+   "published_uk": "Wed 16 Dec 2026, 20:36 GMT",
+   "duration": "14 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7030902664.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Dan Neil ruled out for up to TWO months | Do Rangers need to change shape?",
+   "published": "2026-12-16T11:03:00+00:00",
+   "published_uk": "Wed 16 Dec 2026, 11:03 GMT",
+   "duration": "35 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7696868215.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/60c298a8-f940-11f1-ab42-a7ca35c03d99/image/181a55e1add1082a243dff5b6a540575.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Four Lads Had A Dream",
    "title": "4Lads This Week in History - LIVE",
@@ -289,28 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9341790692.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b0d168f4-f28f-11f1-a402-cb0f7dad9f45/image/5881205f4a150914d9a213f91db79c68.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Does Bouanani start? A Shankland return? - The Rangers XI debate ahead of Hibs test",
-   "published": "2026-12-07T10:23:00+00:00",
-   "published_uk": "Mon 07 Dec 2026, 10:23 GMT",
-   "duration": "41 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG3506498070.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/458c8644-f228-11f1-b922-ff2080c64518/image/0bb25b1fc50fdc4b1a9348478349e856.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "The 4Lads Sunday Show LIVE",
-   "published": "2026-12-07T06:34:00+00:00",
-   "published_uk": "Mon 07 Dec 2026, 06:34 GMT",
-   "duration": "1h 11m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4123042012.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
