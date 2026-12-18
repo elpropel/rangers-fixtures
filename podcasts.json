@@ -1,5 +1,5 @@
 {
- "fetched": "17 Dec 2026 07:45 GMT",
+ "fetched": "18 Dec 2026 07:44 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,50 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads Special - Meet the new team members!",
+   "published": "2026-12-17T21:13:00+00:00",
+   "published_uk": "Thu 17 Dec 2026, 21:13 GMT",
+   "duration": "1h 03m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4595519252.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "This Is Ibrox",
+   "title": "Rangers v Hearts Preview! Who should replace Dan Neil?",
+   "published": "2026-12-17T19:51:00+00:00",
+   "published_uk": "Thu 17 Dec 2026, 19:51 GMT",
+   "duration": "40 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2249752253.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/3fccc2f4-fa53-11f1-8f72-ebf78db3d517/image/b9b20f06aede63e61bb4e5d7373f3d6f.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Heart and Hand",
+   "title": "Heart and Hand Extra - Back to Work",
+   "published": "2026-12-17T19:00:00+00:00",
+   "published_uk": "Thu 17 Dec 2026, 19:00 GMT",
+   "duration": "39 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2187278787.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/f0f002c6-fa44-11f1-a9c6-eb329ef8e7ee/image/985f48bcd2b3941a583070b69b2dd48f.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Shankland on 'Brilliant' Naderi | Is Hearts Rangers' Toughest Test Yet?",
+   "published": "2026-12-17T10:18:00+00:00",
+   "published_uk": "Thu 17 Dec 2026, 10:18 GMT",
+   "duration": "33 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2172105709.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/35642e60-fa03-11f1-aa22-e3584323642b/image/e4a762db7968efeab3440fecabb6e2b4.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Four Lads Had A Dream",
    "title": "4Lads Rangers midweek podcast - Neil, Penrice and SPFL complaints",
@@ -267,50 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5237791147.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/0a1c955e-f331-11f1-9e42-332616e1abed/image/42f02929f30766d937db10b53d5d6de0.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Rangers’ Win at Hibs Was Deserved — But It Should Have Been Easier",
-   "published": "2026-12-08T10:15:00+00:00",
-   "published_uk": "Tue 08 Dec 2026, 10:15 GMT",
-   "duration": "33 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2604825512.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/3f783b4a-f2f0-11f1-a409-7331ad5d91c7/image/1819d27a7c35c2ce046e16eda7ca1d6b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Rangers Post match show - Sunshine on Leith",
-   "published": "2026-12-07T23:28:00+00:00",
-   "published_uk": "Mon 07 Dec 2026, 23:28 GMT",
-   "duration": "45 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4923027692.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Two Penalties, a Red Card & VAR Madness - Ten-man Rangers put Hibs to the Sword",
-   "published": "2026-12-07T22:52:00+00:00",
-   "published_uk": "Mon 07 Dec 2026, 22:52 GMT",
-   "duration": "34 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9058459793.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/edca7952-f290-11f1-8614-8370dc1107a7/image/0d0cd4bb31b8c0367748f6bec9e7968b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "This Is Ibrox",
-   "title": "Hibs vs Rangers | Match Reaction | Scottish Premiership",
-   "published": "2026-12-07T22:43:00+00:00",
-   "published_uk": "Mon 07 Dec 2026, 22:43 GMT",
-   "duration": "35 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9341790692.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b0d168f4-f28f-11f1-a402-cb0f7dad9f45/image/5881205f4a150914d9a213f91db79c68.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
