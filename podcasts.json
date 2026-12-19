@@ -1,5 +1,5 @@
 {
- "fetched": "18 Dec 2026 07:44 GMT",
+ "fetched": "19 Dec 2026 07:49 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,39 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Club at 22",
+   "title": "First Trophy in the Bag – Now Bring On Hearts! | Club at 22-The Rangers Podcast",
+   "published": "2026-12-18T21:16:00+00:00",
+   "published_uk": "Fri 18 Dec 2026, 21:16 GMT",
+   "duration": "1h 06m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2720386410.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/57fb540a-fb28-11f1-bafd-375e6f15e782/image/424e1e118e5a32e9875a5a4d0ccd6a4f.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads Friday night LIVE - The Rangers Preview with the new Team!",
+   "published": "2026-12-18T20:03:00+00:00",
+   "published_uk": "Fri 18 Dec 2026, 20:03 GMT",
+   "duration": "49 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1442468491.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "McInnes on Neil timeline, District Bar & VAR request | Rangers financials explained",
+   "published": "2026-12-18T11:05:00+00:00",
+   "published_uk": "Fri 18 Dec 2026, 11:05 GMT",
+   "duration": "1h 05m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6996103183.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/e1bcce2c-fad2-11f1-acbe-df4777847d49/image/7fd730f53771aa093403184d4b9b3846.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Four Lads Had A Dream",
    "title": "4Lads Special - Meet the new team members!",
@@ -278,39 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4302202329.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/81219ab0-f3f8-11f1-9b53-9f8126d25fe2/image/efc597b9dcf66365eee3f533a68a615a.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "What was behind Neil's best showing since Old Firm? | Build-up begins",
-   "published": "2026-12-09T10:42:00+00:00",
-   "published_uk": "Wed 09 Dec 2026, 10:42 GMT",
-   "duration": "38 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG3571791396.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/2ecc570e-f3bd-11f1-b19b-a7bb71a2648b/image/653b397b9a97e1a7aa7e13f750cbd4e5.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Rangers FC History Show - Live",
-   "published": "2026-12-08T22:06:00+00:00",
-   "published_uk": "Tue 08 Dec 2026, 22:06 GMT",
-   "duration": "1h 21m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2673398167.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Heart and Hand",
-   "title": "Heart and Hand - Two Times, Two Times",
-   "published": "2026-12-08T18:20:00+00:00",
-   "published_uk": "Tue 08 Dec 2026, 18:20 GMT",
-   "duration": "49 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5237791147.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/0a1c955e-f331-11f1-9e42-332616e1abed/image/42f02929f30766d937db10b53d5d6de0.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
