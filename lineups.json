@@ -542,5 +542,11 @@
   "status": "pending",
   "source_url": "https://www.bbc.co.uk/sport/football/live/cv2d92n5j2z7t",
   "updated": "13 Dec 2026 14:04 GMT"
+ },
+ "18aca340c1dc25e7@rangers-fixtures": {
+  "fixture": "Sun 20 Dec 2026 14:30 Rangers v Hearts",
+  "status": "pending",
+  "source_url": "https://www.bbc.co.uk/sport/football/live/cr930zwgj5ext",
+  "updated": "20 Dec 2026 13:15 GMT"
  }
 }
