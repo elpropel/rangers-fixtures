@@ -1,4 +1,64 @@
 {
+ "18aca340c1dc25e7@rangers-fixtures": {
+  "date": "2026-12-20",
+  "competition": "Scottish Premiership - 1st Phase",
+  "friendly": false,
+  "home": {
+   "team": "Rangers",
+   "score": "4",
+   "ht": "2",
+   "goals": [
+    {
+     "player": "M. Fagan-Walcott",
+     "minute": "14'",
+     "type": "og"
+    },
+    {
+     "player": "N. Raskin",
+     "minute": "19'",
+     "type": ""
+    },
+    {
+     "player": "Kim Min-Su",
+     "minute": "55'",
+     "type": ""
+    },
+    {
+     "player": "R. Naderi",
+     "minute": "56'",
+     "type": ""
+    }
+   ],
+   "reds": [],
+   "et": null,
+   "pens": null,
+   "agg": null
+  },
+  "away": {
+   "team": "Heart of Midlothian",
+   "score": "1",
+   "ht": "0",
+   "goals": [
+    {
+     "player": "M. Fagan-Walcott",
+     "minute": "77'",
+     "type": ""
+    }
+   ],
+   "reds": [],
+   "et": null,
+   "pens": null,
+   "agg": null
+  },
+  "venue": "Ibrox Stadium",
+  "home_away": "Home",
+  "status": "FT",
+  "kickoff_uk": "14:30",
+  "summary": "Rangers 4 , Heart of Midlothian 1 at Full time",
+  "attendance": 51021,
+  "source_url": "https://www.bbc.co.uk/sport/football/live/cr930zwgj5ext",
+  "fetched": "20 Dec 2026 16:35 GMT"
+ },
  "c5cc15b37b3604a9@rangers-fixtures": {
   "date": "2026-12-13",
   "competition": "League Cup - Final",
