@@ -1,20 +1,20 @@
 {
  "league": "Scottish Premiership",
  "source_url": "https://www.bbc.co.uk/sport/football/scottish-premiership/table",
- "bbc_updated": "20th December 2026 at 04:48",
- "fetched": "20 Dec 2026 07:48 GMT",
+ "bbc_updated": "20th December 2026 at 16:22",
+ "fetched": "20 Dec 2026 16:35 GMT",
  "rows": [
   {
    "pos": 1,
    "team": "Rangers",
-   "p": 17,
-   "w": 13,
+   "p": 18,
+   "w": 14,
    "d": 3,
    "l": 1,
-   "gf": 33,
-   "ga": 14,
-   "gd": 19,
-   "pts": 42,
+   "gf": 37,
+   "ga": 15,
+   "gd": 22,
+   "pts": 45,
    "form": [
     "W",
     "W",
@@ -27,19 +27,19 @@
   {
    "pos": 2,
    "team": "Celtic",
-   "p": 17,
-   "w": 13,
+   "p": 18,
+   "w": 14,
    "d": 1,
    "l": 3,
-   "gf": 41,
+   "gf": 44,
    "ga": 16,
-   "gd": 25,
-   "pts": 40,
+   "gd": 28,
+   "pts": 43,
    "form": [
-    "L",
     "W",
     "W",
     "L",
+    "W",
     "W",
     "W"
    ]
@@ -47,21 +47,21 @@
   {
    "pos": 3,
    "team": "Heart of Midlothian",
-   "p": 17,
+   "p": 18,
    "w": 11,
    "d": 2,
-   "l": 4,
-   "gf": 49,
-   "ga": 24,
-   "gd": 25,
+   "l": 5,
+   "gf": 50,
+   "ga": 28,
+   "gd": 22,
    "pts": 35,
    "form": [
-    "L",
     "W",
     "W",
     "W",
     "W",
-    "W"
+    "W",
+    "L"
    ]
   },
   {
@@ -186,26 +186,6 @@
   },
   {
    "pos": 10,
-   "team": "Aberdeen",
-   "p": 18,
-   "w": 5,
-   "d": 3,
-   "l": 10,
-   "gf": 22,
-   "ga": 29,
-   "gd": -7,
-   "pts": 18,
-   "form": [
-    "W",
-    "L",
-    "W",
-    "L",
-    "L",
-    "D"
-   ]
-  },
-  {
-   "pos": 11,
    "team": "Hibernian",
    "p": 18,
    "w": 5,
@@ -222,6 +202,26 @@
     "W",
     "L",
     "D"
+   ]
+  },
+  {
+   "pos": 11,
+   "team": "Aberdeen",
+   "p": 19,
+   "w": 5,
+   "d": 3,
+   "l": 11,
+   "gf": 22,
+   "ga": 32,
+   "gd": -10,
+   "pts": 18,
+   "form": [
+    "L",
+    "W",
+    "L",
+    "L",
+    "D",
+    "L"
    ]
   },
   {
