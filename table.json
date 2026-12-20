@@ -1,8 +1,8 @@
 {
  "league": "Scottish Premiership",
  "source_url": "https://www.bbc.co.uk/sport/football/scottish-premiership/table",
- "bbc_updated": "13th December 2026 at 23:05",
- "fetched": "19 Dec 2026 07:49 GMT",
+ "bbc_updated": "20th December 2026 at 04:48",
+ "fetched": "20 Dec 2026 07:48 GMT",
  "rows": [
   {
    "pos": 1,
@@ -67,96 +67,36 @@
   {
    "pos": 4,
    "team": "Falkirk",
-   "p": 18,
+   "p": 19,
    "w": 7,
-   "d": 5,
+   "d": 6,
    "l": 6,
-   "gf": 24,
-   "ga": 19,
+   "gf": 26,
+   "ga": 21,
    "gd": 5,
-   "pts": 26,
+   "pts": 27,
    "form": [
-    "W",
     "W",
     "L",
     "D",
     "L",
+    "D",
     "D"
    ]
   },
   {
    "pos": 5,
    "team": "Dundee United",
-   "p": 17,
-   "w": 6,
+   "p": 18,
+   "w": 7,
    "d": 5,
    "l": 6,
-   "gf": 25,
+   "gf": 26,
    "ga": 30,
-   "gd": -5,
-   "pts": 23,
+   "gd": -4,
+   "pts": 26,
    "form": [
-    "D",
     "W",
-    "L",
-    "L",
-    "W",
-    "L"
-   ]
-  },
-  {
-   "pos": 6,
-   "team": "St. Johnstone",
-   "p": 17,
-   "w": 5,
-   "d": 5,
-   "l": 7,
-   "gf": 27,
-   "ga": 33,
-   "gd": -6,
-   "pts": 20,
-   "form": [
-    "D",
-    "W",
-    "L",
-    "W",
-    "L",
-    "L"
-   ]
-  },
-  {
-   "pos": 7,
-   "team": "Dundee",
-   "p": 18,
-   "w": 6,
-   "d": 2,
-   "l": 10,
-   "gf": 22,
-   "ga": 33,
-   "gd": -11,
-   "pts": 20,
-   "form": [
-    "L",
-    "L",
-    "L",
-    "L",
-    "W",
-    "L"
-   ]
-  },
-  {
-   "pos": 8,
-   "team": "St. Mirren",
-   "p": 18,
-   "w": 6,
-   "d": 2,
-   "l": 10,
-   "gf": 20,
-   "ga": 36,
-   "gd": -16,
-   "pts": 20,
-   "form": [
-    "L",
     "L",
     "L",
     "W",
@@ -165,7 +105,87 @@
    ]
   },
   {
+   "pos": 6,
+   "team": "St. Johnstone",
+   "p": 18,
+   "w": 5,
+   "d": 6,
+   "l": 7,
+   "gf": 29,
+   "ga": 35,
+   "gd": -6,
+   "pts": 21,
+   "form": [
+    "W",
+    "L",
+    "W",
+    "L",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "pos": 7,
+   "team": "St. Mirren",
+   "p": 19,
+   "w": 6,
+   "d": 3,
+   "l": 10,
+   "gf": 22,
+   "ga": 38,
+   "gd": -16,
+   "pts": 21,
+   "form": [
+    "L",
+    "L",
+    "W",
+    "L",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "pos": 8,
+   "team": "Motherwell",
+   "p": 19,
+   "w": 5,
+   "d": 5,
+   "l": 9,
+   "gf": 22,
+   "ga": 28,
+   "gd": -6,
+   "pts": 20,
+   "form": [
+    "L",
+    "W",
+    "D",
+    "L",
+    "L",
+    "W"
+   ]
+  },
+  {
    "pos": 9,
+   "team": "Dundee",
+   "p": 19,
+   "w": 6,
+   "d": 2,
+   "l": 11,
+   "gf": 22,
+   "ga": 35,
+   "gd": -13,
+   "pts": 20,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "W",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pos": 10,
    "team": "Aberdeen",
    "p": 18,
    "w": 5,
@@ -185,61 +205,41 @@
    ]
   },
   {
-   "pos": 10,
-   "team": "Kilmarnock",
+   "pos": 11,
+   "team": "Hibernian",
    "p": 18,
    "w": 5,
    "d": 3,
    "l": 10,
-   "gf": 24,
-   "ga": 37,
-   "gd": -13,
+   "gf": 22,
+   "ga": 30,
+   "gd": -8,
    "pts": 18,
    "form": [
     "L",
-    "L",
     "W",
     "L",
     "W",
-    "W"
-   ]
-  },
-  {
-   "pos": 11,
-   "team": "Motherwell",
-   "p": 18,
-   "w": 4,
-   "d": 5,
-   "l": 9,
-   "gf": 20,
-   "ga": 28,
-   "gd": -8,
-   "pts": 17,
-   "form": [
-    "D",
     "L",
-    "W",
-    "D",
-    "L",
-    "L"
+    "D"
    ]
   },
   {
    "pos": 12,
-   "team": "Hibernian",
-   "p": 17,
+   "team": "Kilmarnock",
+   "p": 19,
    "w": 5,
-   "d": 2,
-   "l": 10,
-   "gf": 20,
-   "ga": 28,
-   "gd": -8,
-   "pts": 17,
+   "d": 3,
+   "l": 11,
+   "gf": 24,
+   "ga": 38,
+   "gd": -14,
+   "pts": 18,
    "form": [
-    "W",
     "L",
     "W",
     "L",
+    "W",
     "W",
     "L"
    ]
