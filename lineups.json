@@ -545,8 +545,75 @@
  },
  "18aca340c1dc25e7@rangers-fixtures": {
   "fixture": "Sun 20 Dec 2026 14:30 Rangers v Hearts",
-  "status": "pending",
+  "status": "confirmed",
+  "formation": "4-2-3-1",
+  "absences": [],
+  "source_name": "BBC Sport",
   "source_url": "https://www.bbc.co.uk/sport/football/live/cr930zwgj5ext",
-  "updated": "20 Dec 2026 13:16 GMT"
+  "updated": "20 Dec 2026 13:34 GMT",
+  "starting_xi": [
+   {
+    "name": "Pandur"
+   },
+   {
+    "name": "Sterling"
+   },
+   {
+    "name": "Fernandez"
+   },
+   {
+    "name": "Makhanya"
+   },
+   {
+    "name": "Rommens"
+   },
+   {
+    "name": "Raskin"
+   },
+   {
+    "name": "Chukwuani"
+   },
+   {
+    "name": "Bouanani"
+   },
+   {
+    "name": "Kim Min-Su"
+   },
+   {
+    "name": "Gassama"
+   },
+   {
+    "name": "Naderi"
+   }
+  ],
+  "subs": [
+   {
+    "name": "F. Curtis"
+   },
+   {
+    "name": "C. Devlin"
+   },
+   {
+    "name": "V. Dragojević"
+   },
+   {
+    "name": "B. Godfrey"
+   },
+   {
+    "name": "L. Kelly"
+   },
+   {
+    "name": "K. Kelsy"
+   },
+   {
+    "name": "R. McCrorie"
+   },
+   {
+    "name": "B. Miovski"
+   },
+   {
+    "name": "L. Shankland"
+   }
+  ]
  }
 }
