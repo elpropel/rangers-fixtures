@@ -1,5 +1,5 @@
 {
- "fetched": "20 Dec 2026 07:48 GMT",
+ "fetched": "21 Dec 2026 07:47 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,39 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads Sunday Podcast Live - Gers Christmas Cracker",
+   "published": "2026-12-20T22:33:00+00:00",
+   "published_uk": "Sun 20 Dec 2026, 22:33 GMT",
+   "duration": "52 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5356441826.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "This Is Ibrox",
+   "title": "Rangers vs Hearts | Match Reaction | Scottish Premiership",
+   "published": "2026-12-20T19:11:00+00:00",
+   "published_uk": "Sun 20 Dec 2026, 19:11 GMT",
+   "duration": "23 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4181355309.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/36470426-fca9-11f1-8058-67de30f1bb47/image/681e23277ba3ed8b4fbb6d15046aa3b6.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Rangers CRUISE to a 4-1 win over Hearts | LIVE reaction from Ibrox",
+   "published": "2026-12-20T17:57:00+00:00",
+   "published_uk": "Sun 20 Dec 2026, 17:57 GMT",
+   "duration": "38 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2535290902.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/509f50e4-0902-11f1-8ec4-7385d53bddcc/image/0ad3a1ad60a0330e84a21b42e16522da.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Club at 22",
    "title": "First Trophy in the Bag – Now Bring On Hearts! | Club at 22-The Rangers Podcast",
@@ -278,39 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG8556699493.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/951f83cc-f4b8-11f1-992a-533979fac0a6/image/d2d4bf4b137b729622362f9f5eaee663.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "McInnes hits out at VAR reaction | Rangers eye set-piece coach | Steinsson departs",
-   "published": "2026-12-10T11:26:00+00:00",
-   "published_uk": "Thu 10 Dec 2026, 11:26 GMT",
-   "duration": "1h 09m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7313467648.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/917d94ba-f48c-11f1-9603-77c809735054/image/8ec9d147afffe638e1557ddbcac93cf3.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Rangers Midweek Podcast LIVE - Gers top, Minsu assault, refs and cup final!",
-   "published": "2026-12-09T19:56:00+00:00",
-   "published_uk": "Wed 09 Dec 2026, 19:56 GMT",
-   "duration": "49 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5017910806.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "This Is Ibrox",
-   "title": "SCOTTISH FOOTBALL IN MELTDOWN! Rangers Back On Top After Hibs Win",
-   "published": "2026-12-09T17:46:00+00:00",
-   "published_uk": "Wed 09 Dec 2026, 17:46 GMT",
-   "duration": "40 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4302202329.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/81219ab0-f3f8-11f1-9b53-9f8126d25fe2/image/efc597b9dcf66365eee3f533a68a615a.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
