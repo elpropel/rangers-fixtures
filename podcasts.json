@@ -1,5 +1,5 @@
 {
- "fetched": "21 Dec 2026 07:47 GMT",
+ "fetched": "22 Dec 2026 07:49 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -40,10 +40,43 @@
  "episodes": [
   {
    "show": "Four Lads Had A Dream",
+   "title": "4Lads Monday night LIVE podcast  - Rangers Break Hearts",
+   "published": "2026-12-21T20:26:00+00:00",
+   "published_uk": "Mon 21 Dec 2026, 20:26 GMT",
+   "duration": "1h 06m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9582403304.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Heart and Hand",
+   "title": "Heart and Hand - Breaking Hearts at Christmas",
+   "published": "2026-12-21T18:30:00+00:00",
+   "published_uk": "Mon 21 Dec 2026, 18:30 GMT",
+   "duration": "54 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7601857593.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1f3c5720-fd69-11f1-b16d-970012899de6/image/f64753bd993a756be3d327a5cae54d82.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Rangers steamroller Hearts: Best Performance of the Season?",
+   "published": "2026-12-21T10:55:00+00:00",
+   "published_uk": "Mon 21 Dec 2026, 10:55 GMT",
+   "duration": "49 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9399935727.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/fdbd3e16-fd2c-11f1-a51b-cb6d52205d09/image/120e38ae060962fc2e06fa5fd818e4d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Four Lads Had A Dream",
    "title": "4Lads Sunday Podcast Live - Gers Christmas Cracker",
    "published": "2026-12-20T22:33:00+00:00",
    "published_uk": "Sun 20 Dec 2026, 22:33 GMT",
-   "duration": "52 min",
+   "duration": "54 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5356441826.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
@@ -278,39 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5673159519.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Rangers' January transfer plans revealed | Minsu Kim likened to Ibrox greats",
-   "published": "2026-12-11T10:32:00+00:00",
-   "published_uk": "Fri 11 Dec 2026, 10:32 GMT",
-   "duration": "40 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7674336290.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/370c2984-f54e-11f1-8a7d-63fc200d913a/image/f1a66da62a86208f1dc5da63cb9fb9f4.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "This Is Ibrox",
-   "title": "BRING IT HOME RANGERS! Cup Final Preview!",
-   "published": "2026-12-10T20:24:00+00:00",
-   "published_uk": "Thu 10 Dec 2026, 20:24 GMT",
-   "duration": "37 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7094386872.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b581cfca-f4d7-11f1-9856-ab302340ef47/image/62d5c7f4f7e75e286e8d07221a176b8b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Heart and Hand",
-   "title": "Heart and Hand Extra - The Next Step",
-   "published": "2026-12-10T19:00:00+00:00",
-   "published_uk": "Thu 10 Dec 2026, 19:00 GMT",
-   "duration": "1h 17m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG8556699493.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/951f83cc-f4b8-11f1-992a-533979fac0a6/image/d2d4bf4b137b729622362f9f5eaee663.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
