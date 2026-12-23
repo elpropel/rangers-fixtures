@@ -1,5 +1,5 @@
 {
- "fetched": "22 Dec 2026 07:49 GMT",
+ "fetched": "23 Dec 2026 07:45 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,39 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads This Week in History - LIVE",
+   "published": "2026-12-22T23:38:00+00:00",
+   "published_uk": "Tue 22 Dec 2026, 23:38 GMT",
+   "duration": "1h 26m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1827506021.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Club at 22",
+   "title": "Four-midable! Rangers Top For Christmas | Club Deck Corner",
+   "published": "2026-12-22T20:54:00+00:00",
+   "published_uk": "Tue 22 Dec 2026, 20:54 GMT",
+   "duration": "49 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4694879942.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/e96f6d44-fe49-11f1-b2e6-072eadb4b46d/image/3a758e64f53fa82d645e11adcdf08fee.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Could Chukwuani Follow the Naderi Blueprint?",
+   "published": "2026-12-22T10:31:00+00:00",
+   "published_uk": "Tue 22 Dec 2026, 10:31 GMT",
+   "duration": "36 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1277194003.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/e9f5712a-fdf2-11f1-b47c-cb4fba4f2058/image/d1a550decb5fdd14b76e0844dd844853.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Four Lads Had A Dream",
    "title": "4Lads Monday night LIVE podcast  - Rangers Break Hearts",
@@ -278,39 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1058643285.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/3d202168-f7b0-11f1-985c-375fe1a61d43/image/6e156195bb082eb207ad30533d620efa.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Sunday Podcast LIVE - Rangers are League Cup Winners!",
-   "published": "2026-12-13T22:13:00+00:00",
-   "published_uk": "Sun 13 Dec 2026, 22:13 GMT",
-   "duration": "59 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2497122678.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Rangers WIN the Premier Sports Cup! LIVE Reaction from Hampden",
-   "published": "2026-12-13T21:32:00+00:00",
-   "published_uk": "Sun 13 Dec 2026, 21:32 GMT",
-   "duration": "40 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG8522840443.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/509f50e4-0902-11f1-8ec4-7385d53bddcc/image/0ad3a1ad60a0330e84a21b42e16522da.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Rangers Friday Podcast LIVE - Time for silverware!",
-   "published": "2026-12-11T23:21:00+00:00",
-   "published_uk": "Fri 11 Dec 2026, 23:21 GMT",
-   "duration": "46 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5673159519.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
