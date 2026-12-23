@@ -1,8 +1,98 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "22 Dec 2026 07:49 GMT",
+ "fetched": "23 Dec 2026 07:44 GMT",
  "items": [
+  {
+   "title": "Rangers have a Vaclav Cerny 'clone' in the door, says Ibrox hero",
+   "link": "https://www.rangersreview.co.uk/news/26841396.rangers-vaclav-cerny-clone-door-says-ibrox-hero/",
+   "excerpt": "Billy Dodds says Rangers loanee Badredine Bouanani is a Vaclav Cerny “clone” and urges the club to consider his £15m future fee.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/20907406/?type=app&htype=106",
+   "published": "Tue, 22 Dec 2026 19:46:02 +0000",
+   "published_uk": "Tue 22 Dec 2026, 19:46 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Rangers confirm ticket allocation for St Johnstone clash after SPFL sanctions",
+   "link": "https://www.rangersreview.co.uk/news/26841258.rangers-confirm-ticket-allocation-st-johnstone-spfl-sanction/",
+   "excerpt": "Rangers have confirmed their ticket allocation for the trip to St Johnstone following their SPFL sanction for the use of pyrotechnics.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21848437/?type=app&htype=0",
+   "published": "Tue, 22 Dec 2026 17:40:59 +0000",
+   "published_uk": "Tue 22 Dec 2026, 17:40 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Badredine Bouanani Rangers transfer plan laid out despite £15m 'big outlay'",
+   "link": "https://www.rangersreview.co.uk/news/26840983.bouanani-rangers-transfer-plan-laid-despite-15m-big-outlay/",
+   "excerpt": "Aiden McGeady says Rangers could profit from signing Stuttgart loanee Badredine Bouanani, despite his reported £15m future fee.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21876920/?type=app&htype=0",
+   "published": "Tue, 22 Dec 2026 16:40:16 +0000",
+   "published_uk": "Tue 22 Dec 2026, 16:40 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Barry Ferguson names Rangers' best two stars this season",
+   "link": "https://www.rangersreview.co.uk/news/26840828.barry-ferguson-names-rangers-best-two-stars-season/",
+   "excerpt": "Barry Ferguson says Dan Neil and James Penrice have been Rangers’ best players in recent months, but expects January transfers to focus on fringe exits.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/20358186/?type=app&htype=0",
+   "published": "Tue, 22 Dec 2026 16:17:47 +0000",
+   "published_uk": "Tue 22 Dec 2026, 16:17 GMT",
+   "author": "Stewart Wilson"
+  },
+  {
+   "title": "Derek McInnes sees this as my future Rangers position after picking loan destination",
+   "link": "https://www.rangersreview.co.uk/news/26840569.derek-mcinnes-sees-future-rangers-position/",
+   "excerpt": "Derek McInnes sees this as my future Rangers position after picking loan destination",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21876408/?type=app&htype=0",
+   "published": "Tue, 22 Dec 2026 15:40:22 +0000",
+   "published_uk": "Tue 22 Dec 2026, 15:40 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Rangers issue fan warning after SPFL punishments for pyro rule breaches",
+   "link": "https://www.rangersreview.co.uk/news/26840240.rangers-learn-pyro-punishment-recent-displays-two-games/",
+   "excerpt": "Rangers have issued a strong statement to supporters after being hit with SPFL sanctions following pyro displays against Motherwell and Hibernian.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21875882/?type=app&htype=93",
+   "published": "Tue, 22 Dec 2026 15:05:00 +0000",
+   "published_uk": "Tue 22 Dec 2026, 15:05 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Rangers January transfer priority identified as pundit raises concern",
+   "link": "https://www.rangersreview.co.uk/news/26839242.rangers-january-transfer-priority-identified-concern-raised/",
+   "excerpt": "Rangers January transfer priority identified as pundit raises concern",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21874688/?type=app&htype=80",
+   "published": "Tue, 22 Dec 2026 12:06:06 +0000",
+   "published_uk": "Tue 22 Dec 2026, 12:06 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Steven Gerrard 'in running' to replace another ex-Rangers boss in manager's job",
+   "link": "https://www.rangersreview.co.uk/news/26838879.steven-gerrard-in-running-replace-another-ex-rangers-boss/",
+   "excerpt": "Steven Gerrard in running to replace another ex-Rangers boss in manager's job",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21874123/?type=app&htype=31",
+   "published": "Tue, 22 Dec 2026 11:19:32 +0000",
+   "published_uk": "Tue 22 Dec 2026, 11:19 GMT",
+   "author": "Mark Walker"
+  },
+  {
+   "title": "'Sky is the limit' for Rangers star as teammate handed challenge",
+   "link": "https://www.rangersreview.co.uk/news/26838637.sky-limit-rangers-star-teammate-handed-challenge/",
+   "excerpt": "'Sky is the limit' for Rangers star as teammate handed challenge",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21873834/?type=app&htype=0",
+   "published": "Tue, 22 Dec 2026 10:48:28 +0000",
+   "published_uk": "Tue 22 Dec 2026, 10:48 GMT",
+   "author": "The Rangers Review"
+  },
+  {
+   "title": "Rangers star faces 'ain't happening' verdict amid selection squeeze",
+   "link": "https://www.rangersreview.co.uk/news/26838404.kris-boyd-lawrence-shanklands-rangers-starting-spot-wait/",
+   "excerpt": "Boyd believes Shankland faces a battle to force his way into the Rangers starting XI after Derek McInnes' attacking players impressed against Hearts.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/20763460/?type=app&htype=0",
+   "published": "Tue, 22 Dec 2026 10:26:00 +0000",
+   "published_uk": "Tue 22 Dec 2026, 10:26 GMT",
+   "author": "Stewart Wilson"
+  },
   {
    "title": "Rangers tipped to make transfer fortune as SEVEN stars valued at £10m-plus",
    "link": "https://www.rangersreview.co.uk/news/26837656.rangers-make-transfer-fortune-seven-stars-valued-10m-plus/",
@@ -91,96 +181,6 @@
    "thumb": "https://www.rangersreview.co.uk/resources/images/21864881/?type=app&htype=0",
    "published": "Fri, 18 Dec 2026 21:37:00 +0000",
    "published_uk": "Fri 18 Dec 2026, 21:37 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers release strong statement on Tuur Rommens 'penalty' decision against Hibs",
-   "link": "https://www.rangersreview.co.uk/news/26831868.rangers-release-strong-statement-penalty-decision-hibs/",
-   "excerpt": "Rangers have addressed the situation surrounding non-award of a penalty during their Premier Sports Cup win over Hibernian at Hampden.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21834156/?type=app&htype=0",
-   "published": "Fri, 18 Dec 2026 20:32:24 +0000",
-   "published_uk": "Fri 18 Dec 2026, 20:32 GMT",
-   "author": "Christopher Jack"
-  },
-  {
-   "title": "Willie Collum dissects four key Rangers VAR decisions from fiery Hibs clash",
-   "link": "https://www.rangersreview.co.uk/news/26831849.willie-collum-reviews-rangers-var-decisions-vs-hibernian/",
-   "excerpt": "Scottish FA head of refereeing Willie Collum has reviewed four controversial incidents from Rangers' clash with Hibernian at Easter Road",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/20867269/?type=app&htype=0",
-   "published": "Fri, 18 Dec 2026 20:12:00 +0000",
-   "published_uk": "Fri 18 Dec 2026, 20:12 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Willie Collum questions VAR decision to disallow Rangers goal against Falkirk",
-   "link": "https://www.rangersreview.co.uk/news/26831832.willie-collum-questions-rangers-disallowed-goal-vs-falkirk/",
-   "excerpt": "Scottish FA head of refereeing Willie Collum has questioned the decision to disallow a Rangers goal against Falkirk",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21864804/?type=app&htype=0",
-   "published": "Fri, 18 Dec 2026 19:34:00 +0000",
-   "published_uk": "Fri 18 Dec 2026, 19:34 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Willie Collum delivers VAR verdict on Rangers cup final penalty flashpoint",
-   "link": "https://www.rangersreview.co.uk/news/26831822.willie-collum-backs-rangers-penalty-call-vs-hibs-final/",
-   "excerpt": "Collum has backed the decision not to award Rangers a penalty during their Premier Sports Cup final victory over Hibernian.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21859218/?type=app&htype=0",
-   "published": "Fri, 18 Dec 2026 19:25:00 +0000",
-   "published_uk": "Fri 18 Dec 2026, 19:25 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Findlay Curtis signs new long-term Rangers contract, Derek McInnes reaction",
-   "link": "https://www.rangersreview.co.uk/news/26831313.findlay-curtis-commits-long-term-future-rangers-pens-new-deal/",
-   "excerpt": "Rangers winger Findlay Curtis has committed his long-term future to the club by putting pen-to-paper on a new deal at Ibrox.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21672253/?type=app&htype=0",
-   "published": "Fri, 18 Dec 2026 16:30:00 +0000",
-   "published_uk": "Fri 18 Dec 2026, 16:30 GMT",
-   "author": "Christopher Jack"
-  },
-  {
-   "title": "Connor Barron Rangers return question directly answered amid Dan Neil injury woe",
-   "link": "https://www.rangersreview.co.uk/news/26827793.connor-barron-rangers-future-limbo-mcinnes-gives-recall-verdict/",
-   "excerpt": "Rangers midfielder Connor Barron has a knee injury and is expected to stay on loan at Middlesbrough until the end of the season, Derek McInnes says.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/20684641/?type=app&htype=0",
-   "published": "Thu, 17 Dec 2026 14:38:00 +0000",
-   "published_uk": "Thu 17 Dec 2026, 14:38 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers seek VAR penalty audio as they go to SFA over Hampden incident",
-   "link": "https://www.rangersreview.co.uk/news/26827587.rangers-seek-var-penalty-audio-go-sfa-incident/",
-   "excerpt": "Rangers are formally requesting a meeting with the Scottish FA to hear the VAR audio surrounding the controversial challenge on Tuur Rommens during their Premier Sports Cup final victory over Hibernian.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21859218/?type=app&htype=0",
-   "published": "Thu, 17 Dec 2026 14:02:08 +0000",
-   "published_uk": "Thu 17 Dec 2026, 14:02 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Hilarious moment Rangers star interrupts interview as he ribs team-mate over goal",
-   "link": "https://www.rangersreview.co.uk/news/26827432.moment-rangers-star-interrupts-interview-ribs-team-mate/",
-   "excerpt": "Hilarious moment Rangers star interrupts interview as he ribs team-mate over goal",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21859033/?type=app&htype=0",
-   "published": "Thu, 17 Dec 2026 13:30:28 +0000",
-   "published_uk": "Thu 17 Dec 2026, 13:30 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "I had initial doubts over Mikey Moore - but after Rangers he's destined for the top",
-   "link": "https://www.rangersreview.co.uk/news/26827258.doubts-moore---rangers-destined-top/",
-   "excerpt": "I had initial doubts over Mikey Moore - but after Rangers he's destined for the top",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21858721/?type=app&htype=0",
-   "published": "Thu, 17 Dec 2026 12:57:41 +0000",
-   "published_uk": "Thu 17 Dec 2026, 12:57 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Moment Cristiano Ronaldo gifts ex-Rangers star matchworn shirt after Saudi showdown",
-   "link": "https://www.rangersreview.co.uk/news/26826662.moment-cristiano-ronaldo-gifts-ex-rangers-star-matchworn-shirt/",
-   "excerpt": "Moment Cristiano Ronaldo gifts ex-Rangers star matchworn shirt after Saudi showdown",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21858040/?type=app&htype=0",
-   "published": "Thu, 17 Dec 2026 11:33:55 +0000",
-   "published_uk": "Thu 17 Dec 2026, 11:33 GMT",
    "author": "Stewart Wilson"
   }
  ]
