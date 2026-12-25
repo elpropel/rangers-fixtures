@@ -1,5 +1,5 @@
 {
- "fetched": "24 Dec 2026 07:48 GMT",
+ "fetched": "25 Dec 2026 07:49 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,39 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Heart and Hand",
+   "title": "Heart and Hand Extra - Feeling Festive",
+   "published": "2026-12-24T19:00:00+00:00",
+   "published_uk": "Thu 24 Dec 2026, 19:00 GMT",
+   "duration": "53 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7902586699.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/a5bfb9d0-ffae-11f1-8eb9-efb86df90525/image/fca1831a27dfd8a25a11482804bc090f.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Gassama pens new deal | Who starts at Kilmarnock? | Union Bears' pyro response",
+   "published": "2026-12-24T10:42:00+00:00",
+   "published_uk": "Thu 24 Dec 2026, 10:42 GMT",
+   "duration": "44 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1450618318.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b20b1766-ff86-11f1-b9eb-77a9617bba5d/image/340633d0909a503a0ef7a49eb55c0a01.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads Special - Meet our new podder Laura!",
+   "published": "2026-12-24T10:00:00+00:00",
+   "published_uk": "Thu 24 Dec 2026, 10:00 GMT",
+   "duration": "46 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5434156280.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Four Lads Had A Dream",
    "title": "4Lads Midweek LIVE podcast  - McInnes tells Rangers to go for the Kill(ie)",
@@ -278,39 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG3771307604.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/cc45bf6a-f873-11f1-9496-dfa4260d7fc8/image/17c84e9bc1519ff5fe570d4caa307e5a.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "This Is Ibrox",
-   "title": "Rangers Win First Trophy Of The Season!",
-   "published": "2026-12-14T21:33:00+00:00",
-   "published_uk": "Mon 14 Dec 2026, 21:33 GMT",
-   "duration": "57 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9160819946.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/6427a834-ca4c-11ed-ad5b-dff52ac938bb/image/PP.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Monday night LIVE  - A tribute to ‘Bud’ all your Rangers cup final winning reaction",
-   "published": "2026-12-14T21:24:00+00:00",
-   "published_uk": "Mon 14 Dec 2026, 21:24 GMT",
-   "duration": "1h 28m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1807583339.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Club at 22",
-   "title": "🏆JUST THE BEGINNING | Rangers League Cup Champions 🏆",
-   "published": "2026-12-14T20:52:00+00:00",
-   "published_uk": "Mon 14 Dec 2026, 20:52 GMT",
-   "duration": "46 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7587831764.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/506f3ae2-f800-11f1-92b0-c371cb6ab1be/image/3a758e64f53fa82d645e11adcdf08fee.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
