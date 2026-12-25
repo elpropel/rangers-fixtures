@@ -1,8 +1,44 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "24 Dec 2026 07:48 GMT",
+ "fetched": "25 Dec 2026 07:48 GMT",
  "items": [
+  {
+   "title": "Rangers starlet completes emergency loan move to League One club",
+   "link": "https://www.rangersreview.co.uk/news/26846892.rangers-starlet-makes-emergency-loan-move-league-one-club/",
+   "excerpt": "Rangers starlet completes emergency loan move to League One club",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21885126/?type=app&htype=0",
+   "published": "Thu, 24 Dec 2026 14:11:42 +0000",
+   "published_uk": "Thu 24 Dec 2026, 14:11 GMT",
+   "author": "David Irvine"
+  },
+  {
+   "title": "Rangers January transfer strength as £91m squad surge changes McInnes plans",
+   "link": "https://www.rangersreview.co.uk/news/26845944.rangers-transfer-strength-91m-squad-surge-changes-mcinnes-plans/",
+   "excerpt": "Rangers may have a quiet January transfer window after Derek McInnes’ recruitment overhaul, with Djeidi Gassama’s new deal and Kilmarnock team news discussed.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21883838/?type=app&htype=0",
+   "published": "Thu, 24 Dec 2026 11:08:43 +0000",
+   "published_uk": "Thu 24 Dec 2026, 11:08 GMT",
+   "author": "The Rangers Review"
+  },
+  {
+   "title": "Rangers winger Djeidi Gassama signs new long-term Ibrox deal, McInnes reaction",
+   "link": "https://www.rangersreview.co.uk/news/26843140.rangers-winger-djeidi-gassama-signs-new-long-term-ibrox-deal/",
+   "excerpt": "Rangers have secured one of their assets on a long-term deal after Djeidi Gassama put pen-to-paper at Ibrox.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21879906/?type=app&htype=0",
+   "published": "Thu, 24 Dec 2026 10:00:00 +0000",
+   "published_uk": "Thu 24 Dec 2026, 10:00 GMT",
+   "author": "Christopher Jack"
+  },
+  {
+   "title": "Kilmarnock vs Rangers: TV channel, live stream & kick-off time on Boxing Day",
+   "link": "https://www.rangersreview.co.uk/news/26845177.kilmarnock-vs-rangers-tv-channel-live-stream-kick-off/",
+   "excerpt": "Kilmarnock vs Rangers: TV channel, live stream & kick-off time on Boxing Day",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21882694/?type=app&htype=0",
+   "published": "Thu, 24 Dec 2026 08:31:51 +0000",
+   "published_uk": "Thu 24 Dec 2026, 08:31 GMT",
+   "author": "Stewart Wilson"
+  },
   {
    "title": "Union Bears issue response after Rangers ticket reduction over SPFL pyro punishment",
    "link": "https://www.rangersreview.co.uk/news/26845023.union-bears-issue-response-rangers-ticket-reduction/",
@@ -146,42 +182,6 @@
    "published": "Mon, 21 Dec 2026 19:30:22 +0000",
    "published_uk": "Mon 21 Dec 2026, 19:30 GMT",
    "author": "Blair Meikle"
-  },
-  {
-   "title": "The promise Rangers star made when he signed and has already delivered on",
-   "link": "https://www.rangersreview.co.uk/news/26836611.promise-rangers-star-made-signed-already-delivered/",
-   "excerpt": "The promise Rangers star made when he signed and has already delivered on",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21871185/?type=app&htype=21",
-   "published": "Mon, 21 Dec 2026 15:13:16 +0000",
-   "published_uk": "Mon 21 Dec 2026, 15:13 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Rangers urged to consider £15m splash on 'incredible' star who has proved his worth",
-   "link": "https://www.rangersreview.co.uk/news/26835724.rangers-urged-splash-15m-incredible-star/",
-   "excerpt": "Rangers urged to consider £15m splash on 'incredible' star who has proved his worth",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21870006/?type=app&htype=142",
-   "published": "Mon, 21 Dec 2026 12:47:04 +0000",
-   "published_uk": "Mon 21 Dec 2026, 12:47 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Rangers' 'bullying' playstyle lauded as Derek McInnes' side break Hearts",
-   "link": "https://www.rangersreview.co.uk/news/26835052.rangers-hailed-best-15-years-hearts-win/",
-   "excerpt": "Rangers' emphatic 4-1 victory over Hearts has been hailed as their best performance of the season after McInnes' side reclaimed top spot in the Premiership.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21869036/?type=app&htype=0",
-   "published": "Mon, 21 Dec 2026 11:18:00 +0000",
-   "published_uk": "Mon 21 Dec 2026, 11:18 GMT",
-   "author": "The Rangers Review"
-  },
-  {
-   "title": "Derek McInnes names Rangers team for Hearts clash as he makes two changes",
-   "link": "https://www.rangersreview.co.uk/news/26833367.derek-mcinnes-names-rangers-team-hearts-two-changes/",
-   "excerpt": "Derek McInnes has named his Rangers team for today's Scottish Premiership meeting with Hearts.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21760944/?type=app&htype=129",
-   "published": "Sun, 20 Dec 2026 13:06:34 +0000",
-   "published_uk": "Sun 20 Dec 2026, 13:06 GMT",
-   "author": "Joshua Barrie"
   }
  ]
 }
