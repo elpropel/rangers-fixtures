@@ -615,5 +615,78 @@
     "name": "L. Shankland"
    }
   ]
+ },
+ "12e6b3ca0471b432@rangers-fixtures": {
+  "fixture": "Sat 26 Dec 2026 17:45 Rangers @ Kilmarnock",
+  "status": "confirmed",
+  "formation": "4-2-3-1",
+  "absences": [],
+  "source_name": "BBC Sport",
+  "source_url": "https://www.bbc.co.uk/sport/football/live/cwddd47v0lqqt",
+  "updated": "26 Dec 2026 16:38 GMT",
+  "starting_xi": [
+   {
+    "name": "Pandur"
+   },
+   {
+    "name": "Sterling"
+   },
+   {
+    "name": "Fernandez"
+   },
+   {
+    "name": "Makhanya"
+   },
+   {
+    "name": "Rommens"
+   },
+   {
+    "name": "Raskin"
+   },
+   {
+    "name": "Chukwuani"
+   },
+   {
+    "name": "Bouanani"
+   },
+   {
+    "name": "Kim Min-Su"
+   },
+   {
+    "name": "Gassama"
+   },
+   {
+    "name": "Naderi"
+   }
+  ],
+  "subs": [
+   {
+    "name": "F. Curtis"
+   },
+   {
+    "name": "C. Devlin"
+   },
+   {
+    "name": "V. Dragojević"
+   },
+   {
+    "name": "B. Godfrey"
+   },
+   {
+    "name": "L. Kelly"
+   },
+   {
+    "name": "K. Kelsy"
+   },
+   {
+    "name": "B. Miovski"
+   },
+   {
+    "name": "J. Penrice"
+   },
+   {
+    "name": "L. Shankland"
+   }
+  ]
  }
 }
