@@ -81,5 +81,9 @@
    "publisher": "Club at 22 - The Rangers Podcast"
   }
  ],
- "podcast_limit": 25
+ "podcast_limit": 25,
+ "clubs_title": "Supporters Clubs",
+ "clubs_subtitle": "Rangers Supporters Clubs worldwide",
+ "clubs_rangers_url": "https://www.rangers.co.uk/fans/supporters-clubs",
+ "clubs_rangerspubs_url": "https://www.rangerspubs.com/search?type=supporters_club"
 }

@@ -27,10 +27,10 @@ def badge(team):
     ini = "".join(w[0] for w in team.replace(".", "").split()[:2]).upper()
     return f'<span class="bd" aria-hidden="true">{html.escape(ini)}</span>'
 VER = hashlib.sha1((datetime.datetime.now().isoformat()).encode()).hexdigest()[:8]
-TABS = [("fixtures", "./", "📅", "Fixtures"), ("results", "results.html", "🏆", "Results"), ("news", "news.html", "📰", "News"), ("podcasts", "podcasts.html", "🎧", "Pods")]
+TABS = [("fixtures", "./", "📅", "Fixtures"), ("results", "results.html", "🏆", "Results"), ("news", "news.html", "📰", "News"), ("podcasts", "podcasts.html", "🎧", "Pods"), ("clubs", "clubs.html", "🌍", "Clubs")]
 def nav(active):
     return '<nav class="tabs">' + "".join(f'<a href="{h}"{" class=on aria-current=page" if k == active else ""}><span aria-hidden="true">{i}</span>{t}</a>' for k, h, i, t in TABS) + "</nav>"
-HEADS = {"fixtures": ("Fixtures " + CFG["season"], "All kick-offs in UK time"), "results": ("Results " + CFG["season"], "League table · newest results first"), "news": ("News", "Latest headlines · times UK"), "podcasts": ("Podcasts", "Latest Rangers podcast episodes")}
+HEADS = {"fixtures": ("Fixtures " + CFG["season"], "All kick-offs in UK time"), "results": ("Results " + CFG["season"], "League table · newest results first"), "news": ("News", "Latest headlines · times UK"), "podcasts": ("Podcasts", "Latest Rangers podcast episodes"), "clubs": (CFG.get("clubs_title", "Supporters Clubs"), CFG.get("clubs_subtitle", CFG["club_name"] + " Supporters Clubs worldwide"))}
 def with_nav(doc, active):
     doc = re.sub(r'<nav class="tabs">.*?</nav>', "", doc, flags=re.S)
     doc = re.sub(r'<header>.*?</header>', "", doc, count=1, flags=re.S)
@@ -38,7 +38,7 @@ def with_nav(doc, active):
     hdr = f'<header><h1><img class="hc" src="crest.svg" alt="">{html.escape(t)}</h1><div>{html.escape(s)}</div></header>'
     doc = doc.replace("<body>", "<body>" + nav(active) + hdr, 1)
     doc = doc.replace("<head>", '<head><meta http-equiv="Cache-Control" content="no-cache"><meta http-equiv="Pragma" content="no-cache">', 1)
-    doc = re.sub(r'(src|href)="((?:\./|results\.html|news\.html|podcasts\.html|crest\.svg|badges/[^"?]+|[a-z0-9-]+\.png|manifest\.webmanifest))"', lambda m: f'{m.group(1)}="{m.group(2)}?v={VER}"', doc)
+    doc = re.sub(r'(src|href)="((?:\./|results\.html|news\.html|podcasts\.html|clubs\.html|crest\.svg|badges/[^"?]+|[a-z0-9-]+\.png|manifest\.webmanifest))"', lambda m: f'{m.group(1)}="{m.group(2)}?v={VER}"', doc)
     doc = doc.replace("url(crest.svg)", f"url(crest.svg?v={VER})")
     return doc
 def uid_for(f): return hashlib.sha1(f"{f['date']}|{f['comp']}|{f['opp']}".encode()).hexdigest()[:16] + "@" + CLUB.lower().replace(" ","-") + "-fixtures"
@@ -81,7 +81,7 @@ for f in fx:
 page = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="__APPT__"><meta name="theme-color" content="__THEME__">
 <title>__FULL__ Fixtures __SEASON__</title><style>
-html{scrollbar-gutter:stable}body{margin:0;font-family:system-ui,sans-serif;background:#f2f5fb;color:#0b1b3f}nav.tabs{position:sticky;top:0;z-index:10;display:grid;grid-template-columns:repeat(4,1fr);background:#0b2a66;padding-top:env(safe-area-inset-top);box-shadow:0 1px 4px #0004}nav.tabs a{display:flex;align-items:center;justify-content:center;gap:4px;height:48px;color:#cfe0ff;text-decoration:none;font-weight:600;font-size:.88rem;white-space:nowrap;overflow:hidden;border-bottom:3px solid transparent;box-sizing:border-box}nav.tabs a.on{color:#fff;border-bottom-color:#fff;background:#1b458f}
+html{scrollbar-gutter:stable}body{margin:0;font-family:system-ui,sans-serif;background:#f2f5fb;color:#0b1b3f}nav.tabs{position:sticky;top:0;z-index:10;display:grid;grid-template-columns:repeat(5,1fr);background:#0b2a66;padding-top:env(safe-area-inset-top);box-shadow:0 1px 4px #0004}nav.tabs a{display:flex;align-items:center;justify-content:center;gap:3px;height:48px;color:#cfe0ff;text-decoration:none;font-weight:600;font-size:.8rem;padding:0 2px;white-space:nowrap;overflow:hidden;border-bottom:3px solid transparent;box-sizing:border-box}nav.tabs a.on{color:#fff;border-bottom-color:#fff;background:#1b458f}
 header{background:#1b458f;color:#fff;padding:0 12px;text-align:center;height:84px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;overflow:hidden}header h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}header div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.85rem}h1{margin:0;font-size:1.4rem}
 .wrap{max-width:720px;margin:auto;padding:12px}
 .next{background:#0b2a66;color:#fff;border-radius:12px;padding:16px;margin-bottom:12px;border-left:6px solid #d0021b}
@@ -227,6 +227,160 @@ ppage = (head.replace("<title>", "<title>Podcasts – ", 1) + "<body><header></h
     f'<h2 style="margin:16px 0 8px;color:#1b458f;font-size:1.1rem">The shows</h2><div class="shows">{shows_html}</div></div>' + POD_JS +
     f'<footer>Podcasts: {", ".join(e(s["name"]) + " (" + e(s["publisher"]) + ")" for s in PD["shows"])}. Audio streams from each show&rsquo;s own podcast host; tap a show for Apple Podcasts. Fetched: {e(PD.get("fetched",""))}.</footer></body></html>')
 (OUT/"podcasts.html").write_text(with_nav(ppage, "podcasts"))
+# ---------- Clubs map page ----------
+CL = json.load(open(OUT/"clubs.json")) if (OUT/"clubs.json").exists() else {"clubs": [], "sources": [], "fetched": ""}
+CL_LIST = CL.get("clubs", [])
+CL_COUNTRIES = {}
+for _c in CL_LIST:
+    _co = _c.get("country") or "Other"
+    CL_COUNTRIES[_co] = CL_COUNTRIES.get(_co, 0) + 1
+_country_opts = '<option value="">All countries (' + str(len(CL_COUNTRIES)) + ')</option>' + "".join(
+    f'<option value="{e(k)}">{e(k)} ({v})</option>' for k, v in sorted(CL_COUNTRIES.items(), key=lambda kv: (-kv[1], kv[0]))
+)
+CL_CSS = """<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" crossorigin="">
+<style>
+.club-bar{background:#fff;border-bottom:1px solid #d7e1f2;padding:8px 10px;position:sticky;top:48px;z-index:9}
+.club-row{display:flex;gap:6px;align-items:center;max-width:960px;margin:0 auto}
+.club-row+.club-row{margin-top:6px;justify-content:space-between;flex-wrap:wrap}
+.club-bar input,.club-bar select{height:36px;padding:0 10px;border-radius:8px;border:1px solid #b9c9e6;background:#fff;color:#0b1b3f;font-size:.86rem;box-sizing:border-box}
+.club-bar input{flex:1.3;min-width:110px}
+.club-bar select{flex:1;min-width:120px}
+.cbtn{height:34px;padding:0 10px;border-radius:8px;border:1px solid #1b458f;background:#1b458f;color:#fff;font-size:.82rem;font-weight:600;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
+.cbtn.sec{background:#fff;color:#1b458f}
+.cbtn:active{opacity:.85}
+.club-meta{font-size:.8rem;color:#41567a;font-weight:600}
+#club-map{width:100%;height:calc(100dvh - 228px);min-height:380px;background:#dbe6f7;z-index:1}
+#club-list{display:none;max-width:720px;margin:0 auto;padding:10px 12px 24px}
+.ccard{background:#fff;border-radius:10px;padding:11px 13px;margin-bottom:8px;box-shadow:0 1px 4px #0001;border-left:4px solid #1b458f}
+.ccard h3{margin:0 0 3px;font-size:.96rem;color:#0b2a66}
+.ccard .cm{font-size:.82rem;color:#445675;line-height:1.4}
+.ccard .ca{display:inline-block;margin-top:5px;font-size:.73rem;font-weight:600;background:#e6eefb;color:#1b458f;padding:2px 7px;border-radius:99px}
+.ccard a.clink{display:inline-block;margin-top:6px;margin-left:6px;font-size:.8rem;font-weight:600;color:#1b458f;text-decoration:none}
+.ccard a.clink:hover{text-decoration:underline}
+.leaflet-popup-content{margin:10px 12px;font-family:system-ui,sans-serif;line-height:1.4;min-width:190px;max-width:260px}
+.cp-t{font-weight:700;font-size:.95rem;color:#0b2a66;margin-bottom:3px}
+.cp-l{font-size:.82rem;color:#334563}
+.cp-a{display:inline-block;margin-top:5px;font-size:.72rem;font-weight:600;background:#e6eefb;color:#1b458f;padding:2px 7px;border-radius:99px}
+.cp-n{font-size:.74rem;color:#5a6b86;margin-top:4px}
+.cp-u{display:inline-block;margin-top:6px;font-size:.82rem;font-weight:600;color:#1b458f;text-decoration:none}
+.cp-u:hover{text-decoration:underline}
+.marker-cluster-small,.marker-cluster-medium,.marker-cluster-large{background:rgba(27,69,143,.25)}
+.marker-cluster-small div,.marker-cluster-medium div,.marker-cluster-large div{background:#1b458f;color:#fff;font-weight:700;font-family:system-ui,sans-serif}
+.marker-cluster-large div{background:#0b2a66}
+.rpin{width:14px;height:14px;border-radius:50%;background:#1b458f;border:2.5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.45)}
+#near-msg{font-size:.78rem;color:#b00020;max-width:960px;margin:4px auto 0;display:none}
+</style>"""
+CL_JSON = json.dumps(CL_LIST, ensure_ascii=False).replace("</", r"<\/")
+CL_JS = """<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
+<script>
+const CLUBS=""" + CL_JSON + """;
+const esc=s=>String(s||"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const map=L.map("club-map",{worldCopyJump:true,minZoom:2}).setView([55.85,-4.25],5);
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{
+  maxZoom:18,
+  attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+}).addTo(map);
+const pinIcon=L.divIcon({className:"",html:'<div class="rpin"></div>',iconSize:[18,18],iconAnchor:[9,9],popupAnchor:[0,-9]});
+const cluster=L.markerClusterGroup({maxClusterRadius:42,spiderfyOnMaxZoom:true,showCoverageOnHover:false});
+map.addLayer(cluster);
+const $q=document.getElementById("cq"),$co=document.getElementById("cco"),$cnt=document.getElementById("ccnt"),$list=document.getElementById("club-list"),$map=document.getElementById("club-map"),$tog=document.getElementById("ctog"),$near=document.getElementById("cnear"),$msg=document.getElementById("near-msg");
+let view="map",userMarker=null,lastUser=null;
+function popupHtml(c){
+  const loc=[c.town,c.country].filter(Boolean).join(", ");
+  const reg=(c.region&&c.region!==c.country&&c.region!==c.town)?(" · "+c.region):"";
+  const mp=c.meeting_place?('<div class="cp-n">📍 '+esc(c.meeting_place)+'</div>'):"";
+  const est=c.established?(' · Est. '+esc(c.established)):"";
+  const note=c.location_note?('<div class="cp-n">'+esc(c.location_note)+'</div>'):"";
+  const url=c.website||c.source_url;
+  const label=c.website&&!c.website.includes("rangerspubs.com")?"Visit club ↗":"View listing ↗";
+  const lnk=url?('<div><a class="cp-u" href="'+esc(url)+'" target="_blank" rel="noopener">'+label+'</a></div>'):"";
+  return '<div class="cp-t">'+esc(c.name)+'</div><div class="cp-l">'+esc(loc+reg+est)+'</div>'+(c.association?'<span class="cp-a">'+esc(c.association)+'</span>':"")+mp+note+lnk;
+}
+function distKm(a,b,c,d){const R=6371,r=Math.PI/180,dLat=(c-a)*r,dLon=(d-b)*r;const x=Math.sin(dLat/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin(dLon/2)**2;return 2*R*Math.asin(Math.sqrt(x));}
+function render(fit){
+  const q=$q.value.trim().toLowerCase(),co=$co.value;
+  let items=CLUBS.filter(c=>{
+    if(co&&c.country!==co)return false;
+    if(!q)return true;
+    return (c.name+" "+c.town+" "+c.country+" "+(c.region||"")+" "+(c.meeting_place||"")+" "+(c.association||"")).toLowerCase().includes(q);
+  });
+  if(lastUser){
+    items=items.slice().sort((a,b)=>{
+      const da=(a.lat!=null)?distKm(lastUser[0],lastUser[1],a.lat,a.lng):1e9;
+      const db=(b.lat!=null)?distKm(lastUser[0],lastUser[1],b.lat,b.lng):1e9;
+      return da-db;
+    });
+  }
+  cluster.clearLayers();
+  const pts=[];
+  for(const c of items){
+    if(c.lat!=null&&c.lng!=null){
+      const m=L.marker([c.lat,c.lng],{icon:pinIcon}).bindPopup(popupHtml(c));
+      cluster.addLayer(m);
+      pts.push([c.lat,c.lng]);
+    }
+  }
+  const unpinned=items.length-pts.length;
+  $cnt.textContent=items.length+" club"+(items.length===1?"":"s")+(unpinned?(" ("+pts.length+" pinned)"):"");
+  if(fit&&pts.length){
+    if(pts.length===1)map.setView(pts[0],12);
+    else map.fitBounds(pts,{padding:[28,28],maxZoom:12});
+  }
+  $list.innerHTML=items.length?items.map(c=>{
+    const loc=[c.town,c.country].filter(Boolean).join(", ");
+    const dtxt=(lastUser&&c.lat!=null)?(" · "+Math.round(distKm(lastUser[0],lastUser[1],c.lat,c.lng))+" km"):"";
+    const url=c.website||c.source_url;
+    const label=c.website&&!c.website.includes("rangerspubs.com")?"Visit club ↗":"View listing ↗";
+    return '<div class="ccard"><h3>'+esc(c.name)+'</h3><div class="cm">'+esc(loc+dtxt)+(c.meeting_place?'<br>📍 '+esc(c.meeting_place):"")+(c.location_note?'<br>'+esc(c.location_note):"")+(c.lat==null?'<br><em>Location pending confirmation</em>':"")+'</div>'+(c.association?'<span class="ca">'+esc(c.association)+'</span>':"")+(url?'<a class="clink" href="'+esc(url)+'" target="_blank" rel="noopener">'+label+'</a>':"")+'</div>';
+  }).join(""):'<p style="text-align:center;color:#556">No supporters clubs match that filter.</p>';
+}
+$q.addEventListener("input",()=>{lastUser=null;render(true)});
+$co.addEventListener("change",()=>{lastUser=null;render(true)});
+$tog.addEventListener("click",()=>{
+  view=view==="map"?"list":"map";
+  $map.style.display=view==="map"?"block":"none";
+  $list.style.display=view==="list"?"block":"none";
+  $tog.textContent=view==="map"?"☰ List":"🗺 Map";
+  if(view==="map")setTimeout(()=>map.invalidateSize(),50);
+});
+$near.addEventListener("click",()=>{
+  $msg.style.display="none";
+  if(!navigator.geolocation){$msg.textContent="Geolocation is not supported by this browser.";$msg.style.display="block";return;}
+  $near.textContent="Locating…";
+  navigator.geolocation.getCurrentPosition(pos=>{
+    $near.textContent="📍 Near me";
+    const la=pos.coords.latitude,ln=pos.coords.longitude;
+    lastUser=[la,ln];
+    $q.value="";$co.value="";
+    render(false);
+    if(userMarker)map.removeLayer(userMarker);
+    userMarker=L.circleMarker([la,ln],{radius:7,color:"#d0021b",fillColor:"#d0021b",fillOpacity:.85,weight:2}).addTo(map).bindPopup("You are here");
+    map.setView([la,ln],10);
+  },err=>{
+    $near.textContent="📍 Near me";
+    $msg.textContent="Couldn't get your location ("+err.message+").";
+    $msg.style.display="block";
+  },{enableHighAccuracy:false,timeout:10000});
+});
+render(false);
+</script>"""
+_club_srcs = ", ".join(f'<a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["name"])}</a>' for s in CL.get("sources", []))
+cpage = (head.replace("<title>", "<title>Clubs – ", 1).replace("</head>", CL_CSS + "</head>", 1) +
+    '<body><header></header>' +
+    '<div class="club-bar"><div class="club-row">' +
+    '<input id="cq" type="search" placeholder="Search club or town…" aria-label="Search club or town">' +
+    f'<select id="cco" aria-label="Filter by country">{_country_opts}</select>' +
+    '</div><div class="club-row"><span id="ccnt" class="club-meta"></span>' +
+    '<div style="display:flex;gap:6px"><button id="cnear" class="cbtn" type="button">📍 Near me</button><button id="ctog" class="cbtn sec" type="button">☰ List</button></div>' +
+    '</div><div id="near-msg"></div></div>' +
+    '<div id="club-map" role="region" aria-label="Rangers Supporters Clubs map"></div>' +
+    '<div id="club-list"></div>' + CL_JS +
+    f'<footer>Sources: {_club_srcs}. Geocoding: OpenStreetMap Nominatim &amp; postcodes.io. Map tiles &copy; OpenStreetMap contributors. Fetched: {e(CL.get("fetched",""))}.</footer></body></html>')
+(OUT/"clubs.html").write_text(with_nav(cpage, "clubs"))
+
 (OUT/"manifest.webmanifest").write_text(json.dumps({"name": CFG["app_title"], "short_name": CFG["short_name"], "start_url": "./", "scope": "./", "display": "standalone", "background_color": CFG["icon_background"], "theme_color": CFG["theme_color"], "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}, {"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}]}, indent=1))
 try:
     import subprocess; subprocess.run([sys.executable, str(OUT/"make_icons.py")], check=True)
