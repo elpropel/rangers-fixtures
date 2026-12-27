@@ -11,6 +11,9 @@
   "location_note": "Street-level location (Cushag Road, Anagh Coar)",
   "lat": 54.150483,
   "lng": -4.521043,
-  "precision": "manual"
+  "precision": "manual",
+  "phone": "+44 1624 673481",
+  "phone_e164": "+441624673481",
+  "phone_label": "Venue"
  }
 ]
