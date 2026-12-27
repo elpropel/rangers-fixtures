@@ -1,0 +1,1640 @@
+{
+ "nom:11100 ventura blvd, studio city, ca 91604, united states": {
+  "display_name": "11100, Ventura Boulevard, Studio City Neighborhood Council District, Los Angeles, Los Angeles County, California, 91604, United States",
+  "lat": 34.141109,
+  "lng": -118.372176,
+  "source": "nominatim"
+ },
+ "nom:11988 indian rocks rd, largo, fl 33774, united states": {
+  "display_name": "Goose's Sports Bar, 11988, Indian Rocks Road, Largo Condominium Complex, Largo, Pinellas County, Florida, 33774, United States",
+  "lat": 27.880809,
+  "lng": -82.83323,
+  "source": "nominatim"
+ },
+ "nom:12 penneys hill road, hackham, south australia": {
+  "display_name": "Penneys Hill Road, Hackham, Adelaide, South Australia, 5163, Australia",
+  "lat": -35.147106,
+  "lng": 138.526437,
+  "source": "nominatim"
+ },
+ "nom:1237 wellington st w, ottawa, on k1y 3a3, canada": {
+  "display_name": "The Wood on Wellington, 1237, Wellington Street West, Wellington Village, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Y 3A4, Canada",
+  "lat": 45.399753,
+  "lng": -75.732409,
+  "source": "nominatim"
+ },
+ "nom:125 peter st, port hope, on l1a 1c5, canada": {
+  "display_name": "Red Rice Restaurant, 125, Peter Street, Port Hope, Northumberland County, Central Ontario, Ontario, L1A 1C5, Canada",
+  "lat": 43.949489,
+  "lng": -78.283522,
+  "source": "nominatim"
+ },
+ "nom:136 point cartwright dr, buddina qld 4575, australia": {
+  "display_name": "Point Cartwright Drive, Buddina, Sunshine Coast, Queensland, 4575, Australia",
+  "lat": -26.701379,
+  "lng": 153.129986,
+  "source": "nominatim"
+ },
+ "nom:14 madison ave, toronto, on m5r 2s1, canada": {
+  "display_name": "Madison Pub, 14, Madison Avenue, The Annex, Downtown, Annex, University—Rosedale, Toronto, Ontario, M5R 2S2, Canada",
+  "lat": 43.667859,
+  "lng": -79.403471,
+  "source": "nominatim"
+ },
+ "nom:15 george st, st. catharines, on l2r 5n1, canada": {
+  "display_name": "15, George Street, St. Catharines, Niagara Region, Ontario, L2R 2N1, Canada",
+  "lat": 43.164279,
+  "lng": -79.247458,
+  "source": "nominatim"
+ },
+ "nom:177 boul hymus, pointe-claire, qc h9r 4y4, canada": {
+  "display_name": "177, Boulevard Hymus, Pointe-Claire, Agglomération de Montréal, Montréal (région administrative), Québec, H9R 5P4, Canada",
+  "lat": 45.462103,
+  "lng": -73.817118,
+  "source": "nominatim"
+ },
+ "nom:1800 n service rd, windsor, on n8w 1y3, canada": {
+  "display_name": "1800, North Service Road, Remington Park, Windsor, Southwestern Ontario, Ontario, N8W 1Y6, Canada",
+  "lat": 42.283613,
+  "lng": -82.985067,
+  "source": "nominatim"
+ },
+ "nom:185 advance blvd, brampton, on l6t 4y3, canada": {
+  "display_name": "185, Advance Boulevard, Brampton, Peel Region, Ontario, L6T 4Z7, Canada",
+  "lat": 43.692396,
+  "lng": -79.692556,
+  "source": "nominatim"
+ },
+ "nom:199 russell street, melbourne vic 3000, australia": {
+  "display_name": "Exford Hotel, 199, Russell Street, Chinatown, Melbourne, Victoria, 3000, Australia",
+  "lat": -37.811771,
+  "lng": 144.967344,
+  "source": "nominatim"
+ },
+ "nom:20 augusta st, hamilton, on l8n 1p7, canada": {
+  "display_name": "Pheasant Plucker, 20, Augusta Street, Corktown, Hamilton, Ontario, L8N 1P7, Canada",
+  "lat": 43.251809,
+  "lng": -79.870302,
+  "source": "nominatim"
+ },
+ "nom:2444 industrial st #5, burlington, on l7p 1a5, canada": null,
+ "nom:246 west 38th street, new york, ny 10018, united states": {
+  "display_name": "246, West 38th Street, Garment District, Manhattan Community Board 5, Manhattan, New York County, New York, 10018, United States",
+  "lat": 40.753972,
+  "lng": -73.990463,
+  "source": "nominatim"
+ },
+ "nom:268 dundas st, london, on n6a 1h3, canada": {
+  "display_name": "Dundas Street, London, Southwestern Ontario, Ontario, N6A 1H3, Canada",
+  "lat": 42.984539,
+  "lng": -81.246689,
+  "source": "nominatim"
+ },
+ "nom:273 buckhead ave ne, atlanta, ga 30305, united states": {
+  "display_name": "273, Buckhead Avenue Northeast, Buckhead, Atlanta, Fulton County, Georgia, 30305, United States",
+  "lat": 33.838023,
+  "lng": -84.378623,
+  "source": "nominatim"
+ },
+ "nom:274 burton ave unit 38, barrie, on l4n 5w4, canada": null,
+ "nom:274 king st, peterborough, on k9j 2s2, canada": {
+  "display_name": "274, King Street, Peterborough, Central Ontario, Ontario, K9J 2V2, Canada",
+  "lat": 44.301909,
+  "lng": -78.324871,
+  "source": "nominatim"
+ },
+ "nom:324 elizabeth street, surry hills nsw 2010, australia": {
+  "display_name": "Elizabeth Street, Surry Hills, Sydney, New South Wales, 2010, Australia",
+  "lat": -33.880047,
+  "lng": 151.20899,
+  "source": "nominatim"
+ },
+ "nom:383, 65-66 soi chalermphrakiat 25, pattaya city, bang lamung district, chon buri 20150, thailand": null,
+ "nom:40 patterson st, kearny, nj, united states": {
+  "display_name": "40, Patterson Street, Kearny, Hudson County, New Jersey, 07032, United States",
+  "lat": 40.757401,
+  "lng": -74.15645,
+  "source": "nominatim"
+ },
+ "nom:49 st clair ave west, toronto, on, canada": {
+  "display_name": "The Whitehall, 49, St. Clair Avenue West, Summerhill, Yonge-St.Clair, Toronto—St. Paul's, Toronto, Ontario, M4V 1N5, Canada",
+  "lat": 43.687135,
+  "lng": -79.395825,
+  "source": "nominatim"
+ },
+ "nom:5/f, the broadway, 54-62 lockhart road, wan chai, hong kong": null,
+ "nom:501 17 ave sw, calgary, ab t2s 0a9, canada": {
+  "display_name": "PinBar, 501, 17 Avenue SW, 17th Ave Retail & Entertainment District, Cliff Bungalow, Calgary, Alberta, T2S 0B1, Canada",
+  "lat": 51.037698,
+  "lng": -114.07175,
+  "source": "nominatim"
+ },
+ "nom:58 boat quay, singapore 049847": {
+  "display_name": "58, Boat Quay, Singapore River, Central Region, Singapore, 049847, Singapore",
+  "lat": 1.287378,
+  "lng": 103.849235,
+  "source": "nominatim"
+ },
+ "nom:611 s 3rd street, philadelphia, pa, united states": {
+  "display_name": "Oneal's Pub, 611, South 3rd Street, Queen Village, South Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19147, United States",
+  "lat": 39.941062,
+  "lng": -75.147585,
+  "source": "nominatim"
+ },
+ "nom:6582 international drive, orlando, fl 32819 &#8230; orsc charges a cover, but we ensure the bar is open for, united states": null,
+ "nom:900 jamieson pkwy unit #2, cambridge, on n3c 4n6, canada": null,
+ "nom:alva, scotland": {
+  "display_name": "Alva, Clackmannanshire, Alba / Scotland, FK12 5EF, United Kingdom",
+  "lat": 56.153027,
+  "lng": -3.801122,
+  "source": "nominatim"
+ },
+ "nom:archie gray memorial, scotland": null,
+ "nom:ardoyne, northern ireland": {
+  "display_name": "Ardoyne, Belfast City District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT14 7EX, United Kingdom",
+  "lat": 54.614515,
+  "lng": -5.95689,
+  "source": "nominatim"
+ },
+ "nom:ardrossan, scotland": {
+  "display_name": "Ardrossan, North Ayrshire, Alba / Scotland, KA22 8BS, United Kingdom",
+  "lat": 55.64005,
+  "lng": -4.814857,
+  "source": "nominatim"
+ },
+ "nom:armadale, scotland": {
+  "display_name": "Armadal, Highland, Alba / Scotland, IV45 8RQ, United Kingdom",
+  "lat": 57.066008,
+  "lng": -5.898656,
+  "source": "nominatim"
+ },
+ "nom:arthur numan, scotland": null,
+ "nom:articlave, northern ireland": {
+  "display_name": "Articlave, Causeway Coast and Glens District, County Londonderry, Northern Ireland / Tuaisceart Éireann, BT51 4UR, United Kingdom",
+  "lat": 55.14698,
+  "lng": -6.773952,
+  "source": "nominatim"
+ },
+ "nom:aviemore, scotland": {
+  "display_name": "Aviemore, Highland, Alba / Scotland, PH22 1RN, United Kingdom",
+  "lat": 57.193747,
+  "lng": -3.828935,
+  "source": "nominatim"
+ },
+ "nom:ayr & prestwick, scotland": {
+  "display_name": "Ayr United Free Church of Scotland, Kirkholm Avenue, Newton-on-Ayr, Ayr, South Ayrshire, Alba / Scotland, KA8 8LY, United Kingdom",
+  "lat": 55.479156,
+  "lng": -4.622175,
+  "source": "nominatim"
+ },
+ "nom:ayr, scotland": {
+  "display_name": "Ayr, South Ayrshire, Alba / Scotland, KA7 1NE, United Kingdom",
+  "lat": 55.462804,
+  "lng": -4.63025,
+  "source": "nominatim"
+ },
+ "nom:ayrshire, scotland": {
+  "display_name": "Ayrshire, Alba / Scotland, KA5 5NL, United Kingdom",
+  "lat": 55.5,
+  "lng": -4.5,
+  "source": "nominatim"
+ },
+ "nom:baillieston, scotland": {
+  "display_name": "Baillieston, Caledonia Road, Barrachnie, Broomhouse, Glasgow, Glasgow City, Alba / Scotland, G69 7DH, United Kingdom",
+  "lat": 55.844513,
+  "lng": -4.113717,
+  "source": "nominatim"
+ },
+ "nom:ballingry, scotland": {
+  "display_name": "Ballingry, Fife, Alba / Scotland, KY5 8NR, United Kingdom",
+  "lat": 56.164757,
+  "lng": -3.325291,
+  "source": "nominatim"
+ },
+ "nom:ballygowan, northern ireland": {
+  "display_name": "Ballygowan, Ards and North Down District, County Down, Northern Ireland / Tuaisceart Éireann, BT23 6HB, United Kingdom",
+  "lat": 54.501881,
+  "lng": -5.791801,
+  "source": "nominatim"
+ },
+ "nom:bannside, northern ireland": {
+  "display_name": "Bannside Road, Ballyroney, Rathfriland, Armagh City, Banbridge and Craigavon District, County Down, Northern Ireland / Tuaisceart Éireann, United Kingdom",
+  "lat": 54.267726,
+  "lng": -6.123283,
+  "source": "nominatim"
+ },
+ "nom:barrie, canada": {
+  "display_name": "Barrie, Central Ontario, Ontario, Canada",
+  "lat": 44.389321,
+  "lng": -79.69013,
+  "source": "nominatim"
+ },
+ "nom:barrow, england": {
+  "display_name": "Barrow, Westmorland and Furness, England, United Kingdom",
+  "lat": 54.111335,
+  "lng": -3.228949,
+  "source": "nominatim"
+ },
+ "nom:beith saracen, scotland": null,
+ "nom:belfast, northern ireland": {
+  "display_name": "Belfast City District, County Antrim, Northern Ireland / Tuaisceart Éireann, United Kingdom",
+  "lat": 54.596391,
+  "lng": -5.930183,
+  "source": "nominatim"
+ },
+ "nom:benalmádena, spain": {
+  "display_name": "Benalmádena, Costa del Sol Occidental, Málaga, Andalucía, España",
+  "lat": 36.594519,
+  "lng": -4.572284,
+  "source": "nominatim"
+ },
+ "nom:benimar, spain": {
+  "display_name": "Benimar, N-340, Peníscola / Peñíscola, el Baix Maestrat, Castelló / Castellón, Comunitat Valenciana, 12598, España",
+  "lat": 40.408295,
+  "lng": 0.390425,
+  "source": "nominatim"
+ },
+ "nom:birmingham & black country, england": {
+  "display_name": "Currys Birmingham Campus (Warehouse), Unit 9, Black Country New Road, Parkway Business Park, Doe Bank, Wednesbury, Sandwell, West Midlands, England, WS10 7WL, United Kingdom",
+  "lat": 52.544851,
+  "lng": -2.030074,
+  "source": "nominatim"
+ },
+ "nom:blackburn lancashire, england": {
+  "display_name": "St Wilfrid's Church of England Academy, Duckworth Street, Wensley Fold, Blackburn, Blackburn with Darwen, Lancashire, England, BB2 2JR, United Kingdom",
+  "lat": 53.741974,
+  "lng": -2.493256,
+  "source": "nominatim"
+ },
+ "nom:blairgowrie, scotland": {
+  "display_name": "Blairgowrie, Blairgowrie and Rattray, Perth and Kinross, Alba / Scotland, PH10 6DQ, United Kingdom",
+  "lat": 56.590364,
+  "lng": -3.340902,
+  "source": "nominatim"
+ },
+ "nom:bluehill, northern ireland": null,
+ "nom:bonnybridge, scotland": {
+  "display_name": "Bonnybridge, Falkirk, Alba / Scotland, United Kingdom",
+  "lat": 56.001436,
+  "lng": -3.887664,
+  "source": "nominatim"
+ },
+ "nom:bournemouth and poole, england": {
+  "display_name": "Lilliput Church of England Infant School, Lilliput Road, Lilliput, Poole, Bournemouth, Christchurch and Poole, England, BH14 8JX, United Kingdom",
+  "lat": 50.709337,
+  "lng": -1.940174,
+  "source": "nominatim"
+ },
+ "nom:bradenton, fl, united states": {
+  "display_name": "Bradenton, Manatee County, Florida, United States",
+  "lat": 27.498928,
+  "lng": -82.574819,
+  "source": "nominatim"
+ },
+ "nom:bridgeton, scotland": {
+  "display_name": "Bridgeton, Dalmarnock Drive, Barrowfield, Bridgeton, Glasgow, Glasgow City, Alba / Scotland, G40 4LQ, United Kingdom",
+  "lat": 55.848326,
+  "lng": -4.224818,
+  "source": "nominatim"
+ },
+ "nom:brit bar prague, ostrovni 27, czech republic": null,
+ "nom:bromley, england": {
+  "display_name": "Bromley, Greater London, England, BR1 1EY, United Kingdom",
+  "lat": 51.402805,
+  "lng": 0.014814,
+  "source": "nominatim"
+ },
+ "nom:broxburn, scotland": {
+  "display_name": "Broxburn, West Lothian, Alba / Scotland, EH52 5AG, United Kingdom",
+  "lat": 55.934392,
+  "lng": -3.469387,
+  "source": "nominatim"
+ },
+ "nom:bt38, northern ireland": {
+  "display_name": "Knockagh, 34, Upper Road, Jordanstown, Greenisland, Mid and East Antrim District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT38 8RL, United Kingdom",
+  "lat": 54.701173,
+  "lng": -5.885669,
+  "source": "nominatim"
+ },
+ "nom:bt71, northern ireland": {
+  "display_name": "BT71 97, Ballynakilly Road, Coalisland, Mid-Ulster District, County Tyrone, Northern Ireland / Tuaisceart Éireann, BT71 6JA, United Kingdom",
+  "lat": 54.501088,
+  "lng": -6.6586,
+  "source": "nominatim"
+ },
+ "nom:buckhaven and methil, scotland": null,
+ "nom:burlington, canada": {
+  "display_name": "Burlington, Halton Region, Ontario, Canada",
+  "lat": 43.324892,
+  "lng": -79.796684,
+  "source": "nominatim"
+ },
+ "nom:burnfoot, northern ireland": {
+  "display_name": "Burnfoot, Causeway Coast and Glens District, County Londonderry, Northern Ireland / Tuaisceart Éireann, BT47 4NL, United Kingdom",
+  "lat": 54.965038,
+  "lng": -6.938965,
+  "source": "nominatim"
+ },
+ "nom:burnside ulster scots, northern ireland": null,
+ "nom:bush valley, northern ireland": null,
+ "nom:calderwood, scotland": {
+  "display_name": "Calderwood, East Kilbride, South Lanarkshire, Alba / Scotland, G74 3HQ, United Kingdom",
+  "lat": 55.773261,
+  "lng": -4.152802,
+  "source": "nominatim"
+ },
+ "nom:calle agua marina, 03178, alicante, spain": null,
+ "nom:cambridge, canada": {
+  "display_name": "Cambridge, Region of Waterloo, Southwestern Ontario, Ontario, Canada",
+  "lat": 43.360054,
+  "lng": -80.312302,
+  "source": "nominatim"
+ },
+ "nom:cambuslang no surrender, scotland": null,
+ "nom:campbeltown, scotland": {
+  "display_name": "Campbeltown, Argyll and Bute, Alba / Scotland, PA28 6AD, United Kingdom",
+  "lat": 55.424186,
+  "lng": -5.6051,
+  "source": "nominatim"
+ },
+ "nom:canadian legion, 1025 ridgeway avenue coquitlam bc v3j 1s4, canada": {
+  "display_name": "Royal Canadian Legion - Branch 263 (Coquitlam), 1025, Ridgeway Avenue, Austin Heights, Coquitlam, Metro Vancouver Regional District, British Columbia, V3K 3N9, Canada",
+  "lat": 49.249929,
+  "lng": -122.866066,
+  "source": "nominatim"
+ },
+ "nom:carluke, scotland": {
+  "display_name": "Carluke, South Lanarkshire, Alba / Scotland, ML8 4AR, United Kingdom",
+  "lat": 55.73432,
+  "lng": -3.838255,
+  "source": "nominatim"
+ },
+ "nom:castledawson, northern ireland": {
+  "display_name": "Castledawson, Mid-Ulster District, County Londonderry, Northern Ireland / Tuaisceart Éireann, BT45 8AP, United Kingdom",
+  "lat": 54.776924,
+  "lng": -6.557681,
+  "source": "nominatim"
+ },
+ "nom:chicago, united states": {
+  "display_name": "Chicago, South Chicago Township, Cook County, Illinois, United States",
+  "lat": 41.875562,
+  "lng": -87.624421,
+  "source": "nominatim"
+ },
+ "nom:coatbridge, scotland": {
+  "display_name": "Coatbridge, North Lanarkshire, Alba / Scotland, ML5 3EH, United Kingdom",
+  "lat": 55.862489,
+  "lng": -4.025989,
+  "source": "nominatim"
+ },
+ "nom:cobourg, on, canada": {
+  "display_name": "Cobourg, Northumberland County, Central Ontario, Ontario, Canada",
+  "lat": 43.9596,
+  "lng": -78.167778,
+  "source": "nominatim"
+ },
+ "nom:coleraine, northern ireland": {
+  "display_name": "Coleraine, Causeway Coast and Glens District, County Londonderry, Northern Ireland / Tuaisceart Éireann, BT52 1DS, United Kingdom",
+  "lat": 55.131591,
+  "lng": -6.671861,
+  "source": "nominatim"
+ },
+ "nom:convention history, united states": null,
+ "nom:corner of jan cilliers st &, john adamson dr, street, randburg, 2195, south africa": null,
+ "nom:cornwallis lane, gibraltar gx11 1aa": null,
+ "nom:cowcaddens, scotland": {
+  "display_name": "Cowcaddens, Port Dundas, Glasgow, Glasgow City, Alba / Scotland, G4 0HZ, United Kingdom",
+  "lat": 55.868772,
+  "lng": -4.254607,
+  "source": "nominatim"
+ },
+ "nom:crosshouse, scotland": {
+  "display_name": "Crosshouse, East Ayrshire, Alba / Scotland, KA2 0HD, United Kingdom",
+  "lat": 55.612199,
+  "lng": -4.55272,
+  "source": "nominatim"
+ },
+ "nom:dallas, tx, united states": {
+  "display_name": "Dallas, Dallas County, Texas, United States",
+  "lat": 32.776272,
+  "lng": -96.796856,
+  "source": "nominatim"
+ },
+ "nom:dargavel, scotland": {
+  "display_name": "Dargavel Village, Bishopton, Renfrewshire, Alba / Scotland, PA7 5DN, United Kingdom",
+  "lat": 55.899713,
+  "lng": -4.513476,
+  "source": "nominatim"
+ },
+ "nom:david miller memorial, scotland": null,
+ "nom:davie provan barrhead, scotland": null,
+ "nom:dawn beach, çalis beach fethiye sokak 996 foça bariş manço bulvari, turkey": null,
+ "nom:dg8, scotland": {
+  "display_name": "Royal Mail, St Couan's Place, Newton Stewart, Dumfries and Galloway, Alba / Scotland, DG8 6LX, United Kingdom",
+  "lat": 54.952597,
+  "lng": -4.49098,
+  "source": "nominatim"
+ },
+ "nom:doha, qatar": {
+  "display_name": "الدوحة, قطر",
+  "lat": 25.310881,
+  "lng": 51.508181,
+  "source": "nominatim"
+ },
+ "nom:donegall pass, northern ireland": {
+  "display_name": "Donegall Pass, Belfast City District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT7 1BX, United Kingdom",
+  "lat": 54.59017,
+  "lng": -5.928556,
+  "source": "nominatim"
+ },
+ "nom:douglas, isle of man": {
+  "display_name": "Douglas, Middle, Isle of Man",
+  "lat": 54.149774,
+  "lng": -4.477902,
+  "source": "nominatim"
+ },
+ "nom:drumry, scotland": {
+  "display_name": "Drumry, Kirkwood Avenue, Linnvale, Clydebank, West Dunbartonshire, Alba / Scotland, G81 2SX, United Kingdom",
+  "lat": 55.904597,
+  "lng": -4.385483,
+  "source": "nominatim"
+ },
+ "nom:dubai, united arab emirates": {
+  "display_name": "دبي, الإمارات العربية المتحدة",
+  "lat": 25.074282,
+  "lng": 55.188562,
+  "source": "nominatim"
+ },
+ "nom:dumfries, scotland": {
+  "display_name": "Dumfries, Dumfries and Galloway, Alba / Scotland, DG1 1BL, United Kingdom",
+  "lat": 55.069183,
+  "lng": -3.610686,
+  "source": "nominatim"
+ },
+ "nom:dundee, scotland": {
+  "display_name": "Dundee, Dundee City, Alba / Scotland, DD1 1SA, United Kingdom",
+  "lat": 56.460594,
+  "lng": -2.97019,
+  "source": "nominatim"
+ },
+ "nom:east belfast, northern ireland": {
+  "display_name": "East Belfast Enterprise Park, Woodstock, Ballymacarret, Belfast City District, County Down, Northern Ireland / Tuaisceart Éireann, United Kingdom",
+  "lat": 54.597768,
+  "lng": -5.895081,
+  "source": "nominatim"
+ },
+ "nom:east kilbride village, scotland": {
+  "display_name": "Taobh a' Chaolais, Na h-Eileanan Siar, Alba / Scotland, HS8 5TS, United Kingdom",
+  "lat": 57.103168,
+  "lng": -7.337687,
+  "source": "nominatim"
+ },
+ "nom:easter ross, scotland": {
+  "display_name": "Easter Ross, The Ross, Comrie, Perth and Kinross, Alba / Scotland, PH6 2JU, United Kingdom",
+  "lat": 56.373542,
+  "lng": -3.996631,
+  "source": "nominatim"
+ },
+ "nom:edinburgh highland, scotland": {
+  "display_name": "Old Edinburgh Road, Hilton, Hilton, Milton and Castle Heather, Inverness, Highland, Alba / Scotland, IV2 3XS, United Kingdom",
+  "lat": 57.463028,
+  "lng": -4.206032,
+  "source": "nominatim"
+ },
+ "nom:edinburgh john niven, scotland": null,
+ "nom:edinburgh, scotland": {
+  "display_name": "City of Edinburgh, Alba / Scotland, United Kingdom",
+  "lat": 55.953346,
+  "lng": -3.188375,
+  "source": "nominatim"
+ },
+ "nom:england and wales, england": {
+  "display_name": "Welcome to England, NR 568, Connah's Quay, Flintshire, Cymru / Wales, United Kingdom",
+  "lat": 53.252002,
+  "lng": -3.042094,
+  "source": "nominatim"
+ },
+ "nom:falkirk, scotland": {
+  "display_name": "Falkirk, Alba / Scotland, United Kingdom",
+  "lat": 55.999196,
+  "lng": -3.784376,
+  "source": "nominatim"
+ },
+ "nom:fernhill, scotland": {
+  "display_name": "Fernhill, Rutherglen, South Lanarkshire, Alba / Scotland, G73 4EQ, United Kingdom",
+  "lat": 55.808894,
+  "lng": -4.20646,
+  "source": "nominatim"
+ },
+ "nom:fethiye, turkey": {
+  "display_name": "Fethiye, Muğla, Ege Bölgesi, Türkiye",
+  "lat": 36.622115,
+  "lng": 29.115338,
+  "source": "nominatim"
+ },
+ "nom:fife red white and blue, scotland": null,
+ "nom:fife, scotland": {
+  "display_name": "Fife, Alba / Scotland, United Kingdom",
+  "lat": 56.333333,
+  "lng": -3,
+  "source": "nominatim"
+ },
+ "nom:first lurgan, northern ireland": {
+  "display_name": "First Lurgan Presbyterian Church, High Street, Tannaghmore, Lurgan, Armagh City, Banbridge and Craigavon District, County Armagh, Northern Ireland / Tuaisceart Éireann, BT66 8BB, United Kingdom",
+  "lat": 54.460497,
+  "lng": -6.327815,
+  "source": "nominatim"
+ },
+ "nom:fk7, scotland": {
+  "display_name": "Royal Mail, Munro Road, Springkerse, Stirling, Alba / Scotland, FK7 7SR, United Kingdom",
+  "lat": 56.116157,
+  "lng": -3.909664,
+  "source": "nominatim"
+ },
+ "nom:fk8, scotland": {
+  "display_name": "FK8 8, Abbey Road, Riverside, Stirling, Alba / Scotland, FK8 1LJ, United Kingdom",
+  "lat": 56.123729,
+  "lng": -3.926418,
+  "source": "nominatim"
+ },
+ "nom:forfar, scotland": {
+  "display_name": "Forfar, Angus, Alba / Scotland, United Kingdom",
+  "lat": 56.644301,
+  "lng": -2.888212,
+  "source": "nominatim"
+ },
+ "nom:forth valley & central scotland, scotland": null,
+ "nom:frankston-flinders road, baxter vic 3911, australia": {
+  "display_name": "Frankston-Flinders Road, Baxter, Melbourne, Victoria, 3911, Australia",
+  "lat": -38.195302,
+  "lng": 145.148962,
+  "source": "nominatim"
+ },
+ "nom:fraternal order of eagles, 4111 green boulevard, united states": null,
+ "nom:g-2, kl trillion, 338 jalan tun razak, 50400 kuala lumpur, malaysia": null,
+ "nom:g11, scotland": {
+  "display_name": "Royal Mail, Broomhill Drive, Thornwood, Broomhill, Glasgow, Glasgow City, Alba / Scotland, G11 7NJ, United Kingdom",
+  "lat": 55.873528,
+  "lng": -4.324321,
+  "source": "nominatim"
+ },
+ "nom:g15, scotland": {
+  "display_name": "G15 1380D, Moraine Avenue, Knightswood Park, Blairdardie, Glasgow, Glasgow City, Alba / Scotland, G15 6JT, United Kingdom",
+  "lat": 55.904891,
+  "lng": -4.35192,
+  "source": "nominatim"
+ },
+ "nom:gable ender, scotland": null,
+ "nom:garrowhill, scotland": {
+  "display_name": "Garrowhill, Glenduffhill Road, Barrachnie, Garrowhill, Glasgow, Glasgow City, Alba / Scotland, G33 4UQ, United Kingdom",
+  "lat": 55.855046,
+  "lng": -4.129839,
+  "source": "nominatim"
+ },
+ "nom:gartcosh, scotland": {
+  "display_name": "Gartcosh, Craignethan Drive, Townhead, Gartcosh, North Lanarkshire, Alba / Scotland, G69 8DR, United Kingdom",
+  "lat": 55.885621,
+  "lng": -4.079383,
+  "source": "nominatim"
+ },
+ "nom:garvagh, northern ireland": {
+  "display_name": "Garvagh, Causeway Coast and Glens District, County Londonderry, Northern Ireland / Tuaisceart Éireann, BT51 5AE, United Kingdom",
+  "lat": 54.982536,
+  "lng": -6.687715,
+  "source": "nominatim"
+ },
+ "nom:george soutar, scotland": null,
+ "nom:gers collective, scotland": null,
+ "nom:gibraltar": {
+  "display_name": "Gibraltar",
+  "lat": 36.128593,
+  "lng": -5.347476,
+  "source": "nominatim"
+ },
+ "nom:glasgow rangers fc supporters club toronto branch #1, 1950 ellesmere rd unit 7, canada": null,
+ "nom:glasgow, scotland": {
+  "display_name": "Glasgow, Glasgow City, Alba / Scotland, G2 1AL, United Kingdom",
+  "lat": 55.861155,
+  "lng": -4.250169,
+  "source": "nominatim"
+ },
+ "nom:grandeur hotel, 23rd street, united arab emirates": null,
+ "nom:grangemouth, scotland": {
+  "display_name": "Grangemouth, Falkirk, Alba / Scotland, United Kingdom",
+  "lat": 56.018903,
+  "lng": -3.72303,
+  "source": "nominatim"
+ },
+ "nom:granite city, scotland": {
+  "display_name": "Granite City Trailer Hire, Cove Bay, Cove and Altens, Aberdeen City, Alba / Scotland, United Kingdom",
+  "lat": 57.099365,
+  "lng": -2.101141,
+  "source": "nominatim"
+ },
+ "nom:greater glasgow, scotland": {
+  "display_name": "Greater Govan Credit Union, 15, Burleigh Street, Summertown, Govan, Glasgow, Glasgow City, Alba / Scotland, G51 3DJ, United Kingdom",
+  "lat": 55.863168,
+  "lng": -4.312816,
+  "source": "nominatim"
+ },
+ "nom:greenock britannia, scotland": null,
+ "nom:haddington, scotland": {
+  "display_name": "Haddington, East Lothian, Alba / Scotland, EH41 3JA, United Kingdom",
+  "lat": 55.955614,
+  "lng": -2.779317,
+  "source": "nominatim"
+ },
+ "nom:halfway, scotland": {
+  "display_name": "Halfwayhouse, Glasgow, Glasgow City, Alba / Scotland, G52 3QX, United Kingdom",
+  "lat": 55.846417,
+  "lng": -4.335761,
+  "source": "nominatim"
+ },
+ "nom:harvester, scotland": {
+  "display_name": "Harvester, Napier Road, Hillington Industrial Estate, Dean Park, Glasgow, Renfrewshire, Alba / Scotland, G52 4DR, United Kingdom",
+  "lat": 55.862476,
+  "lng": -4.36576,
+  "source": "nominatim"
+ },
+ "nom:holytown masonic arms, scotland": null,
+ "nom:holywood, northern ireland": {
+  "display_name": "Holywood, Ards and North Down District, County Down, Northern Ireland / Tuaisceart Éireann, BT18 9AE, United Kingdom",
+  "lat": 54.640449,
+  "lng": -5.836172,
+  "source": "nominatim"
+ },
+ "nom:hong kong": {
+  "display_name": "香港 Hong Kong, 中国",
+  "lat": 22.349236,
+  "lng": 114.185778,
+  "source": "nominatim"
+ },
+ "nom:houston, tx, united states": {
+  "display_name": "Houston, Harris County, Texas, United States",
+  "lat": 29.758938,
+  "lng": -95.367697,
+  "source": "nominatim"
+ },
+ "nom:hua hin, prachuap khiri khan, thailand": {
+  "display_name": "เทศบาลนครหัวหิน, อำเภอหัวหิน, จังหวัดประจวบคีรีขันธ์, 77110, ประเทศไทย",
+  "lat": 12.569933,
+  "lng": 99.957344,
+  "source": "nominatim"
+ },
+ "nom:hua hin, thailand": {
+  "display_name": "เทศบาลนครหัวหิน, อำเภอหัวหิน, จังหวัดประจวบคีรีขันธ์, 77110, ประเทศไทย",
+  "lat": 12.569933,
+  "lng": 99.957344,
+  "source": "nominatim"
+ },
+ "nom:hull, england": {
+  "display_name": "Kingston upon Hull, Hull and East Yorkshire, England, United Kingdom",
+  "lat": 53.762386,
+  "lng": -0.330121,
+  "source": "nominatim"
+ },
+ "nom:isle of lewis, scotland": {
+  "display_name": "Leòdhas, Na h-Eileanan Siar, Alba / Scotland, United Kingdom",
+  "lat": 58.212829,
+  "lng": -6.564225,
+  "source": "nominatim"
+ },
+ "nom:jim gilmour deans & district, scotland": null,
+ "nom:jim gilmour deans, scotland": null,
+ "nom:jl. dhyana pura no. 9a, seminyak, bali 80361, indonesia": null,
+ "nom:johannesburg, south africa": {
+  "display_name": "Johannesburg, City of Johannesburg Metropolitan Municipality, Gauteng, 2001, South Africa",
+  "lat": -26.205,
+  "lng": 28.049722,
+  "source": "nominatim"
+ },
+ "nom:johnstone, scotland": {
+  "display_name": "Johnstone, Renfrewshire, Alba / Scotland, PA5 8DT, United Kingdom",
+  "lat": 55.836517,
+  "lng": -4.512283,
+  "source": "nominatim"
+ },
+ "nom:keighley & craven, england": {
+  "display_name": "Sutton-in-Craven Church of England Primary School, Main Street, Sutton, North Yorkshire, York and North Yorkshire, England, BD20 7JS, United Kingdom",
+  "lat": 53.893287,
+  "lng": -1.991251,
+  "source": "nominatim"
+ },
+ "nom:kelso, scotland": {
+  "display_name": "Kelso, Scottish Borders, Alba / Scotland, TD5 7HG, United Kingdom",
+  "lat": 55.598379,
+  "lng": -2.433837,
+  "source": "nominatim"
+ },
+ "nom:kilwinning, scotland": {
+  "display_name": "Kilwinning, North Ayrshire, Alba / Scotland, KA13 6AD, United Kingdom",
+  "lat": 55.654005,
+  "lng": -4.699201,
+  "source": "nominatim"
+ },
+ "nom:kingdom of mourne, northern ireland": null,
+ "nom:kingdom, scotland": {
+  "display_name": "Kingdom, Rait, Perth and Kinross, Alba / Scotland, PH2 7SW, United Kingdom",
+  "lat": 56.411606,
+  "lng": -3.232948,
+  "source": "nominatim"
+ },
+ "nom:kingspark, scotland": {
+  "display_name": "Kingspark Terrace, Kirkton, Dundee, Dundee City, Alba / Scotland, DD3 0BF, United Kingdom",
+  "lat": 56.48624,
+  "lng": -2.983353,
+  "source": "nominatim"
+ },
+ "nom:kingston upon hull, england": {
+  "display_name": "Kingston upon Hull, Hull and East Yorkshire, England, United Kingdom",
+  "lat": 53.762386,
+  "lng": -0.330121,
+  "source": "nominatim"
+ },
+ "nom:kinning park, scotland": {
+  "display_name": "Kinning Park, Glasgow, Glasgow City, Alba / Scotland, G41 1EZ, United Kingdom",
+  "lat": 55.851018,
+  "lng": -4.281336,
+  "source": "nominatim"
+ },
+ "nom:kirkshaws, scotland": {
+  "display_name": "Kirkshaws, Coatbridge, North Lanarkshire, Alba / Scotland, ML5 5DH, United Kingdom",
+  "lat": 55.845599,
+  "lng": -4.038486,
+  "source": "nominatim"
+ },
+ "nom:kuala lumpur, malaysia": {
+  "display_name": "Kuala Lumpur, Malaysia",
+  "lat": 3.151696,
+  "lng": 101.694237,
+  "source": "nominatim"
+ },
+ "nom:lanarkshire, scotland": {
+  "display_name": "Lanarkshire, Alba / Scotland, United Kingdom",
+  "lat": 55.575297,
+  "lng": -3.833333,
+  "source": "nominatim"
+ },
+ "nom:larkhall, scotland": {
+  "display_name": "Larkhall, South Lanarkshire, Alba / Scotland, ML9 1DR, United Kingdom",
+  "lat": 55.740106,
+  "lng": -3.974605,
+  "source": "nominatim"
+ },
+ "nom:larne, northern ireland": {
+  "display_name": "Larne, Mid and East Antrim District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT40 1JS, United Kingdom",
+  "lat": 54.850846,
+  "lng": -5.818312,
+  "source": "nominatim"
+ },
+ "nom:las vegas, nv 89102, united states": {
+  "display_name": "Las Vegas, Clark County, Nevada, United States",
+  "lat": 36.167426,
+  "lng": -115.148413,
+  "source": "nominatim"
+ },
+ "nom:limavady, northern ireland": {
+  "display_name": "Limavady, Causeway Coast and Glens District, County Londonderry, Northern Ireland / Tuaisceart Éireann, BT49 0AB, United Kingdom",
+  "lat": 55.050486,
+  "lng": -6.950513,
+  "source": "nominatim"
+ },
+ "nom:lisburn, northern ireland": {
+  "display_name": "Lisburn, Lisburn and Castlereagh District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT28 1BJ, United Kingdom",
+  "lat": 54.511286,
+  "lng": -6.046717,
+  "source": "nominatim"
+ },
+ "nom:livingston station, scotland": {
+  "display_name": "Livingston North, Railway Path South, Eliburn, Livingston, West Lothian, Alba / Scotland, EH54 7EF, United Kingdom",
+  "lat": 55.901508,
+  "lng": -3.543608,
+  "source": "nominatim"
+ },
+ "nom:livingston, scotland": {
+  "display_name": "Livingston, West Lothian, Alba / Scotland, EH54 6GS, United Kingdom",
+  "lat": 55.882958,
+  "lng": -3.517577,
+  "source": "nominatim"
+ },
+ "nom:lochaber, scotland": {
+  "display_name": "Lochaber, Cuthlie, Arbirlot, Angus, Alba / Scotland, DD11 2NS, United Kingdom",
+  "lat": 56.567354,
+  "lng": -2.644937,
+  "source": "nominatim"
+ },
+ "nom:lockerbie, scotland": {
+  "display_name": "Lockerbie, Dumfries and Galloway, Alba / Scotland, DG11 2EU, United Kingdom",
+  "lat": 55.121858,
+  "lng": -3.355237,
+  "source": "nominatim"
+ },
+ "nom:los alamitos, ca 90720, united states": {
+  "display_name": "Los Alamitos, Orange County, California, 90702, United States",
+  "lat": 33.803886,
+  "lng": -118.077243,
+  "source": "nominatim"
+ },
+ "nom:lowestoft, england": {
+  "display_name": "Lowestoft, East Suffolk, Suffolk, England, United Kingdom",
+  "lat": 52.476631,
+  "lng": 1.753764,
+  "source": "nominatim"
+ },
+ "nom:luxembourg": {
+  "display_name": "Lëtzebuerg",
+  "lat": 49.815868,
+  "lng": 6.129675,
+  "source": "nominatim"
+ },
+ "nom:mallaig, scotland": {
+  "display_name": "Mallaig, Highland, Alba / Scotland, PH41 4QA, United Kingdom",
+  "lat": 57.006132,
+  "lng": -5.829449,
+  "source": "nominatim"
+ },
+ "nom:merchant city, scotland": {
+  "display_name": "Merchant City, City Centre, Glasgow, Glasgow City, Alba / Scotland, G1 1DJ, United Kingdom",
+  "lat": 55.859126,
+  "lng": -4.246316,
+  "source": "nominatim"
+ },
+ "nom:merseyside orange and blue, england": null,
+ "nom:mid calder, scotland": {
+  "display_name": "Mid Calder, West Lothian, Alba / Scotland, EH53 0AW, United Kingdom",
+  "lat": 55.890345,
+  "lng": -3.482052,
+  "source": "nominatim"
+ },
+ "nom:middlesbrough, england": {
+  "display_name": "Middlesbrough, Tees Valley, England, United Kingdom",
+  "lat": 54.576042,
+  "lng": -1.234405,
+  "source": "nominatim"
+ },
+ "nom:naples, united states": {
+  "display_name": "Naples, Collier County, Florida, United States",
+  "lat": 26.142198,
+  "lng": -81.794294,
+  "source": "nominatim"
+ },
+ "nom:new cumnock, scotland": {
+  "display_name": "New Cumnock, Castlemains Avenue, Pathhead, Leggate, New Cumnock, East Ayrshire, Alba / Scotland, KA18 4BQ, United Kingdom",
+  "lat": 55.402236,
+  "lng": -4.183355,
+  "source": "nominatim"
+ },
+ "nom:newbuildings, northern ireland": {
+  "display_name": "Newbuildings, Derry and Strabane District, County Londonderry, Northern Ireland / Tuaisceart Éireann, BT47 2RL, United Kingdom",
+  "lat": 54.959093,
+  "lng": -7.35871,
+  "source": "nominatim"
+ },
+ "nom:newry, northern ireland": {
+  "display_name": "Newry, County Down, Northern Ireland / Tuaisceart Éireann, BT34 1BT, United Kingdom",
+  "lat": 54.177528,
+  "lng": -6.337506,
+  "source": "nominatim"
+ },
+ "nom:newton stewart, scotland": {
+  "display_name": "Newton Stewart, Dumfries and Galloway, Alba / Scotland, DG8 6DA, United Kingdom",
+  "lat": 54.959045,
+  "lng": -4.483674,
+  "source": "nominatim"
+ },
+ "nom:nithsdale, scotland": {
+  "display_name": "Nithsdale, Dumfries and Galloway, Alba / Scotland, United Kingdom",
+  "lat": 55.346491,
+  "lng": -3.871488,
+  "source": "nominatim"
+ },
+ "nom:north america, united states": {
+  "display_name": "North America, Siloam Springs, Benton County, Arkansas, 72761, United States",
+  "lat": 36.197953,
+  "lng": -94.526836,
+  "source": "nominatim"
+ },
+ "nom:north wales": {
+  "display_name": "North Wales, Cymru / Wales, United Kingdom",
+  "lat": 52.948785,
+  "lng": -3.760127,
+  "source": "nominatim"
+ },
+ "nom:northern ireland, northern ireland": {
+  "display_name": "Northern Ireland, Northern Ireland / Tuaisceart Éireann, United Kingdom",
+  "lat": 54.656888,
+  "lng": -6.563443,
+  "source": "nominatim"
+ },
+ "nom:old lindsaybeg, scotland": {
+  "display_name": "Old Lindsaybeg Road, Muirhead, North Lanarkshire, Alba / Scotland, G69 9HB, United Kingdom",
+  "lat": 55.906604,
+  "lng": -4.108035,
+  "source": "nominatim"
+ },
+ "nom:orlando, united states": {
+  "display_name": "Orlando, Orange County, Florida, United States",
+  "lat": 28.542122,
+  "lng": -81.379045,
+  "source": "nominatim"
+ },
+ "nom:owen sound, on, canada": {
+  "display_name": "Owen Sound, Grey County, Southwestern Ontario, Ontario, Canada",
+  "lat": 44.567811,
+  "lng": -80.943009,
+  "source": "nominatim"
+ },
+ "nom:paisley, scotland": {
+  "display_name": "Paisley, Renfrewshire, Alba / Scotland, PA1 1BY, United Kingdom",
+  "lat": 55.845583,
+  "lng": -4.423965,
+  "source": "nominatim"
+ },
+ "nom:pakenham, northern ireland": {
+  "display_name": "Pakenham Street, Botanic, Linen Quarter, Donegall Pass, Belfast City District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT2 7HP, United Kingdom",
+  "lat": 54.590331,
+  "lng": -5.93255,
+  "source": "nominatim"
+ },
+ "nom:pattaya, thailand": {
+  "display_name": "เมืองพัทยา, หนองปลาไหล, อำเภอบางละมุง, จังหวัดชลบุรี, ประเทศไทย",
+  "lat": 12.936692,
+  "lng": 100.8865,
+  "source": "nominatim"
+ },
+ "nom:perth australia": {
+  "display_name": "Perth, Western Australia, 6000, Australia",
+  "lat": -31.955897,
+  "lng": 115.860578,
+  "source": "nominatim"
+ },
+ "nom:perth, australia": {
+  "display_name": "Perth, Western Australia, 6000, Australia",
+  "lat": -31.955897,
+  "lng": 115.860578,
+  "source": "nominatim"
+ },
+ "nom:perth, scotland": {
+  "display_name": "Perth, Perth and Kinross, Alba / Scotland, PH1 5TZ, United Kingdom",
+  "lat": 56.395876,
+  "lng": -3.43031,
+  "source": "nominatim"
+ },
+ "nom:perthshire, scotland": {
+  "display_name": "Forter Castle, B951, Meikle Forter, Folda, Angus, Alba / Scotland, PH11 8QW, United Kingdom",
+  "lat": 56.766155,
+  "lng": -3.33911,
+  "source": "nominatim"
+ },
+ "nom:peterhead, scotland": {
+  "display_name": "Peterhead, Aberdeenshire, Alba / Scotland, AB42 1PT, United Kingdom",
+  "lat": 57.505291,
+  "lng": -1.781319,
+  "source": "nominatim"
+ },
+ "nom:phoenix, az, united states": {
+  "display_name": "Phoenix, Maricopa County, Arizona, United States",
+  "lat": 33.448437,
+  "lng": -112.074141,
+  "source": "nominatim"
+ },
+ "nom:portrush, northern ireland": {
+  "display_name": "Portrush, Causeway Coast and Glens District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT56 8DX, United Kingdom",
+  "lat": 55.204508,
+  "lng": -6.652859,
+  "source": "nominatim"
+ },
+ "nom:prague, czech republic": {
+  "display_name": "Praha, Česko",
+  "lat": 50.087465,
+  "lng": 14.421254,
+  "source": "nominatim"
+ },
+ "nom:prestonpans, scotland": {
+  "display_name": "Prestonpans, East Lothian, Alba / Scotland, EH32 9AB, United Kingdom",
+  "lat": 55.959395,
+  "lng": -2.98424,
+  "source": "nominatim"
+ },
+ "nom:puerto del carmen, las palmas, spain": {
+  "display_name": "Puerto del Carmen, Tías, Las Palmas, Islas Canarias, 35510, España",
+  "lat": 28.920444,
+  "lng": -13.650684,
+  "source": "nominatim"
+ },
+ "nom:randalstown, northern ireland": {
+  "display_name": "Randalstown, Antrim and Newtownabbey District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT41 3AD, United Kingdom",
+  "lat": 54.749892,
+  "lng": -6.319764,
+  "source": "nominatim"
+ },
+ "nom:rangers women supporters group, scotland": null,
+ "nom:reading, england": {
+  "display_name": "Reading, England, United Kingdom",
+  "lat": 51.456424,
+  "lng": -0.970066,
+  "source": "nominatim"
+ },
+ "nom:richhill, northern ireland": {
+  "display_name": "Richhill, Armagh City, Banbridge and Craigavon District, County Armagh, Northern Ireland / Tuaisceart Éireann, BT61 9QR, United Kingdom",
+  "lat": 54.371015,
+  "lng": -6.548791,
+  "source": "nominatim"
+ },
+ "nom:riverside centre, 123 eagle st, brisbane city qld 4000, australia": {
+  "display_name": "Riverside Centre, 123, Eagle Street, Golden Triangle, Brisbane City, Brisbane, Queensland, 4000, Australia",
+  "lat": -27.467169,
+  "lng": 153.030417,
+  "source": "nominatim"
+ },
+ "nom:rockingham, australia": {
+  "display_name": "City of Rockingham, Western Australia, Australia",
+  "lat": -32.300665,
+  "lng": 115.739391,
+  "source": "nominatim"
+ },
+ "nom:sackville st, northern ireland": {
+  "display_name": "Sackville Street, Lisnagarvy, Lisburn, Lisburn and Castlereagh District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT27 4AA, United Kingdom",
+  "lat": 54.513741,
+  "lng": -6.042636,
+  "source": "nominatim"
+ },
+ "nom:salsburgh true blue, scotland": null,
+ "nom:scarborough, canada": {
+  "display_name": "Scarborough, Toronto, Ontario, Canada",
+  "lat": 43.772974,
+  "lng": -79.257648,
+  "source": "nominatim"
+ },
+ "nom:seminyak, indonesia": {
+  "display_name": "Seminyak, Kuta, Badung, Bali, 80361, Indonesia",
+  "lat": -8.689859,
+  "lng": 115.166778,
+  "source": "nominatim"
+ },
+ "nom:shaftesbury, northern ireland": {
+  "display_name": "Shaftesbury Park, Barn, Carrickfergus, Mid and East Antrim District, County Antrim, Northern Ireland / Tuaisceart Éireann, United Kingdom",
+  "lat": 54.717553,
+  "lng": -5.804401,
+  "source": "nominatim"
+ },
+ "nom:shetto tigers, scotland": null,
+ "nom:shotts, scotland": {
+  "display_name": "Shotts, North Lanarkshire, Alba / Scotland, ML7 4AW, United Kingdom",
+  "lat": 55.819669,
+  "lng": -3.807323,
+  "source": "nominatim"
+ },
+ "nom:sir walter smith memorial, northern ireland": null,
+ "nom:smithycroft, scotland": {
+  "display_name": "Smithycroft, 18, Riddrievale Court, Riddrie Knowes, Blackhill, Glasgow, Glasgow City, Alba / Scotland, G33 2RN, United Kingdom",
+  "lat": 55.869382,
+  "lng": -4.186171,
+  "source": "nominatim"
+ },
+ "nom:south londonderry, northern ireland": {
+  "display_name": "Londonderry No. 2 Urban DED, Derry/Londonderry, Derry and Strabane District, County Londonderry, Northern Ireland / Tuaisceart Éireann, United Kingdom",
+  "lat": 54.9908,
+  "lng": -7.33979,
+  "source": "nominatim"
+ },
+ "nom:southbank, scotland": {
+  "display_name": "Southbank, Barnton, City of Edinburgh, Alba / Scotland, EH4 6SG, United Kingdom",
+  "lat": 55.967417,
+  "lng": -3.281667,
+  "source": "nominatim"
+ },
+ "nom:stevenston cross keys, scotland": null,
+ "nom:stevenston, scotland": {
+  "display_name": "Stevenston, Warner Street, Mayfield, Ardeer, Stevenston, North Ayrshire, Alba / Scotland, KA20 3LB, United Kingdom",
+  "lat": 55.63425,
+  "lng": -4.750107,
+  "source": "nominatim"
+ },
+ "nom:stewarton follow follow, scotland": null,
+ "nom:summerston, scotland": {
+  "display_name": "Summerston, Arrochar Street, Gilshochill, Summerston, Glasgow, Glasgow City, Alba / Scotland, G23 5QG, United Kingdom",
+  "lat": 55.898841,
+  "lng": -4.292188,
+  "source": "nominatim"
+ },
+ "nom:swansea, wales": {
+  "display_name": "Swansea, Cymru / Wales, SA1 3BN, United Kingdom",
+  "lat": 51.619596,
+  "lng": -3.945925,
+  "source": "nominatim"
+ },
+ "nom:sydney, australia": {
+  "display_name": "Sydney, New South Wales, Australia",
+  "lat": -33.869844,
+  "lng": 151.208285,
+  "source": "nominatim"
+ },
+ "nom:tel aviv, israel": {
+  "display_name": "תל־אביב–יפו, נפת תל אביב, מחוז תל אביב, ישראל",
+  "lat": 32.0853,
+  "lng": 34.781806,
+  "source": "nominatim"
+ },
+ "nom:temple, scotland": {
+  "display_name": "Temple, Glasgow, Glasgow City, Alba / Scotland, G13 1EG, United Kingdom",
+  "lat": 55.894165,
+  "lng": -4.323699,
+  "source": "nominatim"
+ },
+ "nom:top of the hill , port glasgow, scotland": null,
+ "nom:traveller's rest, soi 94, thailand": null,
+ "nom:trendy building, sukhumvit soi 13, bangkok 10110, thailand": {
+  "display_name": "The Trendy Building, 10/142, ซอยสุขุมวิท 13, Asok, แขวงคลองเตยเหนือ, เขตวัฒนา, กรุงเทพมหานคร, 10110, ประเทศไทย",
+  "lat": 13.740533,
+  "lng": 100.557582,
+  "source": "nominatim"
+ },
+ "nom:true blue renfrew & district, scotland": null,
+ "nom:true blue renfrew, scotland": null,
+ "nom:tweed valley, scotland": {
+  "display_name": "The Tweed Valley Railway Path, Eshiels, Cardrona, Scottish Borders, Alba / Scotland, EH45 9HU, United Kingdom",
+  "lat": 55.638776,
+  "lng": -3.126962,
+  "source": "nominatim"
+ },
+ "nom:ulster shankill road, northern ireland": {
+  "display_name": "Ulster Rangers Supporters Club, Shankill Road, Hammer, Shankill, Belfast City District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT13 3AA, United Kingdom",
+  "lat": 54.604653,
+  "lng": -5.954627,
+  "source": "nominatim"
+ },
+ "nom:vicolo di s. biagio, 9, 00186 roma rm, italy": {
+  "display_name": "Vicolo di San Biagio, Campo Marzio, Municipio Roma I, Roma, Roma Capitale, Lazio, 00186, Italia",
+  "lat": 41.903225,
+  "lng": 12.476435,
+  "source": "nominatim"
+ },
+ "nom:victoria, canada": {
+  "display_name": "Victoria, Capital Regional District, British Columbia, Canada",
+  "lat": 48.428318,
+  "lng": -123.364953,
+  "source": "nominatim"
+ },
+ "nom:walter galey memorial tyne & wear, england": null,
+ "nom:whifflet, scotland": {
+  "display_name": "Whifflet, Easton Place, Whifflet, Coatbridge, North Lanarkshire, Alba / Scotland, ML5 4EZ, United Kingdom",
+  "lat": 55.85383,
+  "lng": -4.018595,
+  "source": "nominatim"
+ },
+ "nom:woking, england": {
+  "display_name": "Woking, Surrey, England, GU21 6HX, United Kingdom",
+  "lat": 51.320189,
+  "lng": -0.556473,
+  "source": "nominatim"
+ },
+ "pc:AB32 6NH": {
+  "display_name": "Aberdeenshire, Scotland",
+  "lat": 57.156724,
+  "lng": -2.300649,
+  "source": "postcodes.io"
+ },
+ "pc:AB56 1UB": {
+  "display_name": "Moray, Scotland",
+  "lat": 57.681545,
+  "lng": -2.949467,
+  "source": "postcodes.io"
+ },
+ "pc:BA1 2QU": {
+  "display_name": "Bath and North East Somerset, England",
+  "lat": 51.385895,
+  "lng": -2.361607,
+  "source": "postcodes.io"
+ },
+ "pc:BT10 0EF": {
+  "display_name": "Belfast, Northern Ireland",
+  "lat": 54.559757,
+  "lng": -5.980476,
+  "source": "postcodes.io"
+ },
+ "pc:BT12 5JL": {
+  "display_name": "Belfast, Northern Ireland",
+  "lat": 54.58927,
+  "lng": -5.938805,
+  "source": "postcodes.io"
+ },
+ "pc:BT13 1FT": {
+  "display_name": "Belfast, Northern Ireland",
+  "lat": 54.604419,
+  "lng": -5.953099,
+  "source": "postcodes.io"
+ },
+ "pc:BT13 1FX": {
+  "display_name": "Belfast, Northern Ireland",
+  "lat": 54.604494,
+  "lng": -5.954364,
+  "source": "postcodes.io"
+ },
+ "pc:BT13 3RQ": {
+  "display_name": "Belfast, Northern Ireland",
+  "lat": 54.603357,
+  "lng": -5.975392,
+  "source": "postcodes.io"
+ },
+ "pc:BT24 8AB": {
+  "display_name": "Newry, Mourne and Down, Northern Ireland",
+  "lat": 54.401805,
+  "lng": -5.897675,
+  "source": "postcodes.io"
+ },
+ "pc:BT27 4AB": {
+  "display_name": "Lisburn and Castlereagh, Northern Ireland",
+  "lat": 54.514032,
+  "lng": -6.042729,
+  "source": "postcodes.io"
+ },
+ "pc:BT38 8LL": {
+  "display_name": "Mid and East Antrim, Northern Ireland",
+  "lat": 54.718283,
+  "lng": -5.80662,
+  "source": "postcodes.io"
+ },
+ "pc:BT38 9QN": {
+  "display_name": "Mid and East Antrim, Northern Ireland",
+  "lat": 54.753978,
+  "lng": -5.70744,
+  "source": "postcodes.io"
+ },
+ "pc:BT39 9BB": {
+  "display_name": "Antrim and Newtownabbey, Northern Ireland",
+  "lat": 54.752399,
+  "lng": -6.002008,
+  "source": "postcodes.io"
+ },
+ "pc:BT42 3AJ": {
+  "display_name": "Mid and East Antrim, Northern Ireland",
+  "lat": 54.860152,
+  "lng": -6.275747,
+  "source": "postcodes.io"
+ },
+ "pc:BT43 5BA": {
+  "display_name": "Mid and East Antrim, Northern Ireland",
+  "lat": 54.862535,
+  "lng": -6.279695,
+  "source": "postcodes.io"
+ },
+ "pc:BT44 9RF": {
+  "display_name": "Mid and East Antrim, Northern Ireland",
+  "lat": 54.965856,
+  "lng": -6.291489,
+  "source": "postcodes.io"
+ },
+ "pc:BT47 6ET": {
+  "display_name": "Derry City and Strabane, Northern Ireland",
+  "lat": 54.997726,
+  "lng": -7.305934,
+  "source": "postcodes.io"
+ },
+ "pc:BT52 2BN": {
+  "display_name": "Causeway Coast and Glens, Northern Ireland",
+  "lat": 55.134955,
+  "lng": -6.662766,
+  "source": "postcodes.io"
+ },
+ "pc:BT60 4NE": {
+  "display_name": "Armagh City, Banbridge and Craigavon, Northern Ireland",
+  "lat": 54.324711,
+  "lng": -6.743649,
+  "source": "postcodes.io"
+ },
+ "pc:BT79 0AG": {
+  "display_name": "Fermanagh and Omagh, Northern Ireland",
+  "lat": 54.600971,
+  "lng": -7.2948,
+  "source": "postcodes.io"
+ },
+ "pc:CF10 1BS": {
+  "display_name": "Cardiff, Wales",
+  "lat": 51.480986,
+  "lng": -3.181296,
+  "source": "postcodes.io"
+ },
+ "pc:CH62 4UP": {
+  "display_name": "Wirral, England",
+  "lat": 53.350532,
+  "lng": -2.997202,
+  "source": "postcodes.io"
+ },
+ "pc:CR0 1NF": {
+  "display_name": "Croydon, England",
+  "lat": 51.368895,
+  "lng": -0.099865,
+  "source": "postcodes.io"
+ },
+ "pc:DA8 3HB": {
+  "display_name": "Bexley, England",
+  "lat": 51.472561,
+  "lng": 0.161876,
+  "source": "postcodes.io"
+ },
+ "pc:DE1 1HA": {
+  "display_name": "Derby, England",
+  "lat": 52.922246,
+  "lng": -1.479687,
+  "source": "postcodes.io"
+ },
+ "pc:DG4 6BL": {
+  "display_name": "Dumfries and Galloway, Scotland",
+  "lat": 55.367483,
+  "lng": -3.923875,
+  "source": "postcodes.io"
+ },
+ "pc:DL7 8JS": {
+  "display_name": "North Yorkshire, England",
+  "lat": 54.334066,
+  "lng": -1.44802,
+  "source": "postcodes.io"
+ },
+ "pc:E2 0AN": {
+  "display_name": "Tower Hamlets, England",
+  "lat": 51.527163,
+  "lng": -0.059504,
+  "source": "postcodes.io"
+ },
+ "pc:EH47 0QD": {
+  "display_name": "West Lothian, Scotland",
+  "lat": 55.866124,
+  "lng": -3.687521,
+  "source": "postcodes.io"
+ },
+ "pc:EH49 7BA": {
+  "display_name": "West Lothian, Scotland",
+  "lat": 55.975344,
+  "lng": -3.614936,
+  "source": "postcodes.io"
+ },
+ "pc:EH51 0NT": {
+  "display_name": "Falkirk, Scotland",
+  "lat": 56.003266,
+  "lng": -3.627054,
+  "source": "postcodes.io"
+ },
+ "pc:FK5 3BW": {
+  "display_name": "Falkirk, Scotland",
+  "lat": 56.021424,
+  "lng": -3.814645,
+  "source": "postcodes.io"
+ },
+ "pc:G12 8QQ": {
+  "display_name": "Glasgow City, Scotland",
+  "lat": 55.871746,
+  "lng": -4.288345,
+  "source": "postcodes.io"
+ },
+ "pc:G15 8HJ": {
+  "display_name": "Glasgow City, Scotland",
+  "lat": 55.916461,
+  "lng": -4.379721,
+  "source": "postcodes.io"
+ },
+ "pc:G2 6BZ": {
+  "display_name": "Glasgow City, Scotland",
+  "lat": 55.860208,
+  "lng": -4.260101,
+  "source": "postcodes.io"
+ },
+ "pc:G31 1QJ": {
+  "display_name": "Glasgow City, Scotland",
+  "lat": 55.858086,
+  "lng": -4.215187,
+  "source": "postcodes.io"
+ },
+ "pc:G33 4HA": {
+  "display_name": "Glasgow City, Scotland",
+  "lat": 55.863069,
+  "lng": -4.136732,
+  "source": "postcodes.io"
+ },
+ "pc:G41 2UE": null,
+ "pc:G43 1NP": {
+  "display_name": "Glasgow City, Scotland",
+  "lat": 55.824035,
+  "lng": -4.29683,
+  "source": "postcodes.io"
+ },
+ "pc:G45 0DL": {
+  "display_name": "Glasgow City, Scotland",
+  "lat": 55.810074,
+  "lng": -4.213288,
+  "source": "postcodes.io"
+ },
+ "pc:G5 8RE": {
+  "display_name": "Glasgow City, Scotland",
+  "lat": 55.853868,
+  "lng": -4.277819,
+  "source": "postcodes.io"
+ },
+ "pc:G51 1NE": {
+  "display_name": "Glasgow City, Scotland",
+  "lat": 55.852185,
+  "lng": -4.288122,
+  "source": "postcodes.io"
+ },
+ "pc:G51 2UZ": {
+  "display_name": "Glasgow City, Scotland",
+  "lat": 55.854398,
+  "lng": -4.305348,
+  "source": "postcodes.io"
+ },
+ "pc:G66 1LR": {
+  "display_name": "East Dunbartonshire, Scotland",
+  "lat": 55.938655,
+  "lng": -4.152967,
+  "source": "postcodes.io"
+ },
+ "pc:G66 7HA": {
+  "display_name": "East Dunbartonshire, Scotland",
+  "lat": 55.974719,
+  "lng": -4.202316,
+  "source": "postcodes.io"
+ },
+ "pc:G67 2RT": {
+  "display_name": "North Lanarkshire, Scotland",
+  "lat": 55.961908,
+  "lng": -3.976296,
+  "source": "postcodes.io"
+ },
+ "pc:G71 6PJ": {
+  "display_name": "North Lanarkshire, Scotland",
+  "lat": 55.829172,
+  "lng": -4.071995,
+  "source": "postcodes.io"
+ },
+ "pc:G71 7EP": {
+  "display_name": "South Lanarkshire, Scotland",
+  "lat": 55.819109,
+  "lng": -4.082458,
+  "source": "postcodes.io"
+ },
+ "pc:G74 3DX": {
+  "display_name": "South Lanarkshire, Scotland",
+  "lat": 55.767638,
+  "lng": -4.16371,
+  "source": "postcodes.io"
+ },
+ "pc:G84 8HL": {
+  "display_name": "Argyll and Bute, Scotland",
+  "lat": 56.066775,
+  "lng": -4.817525,
+  "source": "postcodes.io"
+ },
+ "pc:GX11 1AA": null,
+ "pc:HG1 1BA": {
+  "display_name": "North Yorkshire, England",
+  "lat": 53.995557,
+  "lng": -1.538335,
+  "source": "postcodes.io"
+ },
+ "pc:HG3 1BW": {
+  "display_name": "North Yorkshire, England",
+  "lat": 53.950755,
+  "lng": -1.4432,
+  "source": "postcodes.io"
+ },
+ "pc:HS6 5AA": {
+  "display_name": "Na h-Eileanan Siar, Scotland",
+  "lat": 57.601209,
+  "lng": -7.163844,
+  "source": "postcodes.io"
+ },
+ "pc:IV12 5LG": {
+  "display_name": "Highland, Scotland",
+  "lat": 57.586983,
+  "lng": -3.844075,
+  "source": "postcodes.io"
+ },
+ "pc:KA12 8AA": {
+  "display_name": "North Ayrshire, Scotland",
+  "lat": 55.615242,
+  "lng": -4.668006,
+  "source": "postcodes.io"
+ },
+ "pc:KA128AA": {
+  "display_name": "North Ayrshire, Scotland",
+  "lat": 55.615242,
+  "lng": -4.668006,
+  "source": "postcodes.io"
+ },
+ "pc:KA18 3AB": {
+  "display_name": "East Ayrshire, Scotland",
+  "lat": 55.445002,
+  "lng": -4.257532,
+  "source": "postcodes.io"
+ },
+ "pc:KA22 6AS": null,
+ "pc:KA5 5PR": {
+  "display_name": "South Ayrshire, Scotland",
+  "lat": 55.510177,
+  "lng": -4.484218,
+  "source": "postcodes.io"
+ },
+ "pc:KY12 7EF": {
+  "display_name": "Fife, Scotland",
+  "lat": 56.070875,
+  "lng": -3.4582,
+  "source": "postcodes.io"
+ },
+ "pc:KY2 6RH": {
+  "display_name": "Fife, Scotland",
+  "lat": 56.130435,
+  "lng": -3.187617,
+  "source": "postcodes.io"
+ },
+ "pc:KY6 3AX": {
+  "display_name": "Fife, Scotland",
+  "lat": 56.200651,
+  "lng": -3.215608,
+  "source": "postcodes.io"
+ },
+ "pc:ML4 1BA": {
+  "display_name": "North Lanarkshire, Scotland",
+  "lat": 55.819052,
+  "lng": -4.018015,
+  "source": "postcodes.io"
+ },
+ "pc:ML9 1DZ": {
+  "display_name": "South Lanarkshire, Scotland",
+  "lat": 55.740287,
+  "lng": -3.973992,
+  "source": "postcodes.io"
+ },
+ "pc:ML9 3HH": {
+  "display_name": "South Lanarkshire, Scotland",
+  "lat": 55.691489,
+  "lng": -3.988968,
+  "source": "postcodes.io"
+ },
+ "pc:NE28 8QS": {
+  "display_name": "North Tyneside, England",
+  "lat": 54.991435,
+  "lng": -1.533725,
+  "source": "postcodes.io"
+ },
+ "pc:NN17 1EH": {
+  "display_name": "North Northamptonshire, England",
+  "lat": 52.499239,
+  "lng": -0.691386,
+  "source": "postcodes.io"
+ },
+ "pc:PA4 8UP": {
+  "display_name": "Renfrewshire, Scotland",
+  "lat": 55.876795,
+  "lng": -4.382649,
+  "source": "postcodes.io"
+ },
+ "pc:PA41 4QH": null,
+ "pc:PL1 3BW": {
+  "display_name": "Plymouth, England",
+  "lat": 50.3656,
+  "lng": -4.150997,
+  "source": "postcodes.io"
+ },
+ "pc:PO19 7SJ": {
+  "display_name": "Chichester, England",
+  "lat": 50.836814,
+  "lng": -0.772844,
+  "source": "postcodes.io"
+ },
+ "pc:RG4 8BS": {
+  "display_name": "Reading, England",
+  "lat": 51.467181,
+  "lng": -0.971481,
+  "source": "postcodes.io"
+ },
+ "pc:S72 8PQ": {
+  "display_name": "Barnsley, England",
+  "lat": 53.597992,
+  "lng": -1.415388,
+  "source": "postcodes.io"
+ },
+ "pc:SE1 2SY": {
+  "display_name": "Southwark, England",
+  "lat": 51.506224,
+  "lng": -0.087183,
+  "source": "postcodes.io"
+ },
+ "pc:TQ1 4BX": {
+  "display_name": "Torbay, England",
+  "lat": 50.470022,
+  "lng": -3.53583,
+  "source": "postcodes.io"
+ },
+ "pc:WF7 5BH": {
+  "display_name": "Wakefield, England",
+  "lat": 53.676101,
+  "lng": -1.360506,
+  "source": "postcodes.io"
+ },
+ "pc:YO11 1PU": {
+  "display_name": "North Yorkshire, England",
+  "lat": 54.282041,
+  "lng": -0.399873,
+  "source": "postcodes.io"
+ }
+}
