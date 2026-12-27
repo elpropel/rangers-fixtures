@@ -1,5 +1,5 @@
 {
- "fetched": "26 Dec 2026 07:44 GMT",
+ "fetched": "27 Dec 2026 07:46 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,17 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Rangers extend lead at the summit after convincing Killie win",
+   "published": "2026-12-26T21:42:00+00:00",
+   "published_uk": "Sat 26 Dec 2026, 21:42 GMT",
+   "duration": "32 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9368607195.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/dd32015e-0173-11f2-b3c1-bfda01f515e2/image/472095fb7f333af6dad4044cd971291e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Heart and Hand",
    "title": "Heart and Hand Extra - Feeling Festive",
@@ -300,17 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5302176486.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Tributes pour in for Rangers legend Willie Johnston | Who Replaces Neil Against Hearts?",
-   "published": "2026-12-15T10:39:00+00:00",
-   "published_uk": "Tue 15 Dec 2026, 10:39 GMT",
-   "duration": "42 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG3771307604.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/cc45bf6a-f873-11f1-9496-dfa4260d7fc8/image/17c84e9bc1519ff5fe570d4caa307e5a.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
