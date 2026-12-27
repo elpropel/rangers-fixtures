@@ -14,6 +14,7 @@ D = Path(__file__).parent
 CFG = json.load(open(D / "config.json"))
 CACHE_PATH = D / "clubs_geocode_cache.json"
 EXTRA_PATH = D / "clubs_extra.json"
+PHONE_CACHE_PATH = D / "clubs_phone_cache.json"
 UA = "RangersFixturesApp/1.0 (https://elpropel.github.io/rangers-fixtures/)"
 
 RANGERS_URL = CFG.get("clubs_rangers_url", "https://www.rangers.co.uk/fans/supporters-clubs")
@@ -425,6 +426,10 @@ def merge_clubs(raw_list: list[dict]) -> list[dict]:
                 ex["established"] = c["established"]
             if c.get("town") and (not ex.get("town") or len(c["town"]) < len(ex["town"])):
                 ex["town"] = c["town"]
+            if c.get("phone_e164") and not ex.get("phone_e164"):
+                ex["phone"] = c.get("phone", "")
+                ex["phone_e164"] = c["phone_e164"]
+                ex["phone_label"] = c.get("phone_label", "")
     out = []
     for k in order:
         item = merged[k]
@@ -574,6 +579,21 @@ def geocode_all(clubs: list[dict]) -> None:
     print(f"Nominatim live lookups made: {nom_calls}")
 
 
+def attach_phones(clubs: list[dict]) -> None:
+    pcache = json.loads(PHONE_CACHE_PATH.read_text()) if PHONE_CACHE_PATH.exists() else {}
+    for c in clubs:
+        c.setdefault("phone", "")
+        c.setdefault("phone_e164", "")
+        c.setdefault("phone_label", "")
+        if c.get("phone_e164"):
+            continue
+        hit = pcache.get(f"{c['name']}|{c['country']}")
+        if hit and hit.get("phone_e164"):
+            c["phone"] = hit.get("phone") or hit["phone_e164"]
+            c["phone_e164"] = hit["phone_e164"]
+            c["phone_label"] = hit.get("phone_label") or "Venue"
+
+
 def main() -> None:
     dry_run = "--dry-run" in sys.argv
     no_build = "--no-build" in sys.argv
@@ -600,6 +620,7 @@ def main() -> None:
         return
 
     geocode_all(clubs)
+    attach_phones(clubs)
 
     # Sort nicely by country, town, name
     clubs.sort(key=lambda c: (c["country"].lower(), c["town"].lower(), c["name"].lower()))
@@ -621,6 +642,9 @@ def main() -> None:
             "established": c.get("established", ""),
             "meeting_place": c.get("meeting_place", ""),
             "website": c.get("website", ""),
+            "phone": c.get("phone", ""),
+            "phone_e164": c.get("phone_e164", ""),
+            "phone_label": c.get("phone_label", ""),
             "lat": c.get("lat"),
             "lng": c.get("lng"),
             "precision": c.get("precision", ""),
@@ -633,6 +657,7 @@ def main() -> None:
         "fetched": fetched_ts,
         "total": len(out_clubs),
         "geocoded": geocoded,
+        "with_phone": sum(1 for x in out_clubs if x.get("phone_e164")),
         "sources": [
             {"name": "Rangers FC Official Directory", "url": RANGERS_URL},
             {"name": "NARSA (North American Rangers Supporters Association)", "url": "https://narsa.ca/club-directory/"},
@@ -643,7 +668,7 @@ def main() -> None:
     (D / "clubs.json").write_text(json.dumps(payload, indent=1, ensure_ascii=False) + "\n")
 
     with open(D / "clubs.csv", "w", newline="", encoding="utf-8") as f:
-        cols = ["name", "town", "country", "region", "association", "established", "meeting_place", "website", "lat", "lng", "precision", "location_note", "source_url"]
+        cols = ["name", "town", "country", "region", "association", "established", "meeting_place", "website", "phone", "phone_e164", "phone_label", "lat", "lng", "precision", "location_note", "source_url"]
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
         for row in out_clubs:

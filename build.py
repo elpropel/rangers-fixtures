@@ -270,6 +270,10 @@ CL_CSS = """<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/le
 .marker-cluster-small div,.marker-cluster-medium div,.marker-cluster-large div{background:#1b458f;color:#fff;font-weight:700;font-family:system-ui,sans-serif}
 .marker-cluster-large div{background:#0b2a66}
 .rpin{width:14px;height:14px;border-radius:50%;background:#1b458f;border:2.5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.45)}
+.call-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:8px 14px;border-radius:9px;background:#0f7a3e;color:#fff !important;font-weight:700;font-size:.86rem;text-decoration:none !important;margin-top:8px;box-sizing:border-box;line-height:1.2}
+.call-btn:active{opacity:.88}
+.leaflet-popup-content .call-btn{width:100%}
+.ccard .call-btn{width:100%;max-width:340px;margin-top:8px}
 #near-msg{font-size:.78rem;color:#b00020;max-width:960px;margin:4px auto 0;display:none}
 </style>"""
 CL_JSON = json.dumps(CL_LIST, ensure_ascii=False).replace("</", r"<\/")
@@ -297,7 +301,8 @@ function popupHtml(c){
   const url=c.website||c.source_url;
   const label=c.website&&!c.website.includes("rangerspubs.com")?"Visit club ↗":"View listing ↗";
   const lnk=url?('<div><a class="cp-u" href="'+esc(url)+'" target="_blank" rel="noopener">'+label+'</a></div>'):"";
-  return '<div class="cp-t">'+esc(c.name)+'</div><div class="cp-l">'+esc(loc+reg+est)+'</div>'+(c.association?'<span class="cp-a">'+esc(c.association)+'</span>':"")+mp+note+lnk;
+  const call=c.phone_e164?('<div><a class="call-btn" href="tel:'+esc(c.phone_e164)+'">📞 Call'+(c.phone_label?(' '+esc(c.phone_label)):"")+': '+esc(c.phone||c.phone_e164)+'</a></div>'):"";
+  return '<div class="cp-t">'+esc(c.name)+'</div><div class="cp-l">'+esc(loc+reg+est)+'</div>'+(c.association?'<span class="cp-a">'+esc(c.association)+'</span>':"")+mp+note+call+lnk;
 }
 function distKm(a,b,c,d){const R=6371,r=Math.PI/180,dLat=(c-a)*r,dLon=(d-b)*r;const x=Math.sin(dLat/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin(dLon/2)**2;return 2*R*Math.asin(Math.sqrt(x));}
 function render(fit){
@@ -316,10 +321,12 @@ function render(fit){
   }
   cluster.clearLayers();
   const pts=[];
+  window._clubMarkers=[];
   for(const c of items){
     if(c.lat!=null&&c.lng!=null){
       const m=L.marker([c.lat,c.lng],{icon:pinIcon}).bindPopup(popupHtml(c));
       cluster.addLayer(m);
+      window._clubMarkers.push({c,m});
       pts.push([c.lat,c.lng]);
     }
   }
@@ -334,7 +341,8 @@ function render(fit){
     const dtxt=(lastUser&&c.lat!=null)?(" · "+Math.round(distKm(lastUser[0],lastUser[1],c.lat,c.lng))+" km"):"";
     const url=c.website||c.source_url;
     const label=c.website&&!c.website.includes("rangerspubs.com")?"Visit club ↗":"View listing ↗";
-    return '<div class="ccard"><h3>'+esc(c.name)+'</h3><div class="cm">'+esc(loc+dtxt)+(c.meeting_place?'<br>📍 '+esc(c.meeting_place):"")+(c.location_note?'<br>'+esc(c.location_note):"")+(c.lat==null?'<br><em>Location pending confirmation</em>':"")+'</div>'+(c.association?'<span class="ca">'+esc(c.association)+'</span>':"")+(url?'<a class="clink" href="'+esc(url)+'" target="_blank" rel="noopener">'+label+'</a>':"")+'</div>';
+    const call=c.phone_e164?('<div><a class="call-btn" href="tel:'+esc(c.phone_e164)+'">📞 Call'+(c.phone_label?(' '+esc(c.phone_label)):"")+': '+esc(c.phone||c.phone_e164)+'</a></div>'):"";
+    return '<div class="ccard"><h3>'+esc(c.name)+'</h3><div class="cm">'+esc(loc+dtxt)+(c.meeting_place?'<br>📍 '+esc(c.meeting_place):"")+(c.location_note?'<br>'+esc(c.location_note):"")+(c.lat==null?'<br><em>Location pending confirmation</em>':"")+'</div>'+(c.association?'<span class="ca">'+esc(c.association)+'</span>':"")+(url?'<a class="clink" href="'+esc(url)+'" target="_blank" rel="noopener">'+label+'</a>':"")+call+'</div>';
   }).join(""):'<p style="text-align:center;color:#556">No supporters clubs match that filter.</p>';
 }
 $q.addEventListener("input",()=>{lastUser=null;render(true)});
@@ -366,6 +374,13 @@ $near.addEventListener("click",()=>{
   },{enableHighAccuracy:false,timeout:10000});
 });
 render(false);
+const _sp=new URLSearchParams(location.search);
+if(_sp.get("view")==="list"){$tog.click();}
+const _op=(_sp.get("open")||"").trim().toLowerCase();
+if(_op&&window._clubMarkers){
+  const hit=window._clubMarkers.find(x=>x.c.name.toLowerCase().includes(_op));
+  if(hit){map.setView([hit.c.lat,hit.c.lng],15,{animate:false});cluster.zoomToShowLayer(hit.m,()=>hit.m.openPopup());}
+}
 </script>"""
 _club_srcs = ", ".join(f'<a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["name"])}</a>' for s in CL.get("sources", []))
 cpage = (head.replace("<title>", "<title>Clubs – ", 1).replace("</head>", CL_CSS + "</head>", 1) +
