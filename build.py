@@ -270,8 +270,8 @@ CL_CSS = """<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/le
 .marker-cluster-small div,.marker-cluster-medium div,.marker-cluster-large div{background:#1b458f;color:#fff;font-weight:700;font-family:system-ui,sans-serif}
 .marker-cluster-large div{background:#0b2a66}
 .rpin{width:14px;height:14px;border-radius:50%;background:#1b458f;border:2.5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.45)}
-.call-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:8px 14px;border-radius:9px;background:#0f7a3e;color:#fff !important;font-weight:700;font-size:.86rem;text-decoration:none !important;margin-top:8px;box-sizing:border-box;line-height:1.2}
-.call-btn:active{opacity:.88}
+.call-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:8px 14px;border-radius:9px;background:#1b458f;color:#fff !important;font-weight:700;font-size:.86rem;text-decoration:none !important;margin-top:8px;box-sizing:border-box;line-height:1.2;transition:background .15s}
+.call-btn:hover,.call-btn:active{background:#0b2a66}
 .leaflet-popup-content .call-btn{width:100%}
 .ccard .call-btn{width:100%;max-width:340px;margin-top:8px}
 #near-msg{font-size:.78rem;color:#b00020;max-width:960px;margin:4px auto 0;display:none}
