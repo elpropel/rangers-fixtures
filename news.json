@@ -1,8 +1,53 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "26 Dec 2026 07:44 GMT",
+ "fetched": "27 Dec 2026 07:46 GMT",
  "items": [
+  {
+   "title": "Why Derek McInnes has named unchanged Rangers XI as he explains selection",
+   "link": "https://www.rangersreview.co.uk/news/26848081.mcinnes-named-unchanged-rangers-xi-explains-selection/",
+   "excerpt": "Why Derek McInnes has named unchanged Rangers XI as he explains selection",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21886905/?type=app&htype=117",
+   "published": "Sat, 26 Dec 2026 17:02:20 +0000",
+   "published_uk": "Sat 26 Dec 2026, 17:02 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Kilmarnock 1-4 Rangers RECAP as McInnes' men go four clear",
+   "link": "https://www.rangersreview.co.uk/news/26848055.kilmarnock-1-4-rangers-recap-mcinnes-side-extend-lead/",
+   "excerpt": "Join the Rangers Review LIVE from Rugby Park as Derek McInnes' side face Kilmarnock in the Premiership.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21886834/?type=app&htype=0",
+   "published": "Sat, 26 Dec 2026 16:30:00 +0000",
+   "published_uk": "Sat 26 Dec 2026, 16:30 GMT",
+   "author": "Christopher Jack"
+  },
+  {
+   "title": "Olwethu Makhanya's agent delivers Rangers transfer update ahead of January window",
+   "link": "https://www.rangersreview.co.uk/news/26848019.rangers-star-agent-delivers-transfer-update-ahead-window/",
+   "excerpt": "Olwethu Makhanya's agent delivers Rangers transfer update ahead of January window",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21886789/?type=app&htype=0",
+   "published": "Sat, 26 Dec 2026 15:42:42 +0000",
+   "published_uk": "Sat 26 Dec 2026, 15:42 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Ferguson blown away by Rangers trio who could be unexpected heroes in title race",
+   "link": "https://www.rangersreview.co.uk/news/26847922.rangers-hero-blown-away-trio-unexpected-title-heroes/",
+   "excerpt": "Ferguson blown away by Rangers trio who could be unexpected heroes in title race",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21886619/?type=app&htype=0",
+   "published": "Sat, 26 Dec 2026 14:09:09 +0000",
+   "published_uk": "Sat 26 Dec 2026, 14:09 GMT",
+   "author": "Blair Meikle"
+  },
+  {
+   "title": "Kilmarnock vs Rangers: TV channel, live stream & kick-off time on Boxing Day",
+   "link": "https://www.rangersreview.co.uk/news/26845177.kilmarnock-vs-rangers-tv-channel-live-stream-kick-off/",
+   "excerpt": "Kilmarnock vs Rangers: TV channel, live stream & kick-off time on Boxing Day",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21882694/?type=app&htype=0",
+   "published": "Sat, 26 Dec 2026 12:00:00 +0000",
+   "published_uk": "Sat 26 Dec 2026, 12:00 GMT",
+   "author": "Stewart Wilson"
+  },
   {
    "title": "Rangers starlet completes emergency loan move to League One club",
    "link": "https://www.rangersreview.co.uk/news/26846892.rangers-starlet-makes-emergency-loan-move-league-one-club/",
@@ -11,6 +56,15 @@
    "published": "Thu, 24 Dec 2026 14:11:42 +0000",
    "published_uk": "Thu 24 Dec 2026, 14:11 GMT",
    "author": "David Irvine"
+  },
+  {
+   "title": "Rangers starting XI vs Kilmarnock revealed, Derek McInnes picks his side",
+   "link": "https://www.rangersreview.co.uk/news/26846727.rangers-xi-vs-kilmarnock-revealed-mcinnes-picks-side/",
+   "excerpt": "Rangers starting XI vs Kilmarnock revealed, Derek McInnes picks his side",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21884926/?type=app&htype=0",
+   "published": "Thu, 24 Dec 2026 13:34:59 +0000",
+   "published_uk": "Thu 24 Dec 2026, 13:34 GMT",
+   "author": "Stewart Wilson"
   },
   {
    "title": "Rangers January transfer strength as £91m squad surge changes McInnes plans",
@@ -29,15 +83,6 @@
    "published": "Thu, 24 Dec 2026 10:00:00 +0000",
    "published_uk": "Thu 24 Dec 2026, 10:00 GMT",
    "author": "Christopher Jack"
-  },
-  {
-   "title": "Kilmarnock vs Rangers: TV channel, live stream & kick-off time on Boxing Day",
-   "link": "https://www.rangersreview.co.uk/news/26845177.kilmarnock-vs-rangers-tv-channel-live-stream-kick-off/",
-   "excerpt": "Kilmarnock vs Rangers: TV channel, live stream & kick-off time on Boxing Day",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21882694/?type=app&htype=0",
-   "published": "Thu, 24 Dec 2026 08:31:51 +0000",
-   "published_uk": "Thu 24 Dec 2026, 08:31 GMT",
-   "author": "Stewart Wilson"
   },
   {
    "title": "Union Bears issue response after Rangers ticket reduction over SPFL pyro punishment",
@@ -136,51 +181,6 @@
    "thumb": "https://www.rangersreview.co.uk/resources/images/21875882/?type=app&htype=93",
    "published": "Tue, 22 Dec 2026 15:05:00 +0000",
    "published_uk": "Tue 22 Dec 2026, 15:05 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Rangers January transfer priority identified as pundit raises concern",
-   "link": "https://www.rangersreview.co.uk/news/26839242.rangers-january-transfer-priority-identified-concern-raised/",
-   "excerpt": "Rangers January transfer priority identified as pundit raises concern",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21874688/?type=app&htype=80",
-   "published": "Tue, 22 Dec 2026 12:06:06 +0000",
-   "published_uk": "Tue 22 Dec 2026, 12:06 GMT",
-   "author": "Blair Meikle"
-  },
-  {
-   "title": "Steven Gerrard 'in running' to replace another ex-Rangers boss in manager's job",
-   "link": "https://www.rangersreview.co.uk/news/26838879.steven-gerrard-in-running-replace-another-ex-rangers-boss/",
-   "excerpt": "Steven Gerrard in running to replace another ex-Rangers boss in manager's job",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21874123/?type=app&htype=31",
-   "published": "Tue, 22 Dec 2026 11:19:32 +0000",
-   "published_uk": "Tue 22 Dec 2026, 11:19 GMT",
-   "author": "Mark Walker"
-  },
-  {
-   "title": "'Sky is the limit' for Rangers star as teammate handed challenge",
-   "link": "https://www.rangersreview.co.uk/news/26838637.sky-limit-rangers-star-teammate-handed-challenge/",
-   "excerpt": "'Sky is the limit' for Rangers star as teammate handed challenge",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21873834/?type=app&htype=0",
-   "published": "Tue, 22 Dec 2026 10:48:28 +0000",
-   "published_uk": "Tue 22 Dec 2026, 10:48 GMT",
-   "author": "The Rangers Review"
-  },
-  {
-   "title": "Rangers star faces 'ain't happening' verdict amid selection squeeze",
-   "link": "https://www.rangersreview.co.uk/news/26838404.kris-boyd-lawrence-shanklands-rangers-starting-spot-wait/",
-   "excerpt": "Boyd believes Shankland faces a battle to force his way into the Rangers starting XI after Derek McInnes' attacking players impressed against Hearts.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/20763460/?type=app&htype=0",
-   "published": "Tue, 22 Dec 2026 10:26:00 +0000",
-   "published_uk": "Tue 22 Dec 2026, 10:26 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers tipped to make transfer fortune as SEVEN stars valued at £10m-plus",
-   "link": "https://www.rangersreview.co.uk/news/26837656.rangers-make-transfer-fortune-seven-stars-valued-10m-plus/",
-   "excerpt": "Rangers tipped to make transfer fortune as SEVEN stars valued at £10m-plus",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21872672/?type=app&htype=174",
-   "published": "Mon, 21 Dec 2026 19:30:22 +0000",
-   "published_uk": "Mon 21 Dec 2026, 19:30 GMT",
    "author": "Blair Meikle"
   }
  ]
