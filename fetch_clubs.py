@@ -524,6 +524,8 @@ def geocode_all(clubs: list[dict]) -> None:
         c.setdefault("lng", None)
         c.setdefault("precision", "")
         c.setdefault("location_note", c.get("location_note", ""))
+        if c.get("precision") == "manual" and c.get("lat") is not None:
+            continue  # hand-set coordinates from clubs_extra.json
 
         m = UK_PC_RE.search(c.get("meeting_place") or "")
         if m:

@@ -1029,13 +1029,13 @@
    "region": "Isle of Man",
    "association": "Registered RSC",
    "established": "",
-   "meeting_place": "",
+   "meeting_place": "The Heron, Cushag Road, Anagh Coar, Douglas IM2 2BZ",
    "website": "",
-   "lat": 54.149774,
-   "lng": -4.477902,
-   "precision": "town",
-   "location_note": "Town-level location (Douglas, Isle of Man)",
-   "source_url": "https://www.rangers.co.uk/fans/supporters-clubs"
+   "lat": 54.150483,
+   "lng": -4.521043,
+   "precision": "manual",
+   "location_note": "Street-level location (Cushag Road, Anagh Coar)",
+   "source_url": ""
   },
   {
    "name": "Star of David RSC, Tel-Aviv",
