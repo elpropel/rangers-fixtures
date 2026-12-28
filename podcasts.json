@@ -1,5 +1,5 @@
 {
- "fetched": "27 Dec 2026 07:46 GMT",
+ "fetched": "28 Dec 2026 07:50 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,17 @@
   }
  ],
  "episodes": [
+  {
+   "show": "This Is Ibrox",
+   "title": "Four Goals, Four Clear for Rangers!",
+   "published": "2026-12-27T21:53:00+00:00",
+   "published_uk": "Sun 27 Dec 2026, 21:53 GMT",
+   "duration": "50 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2678249053.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/f75ca59e-023f-11f2-b123-4753ba64d061/image/13b8e852eda2251a6285314587f42a2b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Rangers Review Podcast",
    "title": "Rangers extend lead at the summit after convincing Killie win",
@@ -300,17 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7696868215.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/60c298a8-f940-11f1-ab42-a7ca35c03d99/image/181a55e1add1082a243dff5b6a540575.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads This Week in History - LIVE",
-   "published": "2026-12-15T12:54:00+00:00",
-   "published_uk": "Tue 15 Dec 2026, 12:54 GMT",
-   "duration": "1h 26m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5302176486.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
