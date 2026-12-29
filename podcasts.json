@@ -1,5 +1,5 @@
 {
- "fetched": "28 Dec 2026 07:50 GMT",
+ "fetched": "29 Dec 2026 07:48 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,61 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads Monday night LIVE - Rangers turn the screw on title chase",
+   "published": "2026-12-28T21:16:00+00:00",
+   "published_uk": "Mon 28 Dec 2026, 21:16 GMT",
+   "duration": "54 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7585990051.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Club at 22",
+   "title": "4 Goals & 4 Clear at Halfway | Kilmarnock Review, Dundee & Old Firm Week | Club Deck Corner",
+   "published": "2026-12-28T20:52:00+00:00",
+   "published_uk": "Mon 28 Dec 2026, 20:52 GMT",
+   "duration": "50 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2317348082.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/a0056968-0300-11f2-95c9-63ddfc0fc5f8/image/3a758e64f53fa82d645e11adcdf08fee.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Heart and Hand",
+   "title": "Heart and Hand - Feliz Naviglad",
+   "published": "2026-12-28T17:00:00+00:00",
+   "published_uk": "Mon 28 Dec 2026, 17:00 GMT",
+   "duration": "53 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG8311189619.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/5d9f544e-02bf-11f2-b59f-efba3adc0a13/image/d580d4552d49b0850e7ed68a3d951fd1.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Is This Rangers' Best Attack in Years? The Big Killie Talking Points",
+   "published": "2026-12-28T11:22:00+00:00",
+   "published_uk": "Mon 28 Dec 2026, 11:22 GMT",
+   "duration": "42 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6668974865.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/f924e62c-02b0-11f2-8d36-23ae87b77be5/image/e5d1dcf5542d3a744388e9cc8a23c229.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads Sunday night podcast - All is ‘Well for Rangers as important week is upon us",
+   "published": "2026-12-28T09:48:00+00:00",
+   "published_uk": "Mon 28 Dec 2026, 09:48 GMT",
+   "duration": "56 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4224388607.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "This Is Ibrox",
    "title": "Four Goals, Four Clear for Rangers!",
@@ -256,61 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4595519252.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "This Is Ibrox",
-   "title": "Rangers v Hearts Preview! Who should replace Dan Neil?",
-   "published": "2026-12-17T19:51:00+00:00",
-   "published_uk": "Thu 17 Dec 2026, 19:51 GMT",
-   "duration": "40 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2249752253.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/3fccc2f4-fa53-11f1-8f72-ebf78db3d517/image/b9b20f06aede63e61bb4e5d7373f3d6f.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Heart and Hand",
-   "title": "Heart and Hand Extra - Back to Work",
-   "published": "2026-12-17T19:00:00+00:00",
-   "published_uk": "Thu 17 Dec 2026, 19:00 GMT",
-   "duration": "39 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2187278787.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/f0f002c6-fa44-11f1-a9c6-eb329ef8e7ee/image/985f48bcd2b3941a583070b69b2dd48f.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Shankland on 'Brilliant' Naderi | Is Hearts Rangers' Toughest Test Yet?",
-   "published": "2026-12-17T10:18:00+00:00",
-   "published_uk": "Thu 17 Dec 2026, 10:18 GMT",
-   "duration": "33 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2172105709.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/35642e60-fa03-11f1-aa22-e3584323642b/image/e4a762db7968efeab3440fecabb6e2b4.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Rangers midweek podcast - Neil, Penrice and SPFL complaints",
-   "published": "2026-12-16T20:36:00+00:00",
-   "published_uk": "Wed 16 Dec 2026, 20:36 GMT",
-   "duration": "14 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7030902664.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Dan Neil ruled out for up to TWO months | Do Rangers need to change shape?",
-   "published": "2026-12-16T11:03:00+00:00",
-   "published_uk": "Wed 16 Dec 2026, 11:03 GMT",
-   "duration": "35 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7696868215.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/60c298a8-f940-11f1-ab42-a7ca35c03d99/image/181a55e1add1082a243dff5b6a540575.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
