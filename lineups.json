@@ -691,8 +691,75 @@
  },
  "4237a2e0c2f9f3f1@rangers-fixtures": {
   "fixture": "Wed 30 Dec 2026 19:45 Rangers v Dundee",
-  "status": "pending",
+  "status": "confirmed",
+  "formation": "4-2-3-1",
+  "absences": [],
+  "source_name": "BBC Sport",
   "source_url": "https://www.bbc.co.uk/sport/football/live/cm0qq085dzj1t",
-  "updated": "30 Dec 2026 18:31 GMT"
+  "updated": "30 Dec 2026 18:52 GMT",
+  "starting_xi": [
+   {
+    "name": "Pandur"
+   },
+   {
+    "name": "Makhanya"
+   },
+   {
+    "name": "Fernandez"
+   },
+   {
+    "name": "Rommens"
+   },
+   {
+    "name": "Penrice"
+   },
+   {
+    "name": "Raskin"
+   },
+   {
+    "name": "Chukwuani"
+   },
+   {
+    "name": "Bouanani"
+   },
+   {
+    "name": "Kim Min-Su"
+   },
+   {
+    "name": "Gassama"
+   },
+   {
+    "name": "Naderi"
+   }
+  ],
+  "subs": [
+   {
+    "name": "F. Curtis"
+   },
+   {
+    "name": "C. Devlin"
+   },
+   {
+    "name": "V. Dragojević"
+   },
+   {
+    "name": "B. Godfrey"
+   },
+   {
+    "name": "L. Kelly"
+   },
+   {
+    "name": "K. Kelsy"
+   },
+   {
+    "name": "R. McCrorie"
+   },
+   {
+    "name": "B. Miovski"
+   },
+   {
+    "name": "L. Shankland"
+   }
+  ]
  }
 }
