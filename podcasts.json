@@ -1,5 +1,5 @@
 {
- "fetched": "31 Dec 2026 07:42 GMT",
+ "fetched": "01 Jan 2027 07:42 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -39,6 +39,39 @@
  ],
  "episodes": [
   {
+   "show": "Heart and Hand",
+   "title": "Heart and Hand Extra - A Touch Too Much",
+   "published": "2026-12-31T19:00:00+00:00",
+   "published_uk": "Thu 31 Dec 2026, 19:00 GMT",
+   "duration": "1h 03m",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7058214568.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/c4212e66-0523-11f2-88e2-ff920276e281/image/1242d5967d3fe4e170a80d38a89bb60b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Four Lads Had A Dream",
+   "title": "4Lads last podcast of 2026 LIVE - Minsu Mania!",
+   "published": "2026-12-31T16:34:00+00:00",
+   "published_uk": "Thu 31 Dec 2026, 16:34 GMT",
+   "duration": "47 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG3903231825.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Rangers down Dundee and January transfer preview",
+   "published": "2026-12-31T10:33:00+00:00",
+   "published_uk": "Thu 31 Dec 2026, 10:33 GMT",
+   "duration": "36 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7191663816.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/b1e46ae2-0505-11f2-8575-dbb07e9a6511/image/085751ba37d3a08a7ebcf68e2a3dd1a4.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
    "show": "This Is Ibrox",
    "title": "Rangers vs Dundee | Match Reaction | Scottish Premiership",
    "published": "2026-12-31T00:00:00+00:00",
@@ -65,7 +98,7 @@
    "title": "Red card madness and Minsu magic sees Rangers extend winning run",
    "published": "2026-12-30T22:32:00+00:00",
    "published_uk": "Wed 30 Dec 2026, 22:32 GMT",
-   "duration": "29 min",
+   "duration": "30 min",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG2117592414.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/ddc2fd96-04a0-11f2-bf08-d37f1711e61e/image/1368e402f15d273b4962c25556021a76.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
@@ -276,39 +309,6 @@
    "published_uk": "Mon 21 Dec 2026, 20:26 GMT",
    "duration": "1h 06m",
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9582403304.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Heart and Hand",
-   "title": "Heart and Hand - Breaking Hearts at Christmas",
-   "published": "2026-12-21T18:30:00+00:00",
-   "published_uk": "Mon 21 Dec 2026, 18:30 GMT",
-   "duration": "54 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG7601857593.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1f3c5720-fd69-11f1-b16d-970012899de6/image/f64753bd993a756be3d327a5cae54d82.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Rangers steamroller Hearts: Best Performance of the Season?",
-   "published": "2026-12-21T10:55:00+00:00",
-   "published_uk": "Mon 21 Dec 2026, 10:55 GMT",
-   "duration": "49 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9399935727.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/fdbd3e16-fd2c-11f1-a51b-cb6d52205d09/image/120e38ae060962fc2e06fa5fd818e4d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Sunday Podcast Live - Gers Christmas Cracker",
-   "published": "2026-12-20T22:33:00+00:00",
-   "published_uk": "Sun 20 Dec 2026, 22:33 GMT",
-   "duration": "54 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5356441826.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
