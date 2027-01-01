@@ -1,8 +1,17 @@
 {
  "source": "The Rangers Review",
  "feed_url": "https://www.rangersreview.co.uk/news/rss/",
- "fetched": "31 Dec 2026 07:42 GMT",
+ "fetched": "01 Jan 2027 07:42 GMT",
  "items": [
+  {
+   "title": "Referee & VAR named for Rangers vs Celtic New Year showdown",
+   "link": "https://www.rangersreview.co.uk/news/26857882.referee-var-named-rangers-vs-celtic-showdown/",
+   "excerpt": "Don Robertson has been appointed as the match official for Rangers vs Celtic on Sunday.",
+   "thumb": "https://www.rangersreview.co.uk/resources/images/21899359/?type=app&htype=0",
+   "published": "Thu, 31 Dec 2026 13:22:27 +0000",
+   "published_uk": "Thu 31 Dec 2026, 13:22 GMT",
+   "author": "Stewart Wilson"
+  },
   {
    "title": "Ex-refs deliver verdict on bizarre Dundee red card vs Rangers as referee questioned",
    "link": "https://www.rangersreview.co.uk/news/26856202.ex-refs-deliver-verdict-bizarre-dundee-red-card-vs-rangers/",
@@ -172,15 +181,6 @@
    "thumb": "https://www.rangersreview.co.uk/resources/images/21887534/?type=app&htype=0",
    "published": "Mon, 28 Dec 2026 11:02:52 +0000",
    "published_uk": "Mon 28 Dec 2026, 11:02 GMT",
-   "author": "Stewart Wilson"
-  },
-  {
-   "title": "Rangers clash with Celtic to make history as Sky Sports unveil new feature",
-   "link": "https://www.rangersreview.co.uk/news/26848902.rangers-clash-vs-celtic-make-history-sky-sports-unveil-feature/",
-   "excerpt": "Rangers' New Year showdown with Celtic at Ibrox is set to make Scottish football history following a major broadcasting announcement from Sky Sports.",
-   "thumb": "https://www.rangersreview.co.uk/resources/images/21887970/?type=app&htype=0",
-   "published": "Sun, 27 Dec 2026 15:52:35 +0000",
-   "published_uk": "Sun 27 Dec 2026, 15:52 GMT",
    "author": "Stewart Wilson"
   }
  ]
