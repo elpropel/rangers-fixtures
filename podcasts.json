@@ -1,5 +1,5 @@
 {
- "fetched": "01 Jan 2027 07:42 GMT",
+ "fetched": "02 Jan 2027 07:46 GMT",
  "shows": [
   {
    "name": "Heart and Hand",
@@ -38,6 +38,28 @@
   }
  ],
  "episodes": [
+  {
+   "show": "Club at 22",
+   "title": "OLD FIRM WIN TO START 2027?! | Rangers vs Celtic Preview (LIVE)",
+   "published": "2027-01-01T20:57:00+00:00",
+   "published_uk": "Fri 01 Jan 2027, 20:57 GMT",
+   "duration": "55 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG6233761490.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/06b49580-0626-11f2-bd39-0f54f9d78bbb/image/424e1e118e5a32e9875a5a4d0ccd6a4f.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
+  {
+   "show": "Rangers Review Podcast",
+   "title": "Treble on the Cards? Rangers' 2026 Review and Bold 2027 Predictions",
+   "published": "2027-01-01T11:00:00+00:00",
+   "published_uk": "Fri 01 Jan 2027, 11:00 GMT",
+   "duration": "55 min",
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG3307719789.mp3",
+   "type": "audio/mpeg",
+   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/f51a215e-053b-11f2-9389-0720985704f0/image/16734ba1b7c56b07289707423fc3f2de.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "link": null
+  },
   {
    "show": "Heart and Hand",
    "title": "Heart and Hand Extra - A Touch Too Much",
@@ -289,28 +311,6 @@
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG4694879942.mp3",
    "type": "audio/mpeg",
    "artwork": "https://megaphone-images.spotifycdn.com/podcasts/e96f6d44-fe49-11f1-b2e6-072eadb4b46d/image/3a758e64f53fa82d645e11adcdf08fee.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Rangers Review Podcast",
-   "title": "Could Chukwuani Follow the Naderi Blueprint?",
-   "published": "2026-12-22T10:31:00+00:00",
-   "published_uk": "Tue 22 Dec 2026, 10:31 GMT",
-   "duration": "36 min",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG1277194003.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/e9f5712a-fdf2-11f1-b47c-cb4fba4f2058/image/d1a550decb5fdd14b76e0844dd844853.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "link": null
-  },
-  {
-   "show": "Four Lads Had A Dream",
-   "title": "4Lads Monday night LIVE podcast  - Rangers Break Hearts",
-   "published": "2026-12-21T20:26:00+00:00",
-   "published_uk": "Mon 21 Dec 2026, 20:26 GMT",
-   "duration": "1h 06m",
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG9582403304.mp3",
-   "type": "audio/mpeg",
-   "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1a311270-ab89-11f1-8fc4-1b2a53e4e8db/image/9fe5c02b7b396adc15a8ab2b4b3b9038.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "link": null
   }
  ]
